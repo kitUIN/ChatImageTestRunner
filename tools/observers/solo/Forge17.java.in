@@ -1,0 +1,39 @@
+package chatimage.tests;
+
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.loading.FMLLoader;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.util.HexFormat;
+
+/** Standalone client driver. The release mod supplies its own dependencies. */
+@Mod("chatimage_test")
+public final class ChatImageTest {
+    public ChatImageTest() throws IOException, NoSuchAlgorithmException {
+        String run = System.getProperty("chatimage.test.run");
+        String role = System.getenv("CHATIMAGE_ROLE");
+        String output = System.getenv("CHATIMAGE_EVIDENCE");
+        if (role == null || output == null || run == null || !run.matches("[0-9]{8}-[0-9]{6}-[0-9a-f]{8}")
+                || !run.equals(Path.of(output).getFileName().toString()) || !Files.isDirectory(Path.of(output))) {
+            throw new IllegalStateException("Missing isolated ChatImage test environment");
+        }
+        Path release = ModList.get().getModFileById("chatimage").getFile().getFilePath();
+        String sha = HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256")
+                .digest(Files.readAllBytes(release)));
+        if (!sha.equals(System.getenv("CHATIMAGE_EXPECTED_SHA256"))) {
+            throw new IllegalStateException("Loaded ChatImage differs from the release manifest");
+        }
+        var info = FMLLoader.versionInfo();
+        System.out.printf("CHATIMAGE_RELEASE %s %s %s %s %d%n", run, sha,
+                info.mcVersion(), info.forgeVersion(), Runtime.version().feature());
+
+        if (!"history-single".equals(role)) throw new IllegalStateException("Wrong observer role");
+        MinecraftForge.EVENT_BUS.register(NativeSolo.class);
+    }
+}

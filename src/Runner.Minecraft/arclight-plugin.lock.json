@@ -1,0 +1,100 @@
+{
+  "V33A": {
+    "server": "Arclight",
+    "minecraft": "1.18.1",
+    "build": "1.18/1.0.1",
+    "platform": "Forge 39.1.2",
+    "header": "This server is running Arclight version arclight-1.18.1-1.0.1-e2655bbd (MC: 1.18.1)",
+    "statusName": "forge arclight 1.18.1",
+    "files": {
+      "server.jar": "fa8b66dd2dbd85bca765f235e1213f2813510b1480dca102547a7d6b92c0db17",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "4bcaf6870293a0efa2f61b33f7daa821fc020f085e52685bb046ac859d8f4575",
+    "extraLibraries": {}
+  },
+  "V34A": {
+    "server": "Arclight",
+    "minecraft": "1.18.2",
+    "build": "1.18/1.0.12",
+    "platform": "Forge 40.2.14",
+    "header": "This server is running Arclight version arclight-1.18.2-1.0.12-fded76e (MC: 1.18.2)",
+    "statusName": "forge arclight 1.18.2",
+    "files": {
+      "server.jar": "c3287b2a9553db80952e243dece2f8aba37261544c771e1777a1ee3ff5b7829f",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "6d40f8547db04e9c885e893b2bee1b584918a542f0783d089eaa1edf9be38780",
+    "extraLibraries": {}
+  },
+  "V37A": {
+    "server": "Arclight",
+    "minecraft": "1.19.2",
+    "build": "horn/1.0.5",
+    "platform": "Forge 43.3.8",
+    "header": "This server is running Arclight version arclight-1.19.2-1.0.5-696a298 (MC: 1.19.2)",
+    "statusName": "forge arclight/Horn 1.19.2",
+    "files": {
+      "server.jar": "bc964d4c4a414f4ebbf24404a0faa35a46c834ec440942773f9c65ff9374a612",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "cbb666adbd28cc03dd3fc62af4b1bde57910637b30207ea40d4f61c4bf7e6671",
+    "extraLibraries": {}
+  },
+  "V38A": {
+    "server": "Arclight",
+    "minecraft": "1.19.3",
+    "build": "GreatHorn/1.0.3",
+    "platform": "Forge 44.1.23",
+    "header": "This server is running Arclight version arclight-1.19.3-1.0.3-ae81c7b (MC: 1.19.3)",
+    "statusName": "forge arclight/GreatHorn 1.19.3",
+    "files": {
+      "server.jar": "07f6c31fa0739d25e76f92861fe7c0865af76abbd552f10b9a97cc65d31ca462",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "68774b1b66417f5071da8acac9056982e91dd1c44a64c449bad030a227b19ebe",
+    "extraLibraries": {}
+  },
+  "V39A": {
+    "server": "Arclight",
+    "minecraft": "1.19.4",
+    "build": "Executions/1.0.8",
+    "platform": "Forge 45.2.6",
+    "header": "This server is running Arclight version arclight-1.19.4-1.0.8-68fc338 (MC: 1.19.4)",
+    "statusName": "forge arclight/Executions 1.19.4",
+    "files": {
+      "server.jar": "8d61ea8f0ea5d27e0eb9ebed964df6fdcea163745d4cfcceea3273ba5b73841c",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "3a19edf65c7414c5cc0f0b38c5a8c6021ffba97eb53f81e0030d9bfc701743c1",
+    "extraLibraries": {}
+  },
+  "V41A": {
+    "server": "Arclight",
+    "minecraft": "1.20.1",
+    "build": "Trials/1.0.6",
+    "platform": "Forge 47.3.22",
+    "header": "This server is running Arclight version arclight-1.20.1-1.0.6-4e94eb76 (MC: 1.20.1)",
+    "statusName": "forge arclight/Trials 1.20.1",
+    "files": {
+      "server.jar": "40132f12fee21b4487cc995bb00b91b358df4b8162a48e98127a0368cf7e8c91",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "062beaf00825201303a419bf5520f702af6718404542dba5f92c6112bb08e4d4",
+    "extraLibraries": {}
+  },
+  "V42A": {
+    "server": "Arclight",
+    "minecraft": "1.20.2",
+    "build": "Net/1.0.3",
+    "platform": "Forge 48.1.0",
+    "header": "This server is running Arclight version arclight-1.20.2-1.0.3-5abaeaf (MC: 1.20.2)",
+    "statusName": "forge arclight/Net 1.20.2",
+    "files": {
+      "server.jar": "abbc4c50973c1f4ecc0c9600e53c4f1b5484e0e6555d73075c20b65f0b1543c4",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "643537930131d7219bd53bb4ec0a381b01f74dc7644799d4e7f5379c889351a8",
+    "extraLibraries": {}
+  }
+}

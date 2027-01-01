@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Runner.Controller/Runner.Controller.csproj" />
+    <ProjectReference Include="../Runner.Worker/Runner.Worker.csproj" />
+    <ProjectReference Include="../Runner.Network/Runner.Network.csproj" />
+    <ProjectReference Include="../Runner.Build/Runner.Build.csproj" />
+    <EmbeddedResource Include="../../tools/k16/*.py" LogicalName="K16.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../tools/managed/*.py" LogicalName="L2A.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../tools/roster/*.py" LogicalName="R26.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../tools/observers/k01.lock.json" LogicalName="controls.k01.json" />
+    <EmbeddedResource Include="../../tools/observers/k08.lock.json" LogicalName="controls.k08.json" />
+    <EmbeddedResource Include="../../tools/observers/ncr.lock.json" LogicalName="controls.ncr.json" />
+    <EmbeddedResource Include="../../tools/observers/style.lock.json" LogicalName="controls.style.json" />
+  </ItemGroup>
+</Project>

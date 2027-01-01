@@ -1,0 +1,30 @@
+# .NET and IDE output
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+*.binlog
+
+# Runner workspaces, published builds and local state
+.local/
+artifacts/
+runner.db
+runner.db-*
+*.log
+!tests/Fixtures/**/*.log
+*.pfx
+*.p12
+*.key
+.env
+.env.*
+!.env.example
+
+# Python and Java tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.class

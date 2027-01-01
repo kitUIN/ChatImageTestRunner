@@ -1,0 +1,360 @@
+{
+  "V08": {
+    "target": "Chat Patches 8.0.1+1.20.1-fabric",
+    "addons": {
+      "yet-another-config-lib-fabric-3.2.2+1.20.jar": "baca132646cc9f2b43c67418decf3a5b8eb9dd379224e326514ebd1883fc6e4e",
+      "chatpatches-8.0.1+1.20.1-fabric.jar": "ba91429824e754285c491146dc2f04f7a83c66142aef2ea1a182ff7eb11613c0"
+    },
+    "sha": "9d5f5f4955e9fab199b1acd34385fa9c0938ae2d0a7c021b32d7ee55719d50d2",
+    "api": "0.83.0+1.20",
+    "mc": "1.20",
+    "mods": {
+      "yet_another_config_lib_v3": "3.2.2+1.20",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V09": {
+    "target": "Chat Patches 8.0.1+1.20.1-fabric + Chat Heads 0.15.9",
+    "addons": {
+      "chatpatches-8.0.1+1.20.1-fabric.jar": "ba91429824e754285c491146dc2f04f7a83c66142aef2ea1a182ff7eb11613c0",
+      "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar": "7a2389ca436ea8f7abee787d6373f9526deece5d06785f3623b7fe89bd9b31ac",
+      "chat_heads-0.15.9-fabric-1.20.jar": "2c3bc75ecb62aaaf046a8c32d07c7dee25b51d206bda9d805277c45fadcaa32a"
+    },
+    "sha": "9d5f5f4955e9fab199b1acd34385fa9c0938ae2d0a7c021b32d7ee55719d50d2",
+    "api": "0.92.13+1.20.1",
+    "mc": "1.20.1",
+    "mods": {
+      "chat_heads": "0.15.9",
+      "chatpatches": "8.0.1",
+      "yet_another_config_lib_v3": "3.6.6+1.20.1-fabric"
+    }
+  },
+  "V10": {
+    "target": "Chat Patches 202.6.4",
+    "addons": {
+      "yet-another-config-lib-fabric-3.2.1+1.20.2.jar": "9a76742822c53a1eb659ad14be10a727a00c06ec8adf3a0682ddfff3d99af893",
+      "chatpatches-202.6.4.jar": "0cca1cd59babb9311f8a88ea38016382b94428dd7dfff3044a7475bee2e90664"
+    },
+    "sha": "9d5f5f4955e9fab199b1acd34385fa9c0938ae2d0a7c021b32d7ee55719d50d2",
+    "api": "0.91.6+1.20.2",
+    "mc": "1.20.2",
+    "mods": {
+      "yet_another_config_lib_v3": "3.2.1+1.20.2",
+      "chatpatches": "202.6.4"
+    }
+  },
+  "V02": {
+    "target": "Chat Patches 182.0.2",
+    "addons": {
+      "chatpatches-182.0.2.jar": "17945e4b149c8ec5a1dd8d128c107fe2b61a25b8af90e4ea3fc351f01682e49c"
+    },
+    "sha": "70e1fd24dde35d822665d5059254b82377ba1067700dde7a3b0f031136e04bfb",
+    "api": "0.77.0+1.18.2",
+    "mc": "1.18.2",
+    "mods": {
+      "chatpatches": "182.0.2"
+    }
+  },
+  "V03": {
+    "target": "Chat Patches 1.19-1.5.1",
+    "addons": {
+      "1.19-1.5.1.jar": "e2a5804fd06763295003469ca4d9f3a96b10855344c2c4781884c3215004c656"
+    },
+    "sha": "d68f59faddd33f874f40cd2f4930e6782dfd11f769f4de9e18c9ed86a80e6642",
+    "api": "0.58.0+1.19",
+    "mc": "1.19",
+    "mods": {
+      "wmch": "1.5.1"
+    }
+  },
+  "V04": {
+    "target": "Chat Patches 192.2.1",
+    "addons": {
+      "chatpatches-192.2.1.jar": "19b5a118d2d3d5198a5cebc6aa6d6def2769acebf2bdba3653a69ac6f4597f10"
+    },
+    "sha": "be10e6f2d5b92258ec522384a88cef6b2757d03500f0813487495563baf565e7",
+    "api": "0.58.5+1.19.1",
+    "mc": "1.19.1",
+    "mods": {
+      "chatpatches": "192.2.1"
+    }
+  },
+  "V05": {
+    "target": "Chat Patches 192.2.1",
+    "addons": {
+      "chatpatches-192.2.1.jar": "19b5a118d2d3d5198a5cebc6aa6d6def2769acebf2bdba3653a69ac6f4597f10"
+    },
+    "sha": "e5a9e9d383aadd8b6b7e85a2e453d1479961a7e559d776fd3c07c40936487ee4",
+    "api": "0.77.0+1.19.2",
+    "mc": "1.19.2",
+    "mods": {
+      "chatpatches": "192.2.1"
+    }
+  },
+  "V06": {
+    "target": "Chat Patches 194.4.6",
+    "addons": {
+      "chatpatches-194.4.6.jar": "f3be969b60354de0b3946b70204f56506f1b377586c1c2e93bca9dabfaed0538"
+    },
+    "sha": "e20a1992ed5b4e12d2c235802576523a578cc400b0d960f23cad9614f74dce40",
+    "api": "0.76.1+1.19.3",
+    "mc": "1.19.3",
+    "mods": {
+      "chatpatches": "194.4.6"
+    }
+  },
+  "V07": {
+    "target": "Chat Patches 194.5.1",
+    "addons": {
+      "yet-another-config-lib-fabric-3.1.1+1.19.4.jar": "2ac31c5ba384268cee8211e3590930effe91d5c8700adc4bab52def3cfa42688",
+      "modmenu-6.3.1.jar": "ba1b660d6d388489e0879eb0caad32a923066cd086571a816cb7cf9d1731fab1",
+      "chatpatches-194.5.1.jar": "99bf49dd62981a03e8b9c622cb59099388b655e5c25c3fc9ecae3a960bcc82c7"
+    },
+    "sha": "d0e9be869261d70bd24ad1007c8f28539f07f3c574fd018f6c9bde5c6827e01a",
+    "api": "0.87.2+1.19.4",
+    "mc": "1.19.4",
+    "mods": {
+      "modmenu": "6.3.1",
+      "chatpatches": "194.5.1",
+      "yet_another_config_lib_v3": "3.1.1+1.19.4"
+    }
+  },
+  "V11": {
+    "target": "Chat Patches 204.6.2",
+    "addons": {
+      "yet-another-config-lib-fabric-3.3.2+1.20.4.jar": "7a3640edb7066ab76229fead96bbb124f8aa1cb367fe23bc90d762ee55e33697",
+      "chatpatches-204.6.2.jar": "ab9fda0641b1953d232fd063cfef5734542d5cb980af22595a93f0b29a817c7a"
+    },
+    "sha": "bb3251890c0932aa9c5411adc355c97c6fadcdb857f23863a93dfaa100ca12e0",
+    "api": "0.91.1+1.20.3",
+    "mc": "1.20.3",
+    "mods": {
+      "yet_another_config_lib_v3": "3.3.2+1.20.4",
+      "chatpatches": "204.6.2"
+    }
+  },
+  "V12": {
+    "target": "Chat Patches 204.6.10-secure",
+    "addons": {
+      "yet_another_config_lib_v3-3.6.6+1.20.4-fabric.jar": "309ea6bbf5be1dff11ba0d04201677381c336c07cceb1170630013e067320b82",
+      "chatpatches-204.6.10-secure.jar": "21b39f80b7561992c795ad2a5e351be82765405ac162712e15c6b8e4252f4f39"
+    },
+    "sha": "d30c17380b4655a31459514066531612b4006ed0867f2effde692e663e34b684",
+    "api": "0.97.3+1.20.4",
+    "mc": "1.20.4",
+    "mods": {
+      "yet_another_config_lib_v3": "3.6.6+1.20.4-fabric",
+      "chatpatches": "204.6.10-secure"
+    }
+  },
+  "V13": {
+    "target": "Chat Patches 206.6.7-secure",
+    "addons": {
+      "yet_another_config_lib_v3-3.6.6+1.20.6-fabric.jar": "b9f38bd6e4b0d1dba94e02708d3d1e031b63fb1484b332b7ad69944bfaa66509",
+      "chatpatches-206.6.7-secure.jar": "45dd75ce5662f4ec4bb55ff1829775cb9d594da8999f53ee30d40e8b665607b7"
+    },
+    "sha": "ead9b76812a7141ad91bbd617fa27a4b988f62559d2c9ff899af9ff714ee0e7d",
+    "api": "0.97.8+1.20.5",
+    "mc": "1.20.5",
+    "mods": {
+      "yet_another_config_lib_v3": "3.6.6+1.20.6-fabric",
+      "chatpatches": "206.6.7-secure"
+    }
+  },
+  "V14": {
+    "target": "Chat Patches 206.6.7-secure",
+    "addons": {
+      "yet_another_config_lib_v3-3.6.6+1.20.6-fabric.jar": "b9f38bd6e4b0d1dba94e02708d3d1e031b63fb1484b332b7ad69944bfaa66509",
+      "chatpatches-206.6.7-secure.jar": "45dd75ce5662f4ec4bb55ff1829775cb9d594da8999f53ee30d40e8b665607b7"
+    },
+    "sha": "76b05ebf4c5bd86ee99fff14bae2210b3454f36d2071cc445618f1c727353dcf",
+    "api": "0.100.8+1.20.6",
+    "mc": "1.20.6",
+    "mods": {
+      "yet_another_config_lib_v3": "3.6.6+1.20.6-fabric",
+      "chatpatches": "206.6.7-secure"
+    }
+  },
+  "V15": {
+    "target": "Chat Patches 8.0.1+1.21.1-fabric",
+    "addons": {
+      "chatpatches-8.0.1+1.21.1-fabric.jar": "7a1a2ffa106db4b69836c7a53e10e182c04b495c6b23df6f7f5549f4861fbeb1",
+      "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+    },
+    "sha": "067c04c0895043be88fd356fdc630662f0343c48dacfc47c28e0ea420a55d9ad",
+    "api": "0.102.0+1.21",
+    "mc": "1.21",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.1-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V16": {
+    "target": "Chat Patches 8.0.1+1.21.1-fabric",
+    "addons": {
+      "chatpatches-8.0.1+1.21.1-fabric.jar": "7a1a2ffa106db4b69836c7a53e10e182c04b495c6b23df6f7f5549f4861fbeb1",
+      "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+    },
+    "sha": "d19fc7e4339f4359e3d2d8269f9fb8724e9162017d9403e9e6e3ce28a4af3517",
+    "api": "0.116.19+1.21.1",
+    "mc": "1.21.1",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.1-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V17": {
+    "target": "Chat Patches 214.6.14-secure",
+    "addons": {
+      "yet_another_config_lib_v3-3.8.2+1.21.3-fabric.jar": "7e30f44cb63e261c9a149846e7e36f35b0ff2859c7b18d5131aa37ede89ce7f6",
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23"
+    },
+    "sha": "48aaa6ba568b0de57b451589b0eebab2b4f4418d5d3c11a5c9be99831a4ea7a8",
+    "api": "0.106.1+1.21.2",
+    "mc": "1.21.2",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.3-fabric",
+      "chatpatches": "214.6.14-secure"
+    }
+  },
+  "V18": {
+    "target": "Chat Patches 214.6.14-secure",
+    "addons": {
+      "yet_another_config_lib_v3-3.8.2+1.21.3-fabric.jar": "7e30f44cb63e261c9a149846e7e36f35b0ff2859c7b18d5131aa37ede89ce7f6",
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23"
+    },
+    "sha": "7b237ed7218f6ce3a2bcc46561fe8e2992ef91301532443f4a37017809ab8484",
+    "api": "0.114.1+1.21.3",
+    "mc": "1.21.3",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.3-fabric",
+      "chatpatches": "214.6.14-secure"
+    }
+  },
+  "V19": {
+    "target": "Chat Patches 214.6.14-secure",
+    "addons": {
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23",
+      "yet_another_config_lib_v3-3.8.2+1.21.4-fabric.jar": "c292cfe2d90121a54e4473d89af52786dd916d0617e966e3fc76329991711a75"
+    },
+    "sha": "7c6a8d5e290097ba1dbd8955d294514be32369606a8fa291f2bc2921afdbac78",
+    "api": "0.119.4+1.21.4",
+    "mc": "1.21.4",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.4-fabric",
+      "chatpatches": "214.6.14-secure"
+    }
+  },
+  "V20": {
+    "target": "Chat Patches 215.6.16",
+    "addons": {
+      "yet_another_config_lib_v3-3.8.2+1.21.5-fabric.jar": "498b8f4896d558f3a402cc99318728c05217f2afa154b51dfe92fa967ecf032b",
+      "chatpatches-215.6.16.jar": "4b368cbaea99d13fcdee1963126d45e0b8d6a02f841a13d13fa36db80d326daf"
+    },
+    "sha": "85a57d7e7087c0afb7a578cd67400d974bb6940e464f406937ad43524b36a626",
+    "api": "0.128.2+1.21.5",
+    "mc": "1.21.5",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.5-fabric",
+      "chatpatches": "215.6.16"
+    }
+  },
+  "V21": {
+    "target": "Chat Patches 216.6.16",
+    "addons": {
+      "chatpatches-216.6.16.jar": "c5118818b864c1987c7ee455411542affe3ead584d5e4d9a76d83484bb7e260b",
+      "yet_another_config_lib_v3-3.8.2+1.21.6-fabric.jar": "7f82e63edffdbbdf13a386c72cbf5cc91afe55fb1897278275f31fec1b8f9d39"
+    },
+    "sha": "46f2f6439f20ed41d5bf93827691561b824399800d72aabd6430741860779149",
+    "api": "0.128.2+1.21.6",
+    "mc": "1.21.6",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.6-fabric",
+      "chatpatches": "216.6.16"
+    }
+  },
+  "V22": {
+    "target": "Chat Patches 217.6.16",
+    "addons": {
+      "chatpatches-217.6.16.jar": "e9de9d77f0b51b3eb24c77a5d683fc76ec07bf943414ef47ddc44aaba36951c1",
+      "yet_another_config_lib_v3-3.8.2+1.21.6-fabric.jar": "7f82e63edffdbbdf13a386c72cbf5cc91afe55fb1897278275f31fec1b8f9d39"
+    },
+    "sha": "28227b6953a678c8d4ca282d5e0ecb980a12ca13690b6e0d957902bc83b4bd0e",
+    "api": "0.129.0+1.21.7",
+    "mc": "1.21.7",
+    "mods": {
+      "yet_another_config_lib_v3": "3.8.2+1.21.6-fabric",
+      "chatpatches": "217.6.16"
+    }
+  },
+  "V26": {
+    "target": "Chat Patches 8.0.1+26.1.2-fabric",
+    "addons": {
+      "yet_another_config_lib_v3-3.9.12+26.1-fabric.jar": "795b63c5c144dd61bcb1d531cf0a246e4eaed4c58fc8043769b522124a0eb39a",
+      "chatpatches-8.0.1+26.1.2-fabric.jar": "913ae8e7b65fc6e9a429eecff882a8e41c2dafdaceb7577c4fd2ae22da760f88"
+    },
+    "sha": "fa43865512e2e06628dc39ffb7bda9acc9551af3e1b7de15d9be864fe71fa622",
+    "api": "0.155.5+26.1.2",
+    "mc": "26.1.2",
+    "mods": {
+      "yet_another_config_lib_v3": "3.9.12+26.1-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V27": {
+    "target": "Chat Patches 8.0.1+26.2-fabric",
+    "addons": {
+      "chatpatches-8.0.1+26.2-fabric.jar": "7480cdf9692b2b1cb2194ec1ee6316a75ec6b34bd8f6726452d62df745815a49",
+      "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar": "21c0bafcc789a38b3c6d6243e9b01287170888ec0d4598c2b67b245e1a67416a"
+    },
+    "sha": "fdddb9412bed197d85878508f7e860c92db642c35b861a04f3cf7d987b0c9b3e",
+    "api": "0.161.2+26.2",
+    "mc": "26.2",
+    "mods": {
+      "yet_another_config_lib_v3": "3.9.12+26.2-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V28": {
+    "target": "Chat Patches 8.0.1+26.3-fabric",
+    "addons": {
+      "chatpatches-8.0.1+26.3-fabric.jar": "77bdf92230e72e5964f549ecf68ef7b22f7f408f51850559f8a9fda7171e6e6c",
+      "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar": "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454"
+    },
+    "sha": "feae1ef128e1243f090f78292635985f2f0bf0ecd94216b3a5dfbe067891cf06",
+    "api": "0.170.0+26.3",
+    "mc": "26.3",
+    "mods": {
+      "yet_another_config_lib_v3": "3.9.12+26.3-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V29": {
+    "target": "Chat Patches 8.0.1+26.4.1-fabric",
+    "addons": {
+      "yet_another_config_lib_v3-3.9.12+26.4-fabric.jar": "d7e29f1f9608f2d2a3c40e95e98e921d12d03959c77850f78da8f4255506b461",
+      "chatpatches-8.0.1+26.4.1-fabric.jar": "0384896e366faaa964081a71e28cb535d48e7fd0719c662dad094cba9efd5b68"
+    },
+    "sha": "1ce0d6faafc0a745242c666efecdc8882edddaf967e0e550a8ed0be0b8c5a3db",
+    "api": "0.170.1+26.4.1",
+    "mc": "26.4",
+    "mods": {
+      "yet_another_config_lib_v3": "3.9.12+26.4-fabric",
+      "chatpatches": "8.0.1"
+    }
+  },
+  "V30": {
+    "target": "Chat Patches 8.0.1+26.4.1-fabric",
+    "addons": {
+      "yet_another_config_lib_v3-3.9.12+26.4-fabric.jar": "d7e29f1f9608f2d2a3c40e95e98e921d12d03959c77850f78da8f4255506b461",
+      "chatpatches-8.0.1+26.4.1-fabric.jar": "0384896e366faaa964081a71e28cb535d48e7fd0719c662dad094cba9efd5b68"
+    },
+    "sha": "1af4ade123b9227571d590c37e28bb65ed7646a23bd68ce1d866a3505f534d98",
+    "api": "0.170.1+26.4.1",
+    "mc": "26.4.1",
+    "mods": {
+      "yet_another_config_lib_v3": "3.9.12+26.4-fabric",
+      "chatpatches": "8.0.1"
+    }
+  }
+}

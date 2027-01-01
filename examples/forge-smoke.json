@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Forge 1.20.1 单人聊天、专服重启与双端入服",
+  "tasks": [
+    { "id": "forge-smoke", "kind": "check", "mode": "full", "cases": ["chat", "N01"] }
+  ]
+}

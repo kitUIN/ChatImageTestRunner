@@ -1,0 +1,24 @@
+package chatimage.tests.input;
+
+import chatimage.tests.SoloClipboard;
+import java.awt.Toolkit;
+import java.awt.datatransfer.Clipboard;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+// Intercept only OS reads. The keyboard hook, flavor dispatch, encoding and insertion stay unmodified.
+@Mixin(value=@CLIPBOARD@.class,remap=false)
+abstract class VanillaSource implements SoloClipboard.Isolated {
+    @Inject(method="@CLIPMETHOD@", at=@At("HEAD"), cancellable=true, remap=false)
+    private void ciRead(CallbackInfoReturnable<String> cir) { cir.setReturnValue(SoloClipboard.text()); }
+}
+
+@Mixin(value=io.github.kituin.chatimage.paste.WindowsPasteCompat.class,remap=false)
+abstract class ImageSource implements SoloClipboard.Isolated {
+    @Redirect(method="doPaste", at=@At(value="INVOKE",
+        target="Ljava/awt/Toolkit;getSystemClipboard()Ljava/awt/datatransfer/Clipboard;"), remap=false)
+    private Clipboard ciSource(Toolkit toolkit) { return SoloClipboard.image(); }
+}

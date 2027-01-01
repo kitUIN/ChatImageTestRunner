@@ -1,0 +1,205 @@
+// Built against the official names for each target. The offline builder supplies only
+// the small version-specific API adapters and the pinned frame sampling implementation.
+package chatimage.tests;
+
+import com.google.gson.Gson;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import io.netty.channel.*;
+import java.lang.reflect.Field;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+@IMPORTS@
+
+public final class NativeSolo {
+    private static final Gson JSON = new Gson();
+    private static final Path OUT = java.nio.file.Paths.get(System.getenv("CHATIMAGE_EVIDENCE"));
+    private static final String WORLD = "CI-World-" + System.getProperty("chatimage.test.run");
+    private static Probe chat;
+    private static boolean launched, entered, closed;
+    private static long lastCommand = System.nanoTime();
+    private static int command = 1, ticks, step;
+    private static JsonObject cmd;
+    private static Map<String,Object> result;
+
+    private static void require(boolean ok, String problem) {
+        if (!ok) throw new IllegalStateException(problem);
+    }
+
+    private static void fail(Minecraft mc, Exception e) {
+        closed = true;
+        e.printStackTrace();
+        try {
+            Files.write(OUT.resolve("error.txt"), e.toString().getBytes(StandardCharsets.UTF_8));
+        } catch (IOException suppressed) { e.addSuppressed(suppressed); }
+        mc.stop();
+    }
+
+    private static void launch(Minecraft mc) {
+        @WORLD@
+    }
+
+    private static void save(String name, Object value) throws IOException {
+        Path file = OUT.resolve(name + ".tmp");
+        Files.write(file, JSON.toJson(value).getBytes(StandardCharsets.UTF_8), StandardOpenOption.CREATE_NEW);
+        Files.move(file, OUT.resolve(name + ".json"));
+    }
+
+    private static void snap(Minecraft mc, String name) throws IOException {
+        try (NativeImage frame = @SCREENSHOT@) {
+            frame.writeToFile(OUT.resolve(name + ".png"));
+        }
+    }
+
+    private static void event(String type, String message) throws IOException {
+        JsonObject obj = new JsonObject();
+        obj.addProperty("type", type);
+        obj.addProperty("message", message);
+        Files.write(OUT.resolve("events.jsonl"), (JSON.toJson(obj) + "\n").getBytes(StandardCharsets.UTF_8),
+                StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+    }
+
+    private static Channel gameChannel(Object connection) throws IllegalAccessException {
+        for (Class<?> cls = connection.getClass(); cls != null; cls = cls.getSuperclass()) {
+            for (Field field : cls.getDeclaredFields()) {
+                if (!Channel.class.isAssignableFrom(field.getType())) continue;
+                field.setAccessible(true);
+                Channel channel = (Channel)field.get(connection);
+                if (channel != null && channel.isActive()) return channel;
+            }
+        }
+        throw new IllegalStateException("No integrated game channel");
+    }
+
+    private static void join(Minecraft mc) throws Exception {
+        @SERVER@ server = mc.getSingleplayerServer();
+        require(mc.hasSingleplayerServer() && server != null &&
+                WORLD.equals(server.getWorldData().getLevelName()) && mc.player.isCreative(), "Wrong integrated world");
+        JsonObject world = new JsonObject();
+        world.addProperty("integrated", mc.hasSingleplayerServer());
+        world.addProperty("world", server.getWorldData().getLevelName());
+        world.addProperty("creative", mc.player.isCreative());
+        world.addProperty("published", server.isPublished());
+        world.addProperty("seed", server.overworld().getSeed());
+        save("world", world);
+        snap(mc, "world");
+        // Observe vanilla outgoing packets on this local connection. No direct sends.
+        gameChannel(mc.getConnection().getConnection()).pipeline().addBefore("packet_handler", "ci_solo",
+                new ChannelOutboundHandlerAdapter() {
+                    public void write(ChannelHandlerContext ctx, Object msg, ChannelPromise promise) throws Exception {
+                        if (msg instanceof @PACKET@) event("CHAT_SENT", ((@PACKET@)msg).@MESSAGE@());
+                        super.write(ctx, msg, promise);
+                    }
+                });
+        event("JOINED", "integrated");
+        entered = true;
+    }
+
+    private static void finish(Minecraft mc) throws Exception {
+        Object hud = mc.gui.getChat();
+        List<Map<String,String>> messages = new ArrayList<>();
+        for (Class<?> cls = hud.getClass(); cls != null; cls = cls.getSuperclass()) {
+            for (Field f : cls.getDeclaredFields()) {
+                if (!List.class.isAssignableFrom(f.getType()) || java.lang.reflect.Modifier.isStatic(f.getModifiers())) continue;
+                f.setAccessible(true);
+                List<?> list = (List<?>)f.get(hud);
+                if (list == null) continue;
+                for (Object entry : list) {
+                    if (!(entry instanceof @LINE@)) continue;
+                    Object content = ((@LINE@)entry).@CONTENT@();
+                    if (content instanceof @TEXT@)
+                        messages.add(Collections.singletonMap("text", ((@TEXT@)content).getString()));
+                }
+            }
+        }
+        result.put("messages", messages);
+        save(Integer.toString(command++), result);
+        cmd = null;
+        step = ticks = 0;
+        lastCommand = System.nanoTime();
+    }
+
+    private static void eventAt(long at, String action, String key, String url) {
+        if (!result.containsKey("hitTime")) {
+            result.put("hitTime", System.currentTimeMillis());
+            result.put("hit", true);
+        }
+    }
+
+    @TICK@
+        Minecraft mc = Minecraft.getInstance();
+        if (closed) return;
+        try {
+            require(System.nanoTime() - lastCommand < 270_000_000_000L, "Idle single-player observer");
+            if (!launched && mc.screen instanceof @TITLE@ && mc.getOverlay() == null && ++ticks >= 55) {
+                snap(mc, "title");
+                launched = true;
+                ticks = 0;
+                launch(mc);
+                return;
+            }
+            if (!launched || mc.player == null || mc.level == null || mc.getOverlay() != null || mc.player.tickCount < 35) return;
+            if (!entered) {
+                if (mc.screen != null) return;
+                join(mc);
+            }
+            if (cmd == null) {
+                Path file = OUT.resolve("commands/" + command + ".json");
+                if (!Files.isRegularFile(file)) return;
+                cmd = new JsonParser().parse(new String(Files.readAllBytes(file), StandardCharsets.UTF_8)).getAsJsonObject();
+                result = new LinkedHashMap<>();
+                result.put("cmd", cmd);
+            }
+            String op = cmd.get("op").getAsString();
+            ++ticks;
+            if ("stop".equals(op)) {
+                finish(mc);
+                closed = true;
+                mc.level.disconnect();
+                mc.clearLevel();
+                mc.stop();
+            } else if ("send".equals(op) || "type".equals(op)) {
+                String value = cmd.get("text").getAsString();
+                if (step == 0) {
+                    chat = null;
+                    if (mc.screen != null) mc.setScreen(null);
+                    result.put("binding", mc.options.keyChat.saveString());
+                    @KEY@.click(mc.options.keyChat.getKey());
+                    step = 1;
+                } else if (step == 1) {
+                    require(ticks < 50, "Chat binding did not open");
+                    if (!(mc.screen instanceof ChatScreen)) return;
+                    for (char ch : value.toCharArray()) mc.screen.charTyped(ch, 0);
+                    String actual = ((@EDIT@)mc.screen.getFocused()).getValue();
+                    require(value.equals(actual), "Truncated chat input");
+                    result.put("input", actual);
+                    ticks = 0;
+                    step = 2;
+                } else if (step == 2 && ticks >= 4) {
+                    snap(mc, command + "-input");
+                    mc.screen.keyPressed("send".equals(op) ? GLFW.GLFW_KEY_ENTER : GLFW.GLFW_KEY_ESCAPE, 0, 0);
+                    ticks = 0;
+                    step = 3;
+                } else if (step == 3 && ticks >= 16) finish(mc);
+            } else if ("look".equals(op) || "collect".equals(op)) {
+                if (step == 0) {
+                    chat = new Probe();
+                    mc.setScreen(chat);
+                    step = 1;
+                    ticks = 0;
+                } else if (step == 1 && ticks >= 10) {
+                    if ("look".equals(op)) { finish(mc); return; }
+                    chat.start(cmd.get("url").getAsString(), command);
+                    step = 2;
+                } else if (step == 2 && chat.phase == Phase.COMPLETE) finish(mc);
+            } else throw new IllegalArgumentException("Unknown command");
+        } catch (Exception e) { fail(mc, e); }
+    }
+
+    @RENDER@
+        Minecraft mc = Minecraft.getInstance();
+        if (closed || chat == null || mc.screen != chat || mc.getOverlay() != null || step != 2) return;
+        try { chat.sample(mc); } catch (Exception e) { fail(mc, e); }
+    }
+
+    @PROBE@

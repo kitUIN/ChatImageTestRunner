@@ -1,0 +1,157 @@
+package chatimage.tests;
+
+import com.google.gson.Gson;
+import io.github.kituin.ChatImageCode.protocol.Frame;
+import io.netty.buffer.ByteBuf;
+import io.netty.channel.*;
+import java.io.IOException;
+import java.lang.reflect.Field;
+import java.lang.reflect.Modifier;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.*;
+import java.security.MessageDigest;
+import java.util.*;
+
+final class SoloWire extends ChannelDuplexHandler {
+    private static final Gson JSON = new Gson();
+    private static final Path LOG = Paths.get(System.getenv("CHATIMAGE_EVIDENCE")).resolve("wire.jsonl");
+    private static long serial;
+    static volatile SoloWire active;
+    private volatile String delayed;
+    private volatile Object held;
+    private volatile String heldId;
+    private final Object listener;
+    volatile String lastRef, lastSend;
+    volatile int sends, stores;
+
+    SoloWire(Object listener) {
+        this.listener=listener;
+        active=this;
+    }
+
+    static synchronized void event(String key, Object... fields) {
+        Map<String,Object> data = new LinkedHashMap<>();
+        data.put("n",++serial);
+        data.put("time",System.nanoTime());
+        data.put("type",key);
+        for(int i=0;i<fields.length;i+=2) data.put((String)fields[i],fields[i+1]);
+        try {
+            Files.write(LOG,(JSON.toJson(data)+"\n").getBytes(StandardCharsets.UTF_8),
+                        StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+        } catch(IOException e) { throw new IllegalStateException(e); }
+    }
+
+    static String hex(byte[] bytes) {
+        StringBuilder sb = new StringBuilder();
+        for(byte b:bytes) sb.append(String.format(Locale.ROOT,"%02x",b&255));
+        return sb.toString();
+    }
+    static String sha(byte[] bytes) throws Exception {
+        return hex(MessageDigest.getInstance("SHA-256").digest(bytes));
+    }
+@RECEIVER@    @Override public void handlerAdded(ChannelHandlerContext ctx) { @CAPTURE@event("OBSERVING"); }
+
+    private static byte[] payload(Object packet, boolean outbound) throws Exception {
+        String channel = outbound ? "chatimage:v2_c2s" : "chatimage:v2_s2c";
+        // Older packets own a ByteBuf, modern game packets wrap one typed payload.
+        // Do not advance indices, release buffers or serialize packets twice.
+        List<Object> fields = new ArrayList<>();
+        fields.add(packet);
+        boolean match=false;
+        byte[] body = null;
+        for (int i=0;i<fields.size();i++) {
+            Object owner=fields.get(i);
+            for (Field field: owner.getClass().getDeclaredFields()) {
+                if (Modifier.isStatic(field.getModifiers()) || field.getType().isPrimitive()) continue;
+                field.setAccessible(true);
+                Object value=field.get(owner);
+                if (value==null) continue;
+                if (value instanceof ByteBuf) {
+                    ByteBuf buf=(ByteBuf)value;
+                    if (buf.readableBytes()<=Frame.MAX_FRAME) {
+                        body=new byte[buf.readableBytes()];
+                        buf.getBytes(buf.readerIndex(),body);
+                    }
+                } else if (value instanceof byte[]) {
+                    body=(byte[])value;
+                } else if (channel.equals(value.toString()) || value.toString().contains(channel+"]")) {
+                    match=true;
+                }
+                if (i==0 && (value.getClass().getName().contains("Payload")
+                        || value.getClass().getName().startsWith("io.github.kituin.chatimage.network."))) {
+                    fields.add(value);
+                }
+            }
+        }
+        if (!match) return null;
+        if(body==null) throw new IllegalStateException("Missing V2 payload bytes");
+        return body;
+    }
+
+    private static String text(Object packet) throws Exception {
+        for(Field f:packet.getClass().getDeclaredFields()){
+            if (f.getType()==String.class && !Modifier.isStatic(f.getModifiers())){
+                f.setAccessible(true);
+                return (String)f.get(packet);
+            }
+        }
+        throw new IllegalStateException("Missing string in "+packet.getClass().getName());
+    }
+
+    private void observe(String operation, Object packet) throws Exception {
+        String line=text(packet);
+        if (io.github.kituin.ChatImageCode.ImageAccess.containsLocalUri(line) ||
+                line.contains("\\") || line.contains("ci-draft://")) {
+            event("UNSAFE","operation",operation);
+            throw new IllegalStateException("Private draft reached "+operation);
+        }
+        if ("SEND".equals(operation)) { sends++; lastSend=line; }
+        event(operation,"text",line);
+    }
+    void delay(Path source) throws Exception {
+        if (delayed!=null || held!=null) throw new IllegalStateException("Already holding STORED");
+        delayed=sha(Files.readAllBytes(source));
+        event("DELAY","sha",delayed);
+    }
+    boolean waiting() { return held!=null; }
+    @SuppressWarnings({"unchecked","rawtypes"})
+    void deliver() {
+        Object original=held;
+        if (original==null) throw new IllegalStateException("No deferred STORED");
+        held=null;
+        @HANDLE@
+    }
+
+    private boolean frame(Object packet, boolean outgoing) throws Exception {
+        byte[] bytes = payload(packet,outgoing);
+        if (bytes==null) return false;
+        Frame f=Frame.decode(bytes);
+        f.checkDirection(outgoing);
+        String id=f.id.toString(), hash=f.hash==null?null:hex(f.hash);
+        boolean hold=f.type==Frame.STORED && hash!=null && hash.equals(delayed);
+        String raw=f.type==Frame.DATA ? sha(f.unpack(f.codec)) : null;
+        event("V2","out",outgoing,"id",id,"kind",f.type,"size",f.size,"sha",hash,"ref",f.ref,
+                "chunk",f.chunkSize,"index",f.index,"len",f.rawLen,"raw",raw,"next",f.next,"held",hold);
+        if (f.type==Frame.STORED) {
+            lastRef=f.ref; stores++;
+            if(hold) {
+                heldId=id; delayed=null; held=packet;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    @Override public void write(ChannelHandlerContext ctx,Object msg,ChannelPromise promise) throws Exception {
+        if (msg instanceof @OUT@) frame(msg,true);
+        if (msg instanceof @SEND@) observe("SEND",msg);
+        if (msg instanceof @SUGGEST@) observe("SUGGEST",msg);
+        @PREVIEW@
+        @COMMAND@
+        super.write(ctx,msg,promise);
+    }
+    @Override public void channelRead(ChannelHandlerContext ctx,Object msg) throws Exception {
+        if (msg instanceof @IN@ && frame(msg,false)) return;
+        super.channelRead(ctx,msg);
+    }
+}

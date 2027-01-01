@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Runner.Core/Runner.Core.csproj" />
+    <ProjectReference Include="../Runner.Multiplayer/Runner.Multiplayer.csproj" />
+    <ProjectReference Include="../Runner.Testing/Runner.Testing.csproj" />
+    <ProjectReference Include="../Runner.Reporting/Runner.Reporting.csproj" />
+    <ProjectReference Include="../Runner.Storage/Runner.Storage.csproj" />
+  </ItemGroup>
+</Project>

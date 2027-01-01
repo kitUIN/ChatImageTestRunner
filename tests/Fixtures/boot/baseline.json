@@ -1,0 +1,30 @@
+{
+  "report": "20261229-154621-7eaae87f",
+  "plan_id": "2856e670f1e18e19bb5881d68e231e7b992b2e1ef44140b2cf1f1eedc65dbdf8",
+  "task_id": "L2-ccc39be600506e5cdc3df802",
+  "session_id": "20261229-154622-eb287be2",
+  "case_id": "boot",
+  "target": "forge-1.20",
+  "runtime_mc": "1.20.1",
+  "loader_version": "47.4.32",
+  "java": 17,
+  "jar": "ChatImage-2.0.0+1.20.1+forge.jar",
+  "sha256": "a2afbede5e956cbefc8afc5930c04ba917b56b5e5d3498c592af0c360728385b",
+  "core_sha256": "73942b66b9f9789355931cc52dba51f88275b9d49552f8ba42082bcf50851e4a",
+  "driver_sha256": "9a435d1882d67b953e830137131d9f56281f923bcd5aa51facc7dc7b9eb4db66",
+  "client_sha256": "bb9c8b89d6ec14ada5b9c7bd46c9465f6cda655e6dac5a9dd4ebf0d53d0c88c3",
+  "dependencies": {
+    "libraries": "88620c62453d73d0c1530b9ecc3c947fa0a7250bb24e39c7da0855814d91dea5",
+    "version": "2fd6966ab8f75942995164e4e50e748e235869145c80a1b40a6b7e8819810fc4",
+    "client": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f",
+    "assets": "710bcc681cb1acccd5c68c30be4a10a8515c52cdf319cd98b2b74ceb57905285",
+    "classpath": "f5c96b83204f41fe05e6a8448d7e42e3e2be0ec61a44e9b88984ef4b8da28d39"
+  },
+  "exit_code": 0,
+  "status": "PASS",
+  "expected": "实际 MC、加载器及模组来源与计划一致，ChatImage 只加载一份，无致命依赖或 Mixin 错误",
+  "observed": "All adapter assertions passed and the process exited cleanly",
+  "frame_sha256": "fe5e8c61f86ae98e0be090bec71503290fbea6cefa445c25f3910c7f11075331",
+  "original_log_sha256": "b754fcd7da8e1d8d3cbfaa00dc636ee25b063759b40f24e9a5a876214abe1ebf",
+  "extracted_log_sha256": "5f84256a2d9743723942490e2fa733a113265d1e38ced2ef759d516b9960ed2e"
+}

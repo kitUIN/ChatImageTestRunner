@@ -1,0 +1,28 @@
+package chatimage.tests.mixin;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import chatimage.tests.*;
+@Mixin(targets="net.minecraft.client.Minecraft",remap=false)
+abstract class GameMixin {
+ @Inject(method="tick()V", at=@At("TAIL"),remap=false)
+ private void ciTick(CallbackInfo c){ChatProbe.tick();}
+ @Inject(method="runTick(Z)V", at=@At("HEAD"),remap=false)
+ private void ciRender(boolean b,CallbackInfo c){ChatProbe.beginFrame();}
+ @Inject(method="runTick(Z)V", at=@At("TAIL"), remap=false)
+ private void ciFrame(boolean b,CallbackInfo c){ChatProbe.frame();}
+}
+
+@Mixin(value=net.minecraft.client.MouseHandler.class,remap=false)
+abstract class PointerMixin {
+    @Inject(method="getScaledXPos(Lcom/mojang/blaze3d/platform/Window;)D",at=@At("HEAD"),cancellable=true)
+    private void px(com.mojang.blaze3d.platform.Window w,org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<Double> r){r.setReturnValue((double)ChatProbe.cursor(true));}
+    @Inject(method="getScaledYPos(Lcom/mojang/blaze3d/platform/Window;)D",at=@At("HEAD"),cancellable=true)
+    private void py(com.mojang.blaze3d.platform.Window w,org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<Double> r){r.setReturnValue((double)ChatProbe.cursor(false));}
+}
+@Mixin(value=io.github.kituin.chatimage.preview.ImagePreview.class,remap=false)
+abstract class ObserveMixin {
+    @Inject(method="drawn",at=@At("HEAD"))
+    private void inspect(CallbackInfo ci){ChatProbe.drawn((io.github.kituin.chatimage.preview.ImagePreview)(Object)this);}
+}

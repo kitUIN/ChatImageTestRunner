@@ -1,0 +1,28 @@
+package chatimage.tests;
+
+import java.awt.datatransfer.*;
+
+public final class SoloClipboard {
+    public interface Isolated {}
+    private static final Clipboard LOCAL = new Clipboard("ChatImage isolated fixtures");
+    static int reads, images;
+    private static String fallback = "";
+
+    public static String text() { reads++; return fallback; }
+    public static Clipboard image() { images++; return LOCAL; }
+    static void prepare(final DataFlavor type, final Object value, String text) {
+        // Never request clipboard data unless both source substitutions are present.
+        if (!Isolated.class.isAssignableFrom(@CLIPBOARD@.class)
+                || !Isolated.class.isAssignableFrom(io.github.kituin.chatimage.paste.WindowsPasteCompat.class))
+            throw new IllegalStateException("Missing isolated clipboard mixins");
+        fallback = text;
+        LOCAL.setContents(new Transferable() {
+            public DataFlavor[] getTransferDataFlavors() { return new DataFlavor[]{type}; }
+            public boolean isDataFlavorSupported(DataFlavor f) { return type.equals(f); }
+            public Object getTransferData(DataFlavor f) throws UnsupportedFlavorException {
+                if (!isDataFlavorSupported(f)) throw new UnsupportedFlavorException(f);
+                return value;
+            }
+        }, null);
+    }
+}

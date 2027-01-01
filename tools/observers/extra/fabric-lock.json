@@ -1,0 +1,312 @@
+{
+  "V01": {
+    "sources": {
+      "ChatProbe.java": "fd7849a83d16fcb2080cf996ef9f336353c494f25b1426b7ce8dcba5079e69d8",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.16.5-net.fabricmc.yarn.1_16_5.1.16.5+build.10-v2/minecraft-merged-1.16.5-net.fabricmc.yarn.1_16_5.1.16.5+build.10-v2.jar",
+    "apiSha": "8af3a51057c33a262b256ed31cdc4d143a976e25919bab0b9229880278386663",
+    "mapping": "1.16.5/net.fabricmc.yarn.1_16_5.1.16.5+build.10-v2/mappings.tiny",
+    "mapSha": "34bd7570914cfe04205e49a43e33b4bb71a28953eaa729ee98292a84c0040190"
+  },
+  "V02": {
+    "sources": {
+      "ChatProbe.java": "4b415867f51c3f0fe0112a9ed63dc7fe9de4c7ee17020a6f33496520aebd121a",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.18.2-net.fabricmc.yarn.1_18_2.1.18.2+build.4-v2/minecraft-merged-1.18.2-net.fabricmc.yarn.1_18_2.1.18.2+build.4-v2.jar",
+    "apiSha": "c13d2deb591d91b9b4bc367014f7fff906dce7c03473a1da213dd22b47503cea",
+    "mapping": "1.18.2/net.fabricmc.yarn.1_18_2.1.18.2+build.4-v2/mappings.tiny",
+    "mapSha": "983b1b25dc18b3ee678e35fd372ae423b42dceb299a00e046c186e9521da0dee"
+  },
+  "V03": {
+    "sources": {
+      "ChatProbe.java": "5a16dfcf4503ca578b21f1a51c5a238a67a787b4d6f9e30744a30795e8788ab5",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.19-net.fabricmc.yarn.1_19.1.19+build.4-v2/minecraft-merged-1.19-net.fabricmc.yarn.1_19.1.19+build.4-v2.jar",
+    "apiSha": "f23455c3bf08c1c801c131af7ab181523aa058c6c802bb5a8f20a418bf0b999d",
+    "mapping": "1.19/net.fabricmc.yarn.1_19.1.19+build.4-v2/mappings.tiny",
+    "mapSha": "02cdf39e2788e10cd54df66948f36bc173e4eae5c9da4adfd63d4a6ad6f2c039"
+  },
+  "V04": {
+    "sources": {
+      "ChatProbe.java": "f41dfac8c752fcd5ca1bcdb07eb3b490153ffedd195c176999f78bf93bf3d4c3",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.19.1-net.fabricmc.yarn.1_19_1.1.19.1+build.6-v2/minecraft-merged-1.19.1-net.fabricmc.yarn.1_19_1.1.19.1+build.6-v2.jar",
+    "apiSha": "8c5e05c2ea4b93b0b420340b594d3a2c5102377bf08e7f7e0faa9fbcad326c67",
+    "mapping": "1.19.1/net.fabricmc.yarn.1_19_1.1.19.1+build.6-v2/mappings.tiny",
+    "mapSha": "00421a31ceef92ffc80348873366f9633f1ba8133b9d6355b2eb3f377431f046"
+  },
+  "V05": {
+    "sources": {
+      "ChatProbe.java": "f41dfac8c752fcd5ca1bcdb07eb3b490153ffedd195c176999f78bf93bf3d4c3",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.19.2-net.fabricmc.yarn.1_19_2.1.19.2+build.28-v2/minecraft-merged-1.19.2-net.fabricmc.yarn.1_19_2.1.19.2+build.28-v2.jar",
+    "apiSha": "c4031570d7313eb8be8f165fafa3b00bc7d710fe5a74a464256940c91eecc847",
+    "mapping": "1.19.2/net.fabricmc.yarn.1_19_2.1.19.2+build.28-v2/mappings.tiny",
+    "mapSha": "679c7c787c3d2e946064c70928e12d3126b20b21d0ddb1997e2c88c52989e4e5"
+  },
+  "V06": {
+    "sources": {
+      "ChatProbe.java": "84db8c03735d44d61b46caf216afea1cba21098e38c0e2cddcd33a5068e419b8",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.19.3-net.fabricmc.yarn.1_19_3.1.19.3+build.5-v2/minecraft-merged-1.19.3-net.fabricmc.yarn.1_19_3.1.19.3+build.5-v2.jar",
+    "apiSha": "1d93dfd44b3d53c4c913b0e050305bad33019899614153b8a28b523661f139ea",
+    "mapping": "1.19.3/net.fabricmc.yarn.1_19_3.1.19.3+build.5-v2/mappings.tiny",
+    "mapSha": "867d67422d46f41f191a611728dae7dc73d06a276bc843e824c4edc81c893ebd"
+  },
+  "V07": {
+    "sources": {
+      "ChatProbe.java": "84db8c03735d44d61b46caf216afea1cba21098e38c0e2cddcd33a5068e419b8",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.19.4-net.fabricmc.yarn.1_19_4.1.19.4+build.1-v2/minecraft-merged-1.19.4-net.fabricmc.yarn.1_19_4.1.19.4+build.1-v2.jar",
+    "apiSha": "3dd03d113730503de78c2dc04bbcf185b17da5648020fd5cc8fdd3bf9764107c",
+    "mapping": "1.19.4/net.fabricmc.yarn.1_19_4.1.19.4+build.1-v2/mappings.tiny",
+    "mapSha": "af28773f2d25eeb154fc98a964c623a9cc2e8766525e227fc864209c86ab9563"
+  },
+  "V08": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20-net.fabricmc.yarn.1_20.1.20+build.1-v2/minecraft-merged-1.20-net.fabricmc.yarn.1_20.1.20+build.1-v2.jar",
+    "apiSha": "231d6dc321d20c20c3b9d356af7beb7bb11a3f0092f03469e2153776df53ff59",
+    "mapping": "1.20/net.fabricmc.yarn.1_20.1.20+build.1-v2/mappings.tiny",
+    "mapSha": "c38466759bb7d42e84209393a186c60a9ff044e84e2f25f6100b6e67bdec125e"
+  },
+  "V09": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20-net.fabricmc.yarn.1_20.1.20+build.1-v2/minecraft-merged-1.20-net.fabricmc.yarn.1_20.1.20+build.1-v2.jar",
+    "apiSha": "231d6dc321d20c20c3b9d356af7beb7bb11a3f0092f03469e2153776df53ff59",
+    "mapping": "1.20/net.fabricmc.yarn.1_20.1.20+build.1-v2/mappings.tiny",
+    "mapSha": "c38466759bb7d42e84209393a186c60a9ff044e84e2f25f6100b6e67bdec125e"
+  },
+  "V10": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/minecraft-merged-1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2.jar",
+    "apiSha": "497eff176523de3d161160c90625987081366c11ef4c48025186360847ee44c5",
+    "mapping": "1.20.3/net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/mappings.tiny",
+    "mapSha": "1d73222f08d34bcac31a33ca9d360682f1f5d5dff8b58182d14f867e0caf168e"
+  },
+  "V11": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/minecraft-merged-1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2.jar",
+    "apiSha": "497eff176523de3d161160c90625987081366c11ef4c48025186360847ee44c5",
+    "mapping": "1.20.3/net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/mappings.tiny",
+    "mapSha": "1d73222f08d34bcac31a33ca9d360682f1f5d5dff8b58182d14f867e0caf168e"
+  },
+  "V12": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/minecraft-merged-1.20.3-net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2.jar",
+    "apiSha": "497eff176523de3d161160c90625987081366c11ef4c48025186360847ee44c5",
+    "mapping": "1.20.3/net.fabricmc.yarn.1_20_3.1.20.3+build.1-v2/mappings.tiny",
+    "mapSha": "1d73222f08d34bcac31a33ca9d360682f1f5d5dff8b58182d14f867e0caf168e"
+  },
+  "V13": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20.5-net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2/minecraft-merged-1.20.5-net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2.jar",
+    "apiSha": "11468a3f83b67cb151e8717aa87910320a64bfafdda2766a91e35ed4c882460c",
+    "mapping": "1.20.5/net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2/mappings.tiny",
+    "mapSha": "6c3d1f05958e49fd880eaaf53a0e14d2edeb470bd752180f8a76c4808de7565c"
+  },
+  "V14": {
+    "sources": {
+      "ChatProbe.java": "94f477f5451b907685cce721da69b1f980c888cf772aa0ea6c2f692402c62779",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.20.5-net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2/minecraft-merged-1.20.5-net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2.jar",
+    "apiSha": "11468a3f83b67cb151e8717aa87910320a64bfafdda2766a91e35ed4c882460c",
+    "mapping": "1.20.5/net.fabricmc.yarn.1_20_5.1.20.5+build.1-v2/mappings.tiny",
+    "mapSha": "6c3d1f05958e49fd880eaaf53a0e14d2edeb470bd752180f8a76c4808de7565c"
+  },
+  "V15": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21-net.fabricmc.yarn.1_21.1.21+build.2-v2/minecraft-merged-1.21-net.fabricmc.yarn.1_21.1.21+build.2-v2.jar",
+    "apiSha": "d6ca175626e011731e6f3334cef5d16b1b39384450cfd81a8e0f0e7463e77a19",
+    "mapping": "1.21/net.fabricmc.yarn.1_21.1.21+build.2-v2/mappings.tiny",
+    "mapSha": "0f574b6d83bc3c540b6cc5d4100d0c36d8bdc8bb992604f165d54ed987ac2f2c"
+  },
+  "V16": {
+    "sources": {
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21-net.fabricmc.yarn.1_21.1.21+build.2-v2/minecraft-merged-1.21-net.fabricmc.yarn.1_21.1.21+build.2-v2.jar",
+    "apiSha": "d6ca175626e011731e6f3334cef5d16b1b39384450cfd81a8e0f0e7463e77a19",
+    "mapping": "1.21/net.fabricmc.yarn.1_21.1.21+build.2-v2/mappings.tiny",
+    "mapSha": "0f574b6d83bc3c540b6cc5d4100d0c36d8bdc8bb992604f165d54ed987ac2f2c"
+  },
+  "V17": {
+    "sources": {
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.2-net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2/minecraft-merged-1.21.2-net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2.jar",
+    "apiSha": "84a5134188fa0099b0f8266149542855db42123028a29997a1659327de438710",
+    "mapping": "1.21.2/net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2/mappings.tiny",
+    "mapSha": "789dc7de762f26ff5d0c839bc10180dbc57f95219d1d3e38819e91fd54abceb4"
+  },
+  "V18": {
+    "sources": {
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.2-net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2/minecraft-merged-1.21.2-net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2.jar",
+    "apiSha": "84a5134188fa0099b0f8266149542855db42123028a29997a1659327de438710",
+    "mapping": "1.21.2/net.fabricmc.yarn.1_21_2.1.21.2+build.1-v2/mappings.tiny",
+    "mapSha": "789dc7de762f26ff5d0c839bc10180dbc57f95219d1d3e38819e91fd54abceb4"
+  },
+  "V19": {
+    "sources": {
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2/minecraft-merged-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.jar",
+    "apiSha": "56214e75fe8e26d70c8e7e9e987b393f1dc2edc8a90fc37d4fc8ee908bafc4a1",
+    "mapping": "1.21.4/net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2/mappings.tiny",
+    "mapSha": "573cc0478a8c874fb2cd4c5ac9c34da96717e96069959715b8143f5d95d42f3a"
+  },
+  "V20": {
+    "sources": {
+      "ChatProbe.java": "b7549318e4bfb30405260b53d1eac6e66b8c965de4b0df7e1339927e0f5bb649",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.5-net.fabricmc.yarn.1_21_5.1.21.5+build.1-v2/minecraft-merged-1.21.5-net.fabricmc.yarn.1_21_5.1.21.5+build.1-v2.jar",
+    "apiSha": "34ed0c039f1d0350ef421a3a63e151004e471ca527d5d43a6382e91af0008bea",
+    "mapping": "1.21.5/net.fabricmc.yarn.1_21_5.1.21.5+build.1-v2/mappings.tiny",
+    "mapSha": "68fc0529a81ee54189c85732f21098b8275691b8662fad1c2d094d7dba9b9905"
+  },
+  "V21": {
+    "sources": {
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/minecraft-merged-1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2.jar",
+    "apiSha": "4ab1ae5bd66cd2e5900817a7ede80ba11e0967e14ed5b82b2bcc7f6e783101a6",
+    "mapping": "1.21.6/net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/mappings.tiny",
+    "mapSha": "30556a3220318de5ed7e5e66b4d033a79c764c77a479ab3c3a809d855536dcd9"
+  },
+  "V22": {
+    "sources": {
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/minecraft-merged-1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2.jar",
+    "apiSha": "4ab1ae5bd66cd2e5900817a7ede80ba11e0967e14ed5b82b2bcc7f6e783101a6",
+    "mapping": "1.21.6/net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/mappings.tiny",
+    "mapSha": "30556a3220318de5ed7e5e66b4d033a79c764c77a479ab3c3a809d855536dcd9"
+  },
+  "V23": {
+    "sources": {
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/minecraft-merged-1.21.6-net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2.jar",
+    "apiSha": "4ab1ae5bd66cd2e5900817a7ede80ba11e0967e14ed5b82b2bcc7f6e783101a6",
+    "mapping": "1.21.6/net.fabricmc.yarn.1_21_6.1.21.6+build.1-v2/mappings.tiny",
+    "mapSha": "30556a3220318de5ed7e5e66b4d033a79c764c77a479ab3c3a809d855536dcd9"
+  },
+  "V24": {
+    "sources": {
+      "ChatProbe.java": "b9252bd7180397f6e19be930dabae924e6f12aa7b8dcba71e8d5069bb71b3b89",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.9-net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2/minecraft-merged-1.21.9-net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2.jar",
+    "apiSha": "bff2e4c424df4a9367cdda8bc241a2b7ca1e82b40c0070d9a82cfe617661281d",
+    "mapping": "1.21.9/net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2/mappings.tiny",
+    "mapSha": "33f09a4623873b16f5b490e6c2fd1d378cd6ddb51d6754893d731c7314c2b32a"
+  },
+  "V25": {
+    "sources": {
+      "ChatProbe.java": "b9252bd7180397f6e19be930dabae924e6f12aa7b8dcba71e8d5069bb71b3b89",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "api": "minecraftMaven/net/minecraft/minecraft-merged/1.21.9-net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2/minecraft-merged-1.21.9-net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2.jar",
+    "apiSha": "bff2e4c424df4a9367cdda8bc241a2b7ca1e82b40c0070d9a82cfe617661281d",
+    "mapping": "1.21.9/net.fabricmc.yarn.1_21_9.1.21.9+build.1-v2/mappings.tiny",
+    "mapSha": "33f09a4623873b16f5b490e6c2fd1d378cd6ddb51d6754893d731c7314c2b32a"
+  },
+  "V26": {
+    "sources": {
+      "ChatProbe.java": "2f37910a91b3b9279f20a63ec12ac0b6f7f5dde2f027fa17d8302bc3fb107ab8",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced"
+    }
+  },
+  "V27": {
+    "sources": {
+      "ChatProbe.java": "7f2e20863c0e09dcd60d7f5fae81a5faf9d32b2236701f7fdb924270c898ec36",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced"
+    }
+  },
+  "V28": {
+    "sources": {
+      "ChatProbe.java": "7f2e20863c0e09dcd60d7f5fae81a5faf9d32b2236701f7fdb924270c898ec36",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced"
+    }
+  },
+  "V29": {
+    "sources": {
+      "ChatProbe.java": "3c75dc014e9cebaed9bc95fb486453dda409b69563d920ad27c11046b6ead002",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced"
+    }
+  },
+  "V30": {
+    "sources": {
+      "ChatProbe.java": "3c75dc014e9cebaed9bc95fb486453dda409b69563d920ad27c11046b6ead002",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced"
+    }
+  }
+}

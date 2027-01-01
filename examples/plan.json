@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "ChatImage 启动回归",
+  "tasks": [
+    { "id": "smoke", "kind": "check", "mode": "fast", "cases": ["boot"] }
+  ]
+}

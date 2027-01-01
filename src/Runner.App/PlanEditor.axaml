@@ -1,0 +1,60 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:app="using:Runner.App"
+             x:Class="Runner.App.PlanEditor" x:DataType="app:Dashboard">
+  <StackPanel Spacing="10">
+    <Border Classes="card">
+      <StackPanel Spacing="12">
+        <Grid ColumnDefinitions="*,2*" ColumnSpacing="16">
+          <StackPanel Spacing="6">
+            <TextBlock Classes="label" Text="{DynamicResource UIMode}" />
+            <ComboBox x:Name="Mode" HorizontalAlignment="Stretch" SelectionChanged="SelectionChanged">
+              <ComboBoxItem Content="fast" />
+              <ComboBoxItem Content="full" />
+              <ComboBoxItem Content="release" />
+            </ComboBox>
+          </StackPanel>
+          <StackPanel Grid.Column="1" Spacing="6">
+            <TextBlock Classes="label" Text="{DynamicResource UISelection}" />
+            <ComboBox x:Name="Selection" HorizontalAlignment="Stretch" SelectionChanged="SelectionChanged">
+              <ComboBoxItem Content="{DynamicResource UIDefaultCases}" />
+              <ComboBoxItem Content="{DynamicResource UIExplicitCases}" />
+              <ComboBoxItem x:Name="ByChanges" Content="{DynamicResource UIByChanges}" />
+            </ComboBox>
+          </StackPanel>
+        </Grid>
+        <TextBlock Classes="detail" Text="{DynamicResource UIModeHint}" />
+        <StackPanel x:Name="Cases" Spacing="8" IsVisible="False">
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <Button Click="SelectAll" Content="{DynamicResource UISelectAll}" />
+            <Button Click="Deselect" Content="{DynamicResource UIDeselect}" />
+          </StackPanel>
+          <WrapPanel x:Name="Choices" />
+        </StackPanel>
+        <StackPanel x:Name="Changes" Spacing="8" IsVisible="False">
+          <TextBox x:Name="Paths" AcceptsReturn="True" MinHeight="96" MaxHeight="200" Classes="mono"
+                   Watermark="{DynamicResource UIChangedPaths}" TextWrapping="Wrap" MaxLength="1048576"
+                   TextChanged="InputsChanged" />
+          <WrapPanel>
+            <Button Content="{DynamicResource UIImportPaths}" Click="ImportPaths" Margin="0,0,8,0" />
+            <TextBox x:Name="BaseRevision" Text="HEAD" Width="135" Margin="0,0,8,0" Watermark="Git ref" />
+            <Button x:Name="LoadGit" Content="{DynamicResource UIGitChanges}" Click="ReadGit" />
+          </WrapPanel>
+        </StackPanel>
+        <CheckBox x:Name="FromSource" Content="{DynamicResource UIFromSource}" />
+        <WrapPanel>
+          <Button x:Name="PreviewButton" Content="{DynamicResource UIPreview}" Click="Preview" Margin="0,0,8,4" />
+          <Button x:Name="RunButton" Classes="accent" Content="{DynamicResource UIRunPlan}" Click="Run" Margin="0,0,0,4" />
+        </WrapPanel>
+      </StackPanel>
+    </Border>
+    <TextBlock Classes="detail" Text="{DynamicResource UIReadOnly}" />
+    <Border Classes="card" x:Name="PlanPreview" IsVisible="False">
+      <StackPanel Spacing="10">
+        <TextBlock Classes="section" x:Name="Summary" TextWrapping="Wrap" />
+        <SelectableTextBlock x:Name="Sessions" TextWrapping="Wrap" />
+        <TextBlock Classes="detail" x:Name="Dependencies" />
+      </StackPanel>
+    </Border>
+  </StackPanel>
+</UserControl>

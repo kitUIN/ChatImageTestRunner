@@ -1,0 +1,2620 @@
+{
+  "Jvm": [
+    "-Djava.net.preferIPv6Addresses=system",
+    "-DignoreList=bootstraplauncher,securejarhandler,asm-commons,asm-util,asm-analysis,asm-tree,asm,JarJarFileSystems,client-extra,fmlcore,javafmllanguage,lowcodelanguage,mclanguage,forge-,${version_name}.jar",
+    "-DmergeModules=jna-5.10.0.jar,jna-platform-5.10.0.jar",
+    "-DlibraryDirectory=${library_directory}",
+    "-p",
+    "${library_directory}/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar${classpath_separator}${library_directory}/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar${classpath_separator}${library_directory}/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar${classpath_separator}${library_directory}/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar${classpath_separator}${library_directory}/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+    "--add-modules",
+    "ALL-MODULE-PATH",
+    "--add-opens",
+    "java.base/java.util.jar=cpw.mods.securejarhandler",
+    "--add-opens",
+    "java.base/java.lang.invoke=cpw.mods.securejarhandler",
+    "--add-exports",
+    "java.base/sun.security.util=cpw.mods.securejarhandler",
+    "--add-exports",
+    "jdk.naming.dns/com.sun.jndi.dns=java.naming"
+  ],
+  "Game": [
+    "--launchTarget",
+    "forgeclient",
+    "--fml.forgeVersion",
+    "47.4.32",
+    "--fml.mcVersion",
+    "1.20.1",
+    "--fml.forgeGroup",
+    "net.minecraftforge",
+    "--fml.mcpVersion",
+    "20230612.114412"
+  ],
+  "ClassPath": [
+    "libraries/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar",
+    "libraries/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar",
+    "libraries/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar",
+    "libraries/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar",
+    "libraries/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar",
+    "libraries/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar",
+    "libraries/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+    "libraries/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar",
+    "libraries/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar",
+    "libraries/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+    "libraries/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar",
+    "libraries/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+    "libraries/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+    "libraries/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+    "libraries/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar",
+    "libraries/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar",
+    "libraries/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+    "libraries/net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+    "libraries/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar",
+    "libraries/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar",
+    "libraries/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar",
+    "libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+    "libraries/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar",
+    "libraries/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar",
+    "libraries/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar",
+    "libraries/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+    "libraries/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+    "libraries/net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar",
+    "libraries/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar",
+    "libraries/com/github/oshi/oshi-core/6.2.2/oshi-core-6.2.2.jar",
+    "libraries/com/google/code/gson/gson/2.10/gson-2.10.jar",
+    "libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+    "libraries/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar",
+    "libraries/com/ibm/icu/icu4j/71.1/icu4j-71.1.jar",
+    "libraries/com/mojang/authlib/4.0.43/authlib-4.0.43.jar",
+    "libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+    "libraries/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar",
+    "libraries/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar",
+    "libraries/com/mojang/logging/1.1.1/logging-1.1.1.jar",
+    "libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+    "libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar",
+    "libraries/commons-codec/commons-codec/1.15/commons-codec-1.15.jar",
+    "libraries/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+    "libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar",
+    "libraries/io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar",
+    "libraries/io/netty/netty-codec/4.1.82.Final/netty-codec-4.1.82.Final.jar",
+    "libraries/io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar",
+    "libraries/io/netty/netty-handler/4.1.82.Final/netty-handler-4.1.82.Final.jar",
+    "libraries/io/netty/netty-resolver/4.1.82.Final/netty-resolver-4.1.82.Final.jar",
+    "libraries/io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.jar",
+    "libraries/io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.jar",
+    "libraries/io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.jar",
+    "libraries/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar",
+    "libraries/net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.jar",
+    "libraries/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar",
+    "libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+    "libraries/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar",
+    "libraries/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+    "libraries/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar",
+    "libraries/org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar",
+    "libraries/org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar",
+    "libraries/org/apache/logging/log4j/log4j-core/2.19.0/log4j-core-2.19.0.jar",
+    "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.19.0/log4j-slf4j2-impl-2.19.0.jar",
+    "libraries/org/joml/joml/1.10.5/joml-1.10.5.jar",
+    "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows.jar",
+    "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+    "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows.jar",
+    "libraries/org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar"
+  ],
+  "Files": [
+    {
+      "Path": "assets/indexes/5.json",
+      "Sha256": "710bcc681cb1acccd5c68c30be4a10a8515c52cdf319cd98b2b74ceb57905285",
+      "Size": 413267
+    },
+    {
+      "Path": "assets/objects/01/01564e4a93458fdc78544743528f31bd0ee1335e",
+      "Sha256": "8b7602fae66ac831c479d4a476ebf1bcc7f93296c933c52b716e1d1661b9c407",
+      "Size": 664321
+    },
+    {
+      "Path": "assets/objects/09/09fc4bb8b59416d1bd941aa1f3cda0e58d8b1e38",
+      "Sha256": "0cdf0d2defa568d670d0a098dbf06e69ef042cec259073a7434f56eb48847733",
+      "Size": 507741
+    },
+    {
+      "Path": "assets/objects/14/144191232b81d0fb1c4f9a7206f7e3fc0d4a2b94",
+      "Sha256": "42b18ec60f54ed758fbd382790dc4fdc8fcd124accf135a56636bab2622a1b54",
+      "Size": 19950
+    },
+    {
+      "Path": "assets/objects/14/1480c062cb7ff8ef635875401f959af86b6d01dd",
+      "Sha256": "7ef30387ff97677489d1a6d82248e140976a91a17255480d99280d19ba422733",
+      "Size": 876499
+    },
+    {
+      "Path": "assets/objects/15/15c8e87c9ace8c279dffaf86d05dda43dd51d933",
+      "Sha256": "9075fe2fb0153531ca5e0a43cedd4902861f0dae82af8506a1afad142663aa73",
+      "Size": 714339
+    },
+    {
+      "Path": "assets/objects/1d/1d8eb3f824e8e17c0834a17cf39b9e55b8479c2e",
+      "Sha256": "6a9871cf3c92bb946351186456d13f5b9f5d3d0d7a1f4c36aca215aa7eae7e40",
+      "Size": 459345
+    },
+    {
+      "Path": "assets/objects/26/26ad18d9f4ef0a71255459b5f01b738b81dbc7dc",
+      "Sha256": "17d0e586c6a70665333d7672c8c54577dfd48ad1d94f61def92e20103347947c",
+      "Size": 1970
+    },
+    {
+      "Path": "assets/objects/28/28389e89137ba4ed2578c6748b23543759580b06",
+      "Sha256": "45af6b746e811aed03b8471430a10a4e5b2f6260ba2adc09f070eaf6dab5d73f",
+      "Size": 580914
+    },
+    {
+      "Path": "assets/objects/28/28ed5175e545a92757ec60a2cc05e4599dd3e96a",
+      "Sha256": "57787b19828a00fa0bea007e06af7f9cd104de157d83d4d8aaa3249323c61596",
+      "Size": 463974
+    },
+    {
+      "Path": "assets/objects/29/29ef924f1bb2a66ec35aa032ca8ab59431a2ebf6",
+      "Sha256": "d9cc43325e161331ed410fe48664cf9496dcb4cb4c25c8d8caa9b9a3c2babc6c",
+      "Size": 588909
+    },
+    {
+      "Path": "assets/objects/2c/2c0afdc1edf41581e99b15bf212fb998589a6d7d",
+      "Sha256": "1474e3347145894597b7c2e3678c7da1cd28aceec46277ccce65cfb5ec76f128",
+      "Size": 15037
+    },
+    {
+      "Path": "assets/objects/2d/2d888ac14e51d7cab64b5e735456d25bf000720e",
+      "Sha256": "97882d5c754c4e1e3a0b7a2e93eef67da3efc97f0ae98e8deec5623d10a04555",
+      "Size": 605451
+    },
+    {
+      "Path": "assets/objects/34/344a480830217004a601358cb2bdbb4ccccf88a9",
+      "Sha256": "a2b2834327d690642a09605c5ce51b513b3ea8969da938acaa8348c4f4f66150",
+      "Size": 77421
+    },
+    {
+      "Path": "assets/objects/44/44f46567ae7329a71a2e9bfa8702662ba9e8be38",
+      "Sha256": "3dd25a8cc7dce7ac2359975b099b56357918f07b686789794863a5c1715a506d",
+      "Size": 671260
+    },
+    {
+      "Path": "assets/objects/45/4574e4b3a592117b019e05088947ee26bc55e697",
+      "Sha256": "4390c74c5770f56e8c92c8a596ef51cc04a44e97965904bc88200358cd100cc8",
+      "Size": 633331
+    },
+    {
+      "Path": "assets/objects/4a/4a101c336082c530e93945b0e31ac818cfbf78a0",
+      "Sha256": "3e466bdbd58aa726379a63bca098341ab9950f790e3db7e6af2f091b981d2a21",
+      "Size": 775103
+    },
+    {
+      "Path": "assets/objects/52/529e4602466f3752d66bf34eb8e5b92f7d602ccc",
+      "Sha256": "c8a97304c80695c23d8fd6acb20f9f86556947c3c221a516a072a5e67b656a84",
+      "Size": 538830
+    },
+    {
+      "Path": "assets/objects/5f/5ff04807c356f1beed0b86ccf659b44b9983e3fa",
+      "Sha256": "23a0e228c33a2353d625d9ebfc62997a227d7b7f463ab0d9f9d9d98a424f7de8",
+      "Size": 781
+    },
+    {
+      "Path": "assets/objects/65/65ebca3306ccd6d7f9d5de8f1cc7a1216d80246d",
+      "Sha256": "37b81379aed67ded9763079ba256d9740353f97f5b455b79e67c43873df4ce93",
+      "Size": 318515
+    },
+    {
+      "Path": "assets/objects/80/8030dd9dc315c0381d52c4782ea36c6baf6e8135",
+      "Sha256": "5b5df681f08a229566125e8974191a1252b136309ad39132c616763b3e56e4e4",
+      "Size": 19642
+    },
+    {
+      "Path": "assets/objects/94/949afe72d4d3d785dab52d8baaefeb0e38b3c067",
+      "Sha256": "978da5860e5eba38e1884b285492c2d752ad7fc662373e20c12dbbbda132f842",
+      "Size": 783
+    },
+    {
+      "Path": "assets/objects/95/958d57021d8009de55d6e9e19957a72545e3c30c",
+      "Sha256": "c21c036fbfeb945b660f7cefdba805755127104f0fe1ca583a8943d3d6d9606e",
+      "Size": 9083
+    },
+    {
+      "Path": "assets/objects/9d/9dd32387135eefa7ab95996d52a5ca4cec8a3b30",
+      "Sha256": "4cabea349b45c137de6ab4472303fb20fb94b07a119c8926aa54575ffbab91e6",
+      "Size": 86
+    },
+    {
+      "Path": "assets/objects/9f/9f84f917a09facacf1235eed3fa77789e4554afb",
+      "Sha256": "c816c4b5554c88e6f049b308a6b6c97916819395dab72133fdf45ab15fd40d52",
+      "Size": 19683
+    },
+    {
+      "Path": "assets/objects/a4/a449a2395b194c67b17ce2cba15b1e2958130f11",
+      "Sha256": "b51f7fcae86ba8a03df46470799a4692f3256604bad49a89f42d7b5354b9c419",
+      "Size": 502037
+    },
+    {
+      "Path": "assets/objects/a6/a661b5622172ea1ce1fa9ec78fad484d118e5689",
+      "Sha256": "3a4eafc03527f9b3b9817218af293d72b1299a00c3e8217a253c1576f1efe29b",
+      "Size": 1546906
+    },
+    {
+      "Path": "assets/objects/af/af96f55a90eaf11b327f1b5f8834a051027dc506",
+      "Sha256": "580ba697b652aa80088d23126ae3ecbd45c2d9e26979511f445dbc6a71845b27",
+      "Size": 2063
+    },
+    {
+      "Path": "assets/objects/b6/b62ca8ec10d07e6bf5ac8dae0c8c1d2e6a1e3356",
+      "Sha256": "be785e1c671c5f8a8ef39aa8b8bcdd116804626ba03f5b1bc3700d399fb45bc3",
+      "Size": 9101
+    },
+    {
+      "Path": "assets/objects/b8/b80b6e9ff01c78c624df5429e1d3dcd3d5130834",
+      "Sha256": "c474d91a8591df001a4817327a43ce58a9964765b8507751fb855b04077bd413",
+      "Size": 3409
+    },
+    {
+      "Path": "assets/objects/c0/c05cbd8c88b5878703898150e157af88a29d8091",
+      "Sha256": "8c0f0e9939db729ba11794aa5c4eaa905075868258749e38d9470bcf56707a66",
+      "Size": 771033
+    },
+    {
+      "Path": "assets/objects/c1/c106e5ef000809049ce7d56e858898255cff9223",
+      "Sha256": "2713851774063c269d55d1a654aabf15e9d39a573a857ca102c88c9f6356e448",
+      "Size": 867285
+    },
+    {
+      "Path": "assets/objects/db/dbd2a426590ecbbbe2ee416d8fa00e1cac800008",
+      "Sha256": "ba7fa043431fa61ef61e0357b7d78778440a4d4466c37f9ddd7c8df00196453c",
+      "Size": 209282
+    },
+    {
+      "Path": "assets/objects/de/de1ae476a280886cd270351333c1f05e4ee9c5a5",
+      "Sha256": "04e511de254d02f345a8dfeb8e0fcbafe8511c7c415f178243fd63d4b4963c65",
+      "Size": 572722
+    },
+    {
+      "Path": "assets/objects/de/deba0627f49ca561aaec8b61057dac00deb83fe2",
+      "Sha256": "48457e42275deb27e95e9bf685ec21b0ccc376e87afc03303c2f1b34dc73ce71",
+      "Size": 646764
+    },
+    {
+      "Path": "assets/objects/df/df274fe57c49ef1af6d218703d805db76a5c8af9",
+      "Sha256": "2f8780bf08e78188c2523cf79063bf59b8c3441a09de805800686638b230a4e0",
+      "Size": 3225
+    },
+    {
+      "Path": "assets/objects/ee/eed3b961158ebeae781e6c737ee55a1f5e8f6c9d",
+      "Sha256": "e0c3b298da6877620d1a9ea90236ae08645e3cc382e0c48b91fcbacc460fa5ec",
+      "Size": 233738
+    },
+    {
+      "Path": "assets/objects/f0/f00657542252858a721e715a2e888a9226404e35",
+      "Sha256": "cd8fbbf47ef6b69dc65176c94426e9711a115baa1b505a545c954e167b8a30c5",
+      "Size": 374665
+    },
+    {
+      "Path": "assets/objects/f2/f228a4964175f885b334033c5e5cf12bf62421d0",
+      "Sha256": "9ee6a674ba896e06e1c9e67737e25a7ad77ab30a136e3598c661f43464966ca8",
+      "Size": 498983
+    },
+    {
+      "Path": "assets/objects/f8/f8d4768707b20359f2f7660346bd3a84b6ee27b1",
+      "Sha256": "eb29d6afab3a8f918dc613a5a2c49f6993b775de2cc307c05ea4448a7ee5b341",
+      "Size": 1879
+    },
+    {
+      "Path": "assets/objects/fd/fdf18a3512fd1d2ce62b19865d4312fcc343cd36",
+      "Sha256": "2a3d835f1f5a53306803fbddd60d31c1e3794b89a1c6a95310f40052175c8a29",
+      "Size": 756488
+    },
+    {
+      "Path": "java/DISCLAIMER",
+      "Sha256": "d83d865ecf5cdbc8fe11c279a7f00876027f0f1eb8b521c76075480496db4ffb",
+      "Size": 2765
+    },
+    {
+      "Path": "java/bin/WinFallbackLookup.dll",
+      "Sha256": "24888092485dc6e78152490f639a136fd582b68a11c981f97106973a48130363",
+      "Size": 27688
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-console-l1-1-0.dll",
+      "Sha256": "191e08dea0ad5ac02e7e84669d9fffa5aa67dc696e36077c5fa20d81c80b6a56",
+      "Size": 20960
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-console-l1-2-0.dll",
+      "Sha256": "9e04918d9e751dbc56d0251d3ada573381b469a012599554d72aa4affda9658a",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-datetime-l1-1-0.dll",
+      "Sha256": "a94b80a5111aabefb1309609abdd300bb626d861cd8e0938b9735ab711a43c22",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-debug-l1-1-0.dll",
+      "Sha256": "263e038363527b7bed05110f37f7e5b95f82aab9c0280c9c522cf7bfce10fd7d",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "Sha256": "085968d938ea924827c4740697713674850218a8fe91dd9982e93b0effacc820",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-fibers-l1-1-0.dll",
+      "Sha256": "c86ebc9f48e2db659e80d9c7ad5f29e6b6c850eea58813c041baeff496ae4f18",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-file-l1-1-0.dll",
+      "Sha256": "120c3afed9ce2a981c61208757fca0665f43926751ec8d0d13e10ef1096a0d48",
+      "Size": 25032
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-file-l1-2-0.dll",
+      "Sha256": "0dc1f695befddb8ee52a308801410f2f1d115fc70668131075c2dbcfa0b6f9a0",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-file-l2-1-0.dll",
+      "Sha256": "18655793b4d489f769327e3c8710aced6b763c7873b6a8dc5ae6f28d228647f4",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-handle-l1-1-0.dll",
+      "Sha256": "7e45a1b997331f4d038f847f205904d6ec703df7a8c5c660435697e318ced8fc",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-heap-l1-1-0.dll",
+      "Sha256": "dd1e8c77002685629c5cd569ee17f9aa2bcb2e59d41b76ae5bc751cae26d75bf",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-interlocked-l1-1-0.dll",
+      "Sha256": "ea60d03a35ef2c50306dbbd1ad408c714b1548035c615359af5a7ce8c0bd14a8",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "Sha256": "929298566ba01d1c3e64356a1f8370c1e97f0599f56f823c508cde9ae17f130b",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-localization-l1-2-0.dll",
+      "Sha256": "dc570708327c4c8419d4cced2a162d7ca112a168301134dd1fb5e2040eee45b6",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-memory-l1-1-0.dll",
+      "Sha256": "8a4b66cea7b474506fbdbe4c45e78923645f5f0a13f7f4e43449649f50ea38b8",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "Sha256": "e8382a73730c2f7f873b40e2fcc5e1cd4847e7cb42fef3c76bea183af5891d65",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "Sha256": "9c1afc7cd0b0e0d136d09b65dd082ace136fc306f8f116f3d13956211ec146c8",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-processthreads-l1-1-0.dll",
+      "Sha256": "6e5bd110a2f4dc345b68e9a8fb081783586c8c25f46027c58443ade2d3e1bf01",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-processthreads-l1-1-1.dll",
+      "Sha256": "19b018be16afe143fb107ef1dd5b8e6c6cb45966806eb3d31ec09ff0dc2b70d1",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-profile-l1-1-0.dll",
+      "Sha256": "cc3c609193f2e99f80a6a21064d10c5c591101e386338879326775ccdd77dcb6",
+      "Size": 20960
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "Sha256": "bcb9a6dd2cc0caaa700d95fa3af5163a8246388c2efefbbc4cf6e1fe2687c72e",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-string-l1-1-0.dll",
+      "Sha256": "9b071b842445a5dd90148445af148d024674085927d079864f7893807fd1b305",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-synch-l1-1-0.dll",
+      "Sha256": "a981a24c9231e0230031bb1cba8f2509565ece1f53ebdb4d0a50efd722ab4330",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-synch-l1-2-0.dll",
+      "Sha256": "69dd52caffe1ea6e0900fb9604a57a87618f8468dc68cbb2a9bcefd1265f3f49",
+      "Size": 20960
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "Sha256": "3513cffa44c88ec13d6a8c9b63e5d505a131b46746d13ee654144f08a96f20c3",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-timezone-l1-1-0.dll",
+      "Sha256": "24f4530debf2161e0d0256f923b836aeccc3278a6ff2c9400e415600276b5a6d",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-core-util-l1-1-0.dll",
+      "Sha256": "2e1cc12f93837a4e1fe95e0c640b147be29793705628f9c6cd91a0b5c0c50262",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-conio-l1-1-0.dll",
+      "Sha256": "1368b9af85f186a2b35e2a744eb2103555234b32fdfbfdb94c0f5e525c588e46",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-convert-l1-1-0.dll",
+      "Sha256": "2ccb01b62188ddc051a582c128bf880608111c602534e487ec09a7cf67c22d17",
+      "Size": 25032
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-environment-l1-1-0.dll",
+      "Sha256": "5a2ae5b270c1eaf467878e7f5dbdc689b71914bdf30293d7d46c01d9dd11bdd4",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "Sha256": "42a99227775e85ca8c197811a86aad0e2af496bd21623e4c9a2dd747571c8990",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-heap-l1-1-0.dll",
+      "Sha256": "43c80120970be1efed3ea60bf7aa37b46fcce946b94fb11ca6e3ffff2f16bb29",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-locale-l1-1-0.dll",
+      "Sha256": "6011ece89f4833dcb4cefb02ea366b828725205eae6f25ab704b76fd9e5d86eb",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-math-l1-1-0.dll",
+      "Sha256": "5ba8f9c2842990ccdb447fc6d22023103b03f5387f341d3375809f060b5bb4ef",
+      "Size": 29120
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-multibyte-l1-1-0.dll",
+      "Sha256": "77328a716589be3c3bcf1f3d3134b4ad050380f504dbc1a3fa076380d77ed0f8",
+      "Size": 29128
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-private-l1-1-0.dll",
+      "Sha256": "0e2751637bbeb7ccc2556194fa774ea4bcb937ea803fc955c7f10be0bf38cc77",
+      "Size": 74184
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-process-l1-1-0.dll",
+      "Sha256": "cfc12dd7c1deabf35c8e0fbe01248171c49555fe2d1bed72c5fdba2102090870",
+      "Size": 20936
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-runtime-l1-1-0.dll",
+      "Sha256": "698fa887c5b994375c9271222e21d0d4c74810e73d377ad898927549fb69dcb3",
+      "Size": 25040
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-stdio-l1-1-0.dll",
+      "Sha256": "c1541ed4dc6879a136bf532393f7cefd3c48ad371d2ed9965e7cbd44c87a1137",
+      "Size": 25032
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-string-l1-1-0.dll",
+      "Sha256": "4429b8e6707645fb503ebc3bd50ce2a84f559b6a2ed778196835808bdfec2f48",
+      "Size": 25032
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-time-l1-1-0.dll",
+      "Sha256": "f3e6f692cec86adb3985b929345c731469777aeaeb088e3ce070957df481f924",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/api-ms-win-crt-utility-l1-1-0.dll",
+      "Sha256": "6c78d4aba91877c5bb33e545b6a69a818f377e07ff62e791b804fa5b4d2bcf02",
+      "Size": 20928
+    },
+    {
+      "Path": "java/bin/attach.dll",
+      "Sha256": "4f9bba40720a641d3d6a3df8c721dfabbee3afd3b10145957f61442c24758983",
+      "Size": 29224
+    },
+    {
+      "Path": "java/bin/awt.dll",
+      "Sha256": "d701a8d01ff09efa967b3a483e527659b602069fcb4e4274757646cacea7a151",
+      "Size": 1486376
+    },
+    {
+      "Path": "java/bin/dt_shmem.dll",
+      "Sha256": "20f22ebecceddd1bf161f97720b5161fb18c64559a08bb8a6ea0e9b90302a842",
+      "Size": 36904
+    },
+    {
+      "Path": "java/bin/dt_socket.dll",
+      "Sha256": "6929a1f68ad21a7baa2de4ed2db4c2ca5e01a78d1eae75f3f8110b5fca343d7d",
+      "Size": 35880
+    },
+    {
+      "Path": "java/bin/extnet.dll",
+      "Sha256": "fa6357607f5969d9fd6915063aa810cbdf5d73839b03aac6437d16553f0d2121",
+      "Size": 23592
+    },
+    {
+      "Path": "java/bin/fontmanager.dll",
+      "Sha256": "f2871915f17a17adc4c56b710db62775dc30a2a2a4f5e943c848b1deba3ec646",
+      "Size": 908840
+    },
+    {
+      "Path": "java/bin/freetype.dll",
+      "Sha256": "e67739cc444711da22d403ae96913575e61a95a0d64c237ae5b27a35b9077ee3",
+      "Size": 548392
+    },
+    {
+      "Path": "java/bin/instrument.dll",
+      "Sha256": "99f8bfccb5a0a4a5505d4fbfd2a61bfaf94986df12b16e0d3041797678ef1517",
+      "Size": 51752
+    },
+    {
+      "Path": "java/bin/j2gss.dll",
+      "Sha256": "cd887a71b1d24e8c260a5fa5eebb25e72732963bc31c5514fd2fc62de1a6eb9e",
+      "Size": 50728
+    },
+    {
+      "Path": "java/bin/j2pcsc.dll",
+      "Sha256": "37ad4480e4e1a31a9dcf8cafc8d67adbe55714415281036cbd5eb46baae1a890",
+      "Size": 26152
+    },
+    {
+      "Path": "java/bin/j2pkcs11.dll",
+      "Sha256": "8a2963128716aa116b83a2d1499c40c838178a27c16616dae230b6bfa7ff5521",
+      "Size": 78376
+    },
+    {
+      "Path": "java/bin/jaas.dll",
+      "Sha256": "50f65a90c5119d02dec3ca78829b83469a932fddeb6ea21bae3ac8362608171e",
+      "Size": 28200
+    },
+    {
+      "Path": "java/bin/java.dll",
+      "Sha256": "ddaa0b9b07f5eede25220ba13a89aab499b79d1dcf59ef43a7ce6b66a6397e5a",
+      "Size": 146984
+    },
+    {
+      "Path": "java/bin/java.exe",
+      "Sha256": "13fbafe6c334b873fcfd6885c15f39991a9cd5d168b84aa1dfdc06f1076961d3",
+      "Size": 49704
+    },
+    {
+      "Path": "java/bin/javaaccessbridge.dll",
+      "Sha256": "b0efea954df1f846d1e696f5e5ff391b3a26350456f981a017819f756ba911a4",
+      "Size": 304680
+    },
+    {
+      "Path": "java/bin/javajpeg.dll",
+      "Sha256": "98536b5e4b4a4e00422f9b242d39888146bbde79cc7ace3093184a9ee25ebd68",
+      "Size": 178728
+    },
+    {
+      "Path": "java/bin/jawt.dll",
+      "Sha256": "64eb4dd1dec7f5dbc446999dedd4f97f4e1371f8f18d0b12d2ba174e3fbc3e73",
+      "Size": 21032
+    },
+    {
+      "Path": "java/bin/jdwp.dll",
+      "Sha256": "66891d410bf2b2715efc00fb2e7438b0bfddadd019d52ea07f0a08e4a9c5c5e9",
+      "Size": 229928
+    },
+    {
+      "Path": "java/bin/jimage.dll",
+      "Sha256": "a9c422bd130268e97ea0f5e2ffdb168c8c4f1d69db1b3a3bd21465fe0651c0e4",
+      "Size": 33320
+    },
+    {
+      "Path": "java/bin/jli.dll",
+      "Sha256": "83fae3db3b5472487a9f52b5058b25d6d905ccbc0ec94703a7607391d07f0683",
+      "Size": 91176
+    },
+    {
+      "Path": "java/bin/jpackage.dll",
+      "Sha256": "d2629e3e4890705ad575bc735d6b75c7ea9d36b5c104337984fe4ec3d0660713",
+      "Size": 132648
+    },
+    {
+      "Path": "java/bin/jsound.dll",
+      "Sha256": "20117fd6dfe662e9e2f88a9cccf0cb66379be67ea2e56f12e0a895169f6d0792",
+      "Size": 61480
+    },
+    {
+      "Path": "java/bin/jsvml.dll",
+      "Sha256": "1628bf43f53b133c28a2a2a6b95ad42b40f93e63c018b5d81d665ef1d2233d22",
+      "Size": 869928
+    },
+    {
+      "Path": "java/bin/lcms.dll",
+      "Sha256": "ff1430bd68eec44f6ffc710cac87880a56c92b189c5071d8de6e400f58f179c4",
+      "Size": 256040
+    },
+    {
+      "Path": "java/bin/le.dll",
+      "Sha256": "8efee0c947bce8c02a54e1e14fd0398dd2b93f38b01827d62e6eb413706a8d55",
+      "Size": 35368
+    },
+    {
+      "Path": "java/bin/management.dll",
+      "Sha256": "7a58d5f3e10de597798b4491b5c21db3ef63561f6e3dfffc4d943f7d21197db9",
+      "Size": 28712
+    },
+    {
+      "Path": "java/bin/management_agent.dll",
+      "Sha256": "269610ca39a81845bd4a2c092cc873ce4e1b69fe4ff04b834561fc96da2ae0b8",
+      "Size": 24104
+    },
+    {
+      "Path": "java/bin/management_ext.dll",
+      "Sha256": "4fa586d890407176b80cf4d2c20a7fcd95911a5161baf311964fde876e186d2a",
+      "Size": 35880
+    },
+    {
+      "Path": "java/bin/mlib_image.dll",
+      "Sha256": "5c2174be223b318d3224adb49b5257bedbcddf92463b1fe0584baa694e3a1530",
+      "Size": 509992
+    },
+    {
+      "Path": "java/bin/msvcp140.dll",
+      "Sha256": "7c4ce9d6bfcd6d9db4eef4e75ecdcf5a8e5320106e80f1eca617439fa43f33e8",
+      "Size": 565648
+    },
+    {
+      "Path": "java/bin/net.dll",
+      "Sha256": "a9df7c827792f7a701685aa33acff4f2340b6d50d4de575414f22317a8a7ccb5",
+      "Size": 96808
+    },
+    {
+      "Path": "java/bin/nio.dll",
+      "Sha256": "22f8414a14f0f24d6277704454b4bcc47912efe1e2ea833ec3f1bad85e626605",
+      "Size": 79912
+    },
+    {
+      "Path": "java/bin/prefs.dll",
+      "Sha256": "bae9c9eda7aec39a2395cecf8a1fadc9abfd0d750e7e6d179832aacc268ac7f1",
+      "Size": 25640
+    },
+    {
+      "Path": "java/bin/rmi.dll",
+      "Sha256": "6af712450e7d3de50b0c82c8eb4d4c4d57ff833d34ea1057b4b45465ab64804c",
+      "Size": 21032
+    },
+    {
+      "Path": "java/bin/saproc.dll",
+      "Sha256": "5397f573697e7a1d689da660aecce448a2e85d6ad25953d1f6ec0e28702e208d",
+      "Size": 38440
+    },
+    {
+      "Path": "java/bin/server/jvm.dll",
+      "Sha256": "cecc976ba8208212bd0f81a4dddbeeb157b20a87ee5005f5f68d02be5381bf4f",
+      "Size": 12704296
+    },
+    {
+      "Path": "java/bin/splashscreen.dll",
+      "Sha256": "8902307def77fe678b1385c0ec1519cd601f23fbc68eedfb33c0959a99e15835",
+      "Size": 220200
+    },
+    {
+      "Path": "java/bin/sspi_bridge.dll",
+      "Sha256": "98c6154e25d83a736a848ac71edd86ebd117ab34b1f9f10ed4605382e52d1a75",
+      "Size": 44584
+    },
+    {
+      "Path": "java/bin/sunmscapi.dll",
+      "Sha256": "71d4e2338314a03884b9d7542950d30ed67dd0415cc76dbfbddc15b93e242490",
+      "Size": 47656
+    },
+    {
+      "Path": "java/bin/ucrtbase.dll",
+      "Sha256": "d2ebd8719455ae4634d00fd0d0eb0c3ad75054fee4ff545346a1524e5d7e3a66",
+      "Size": 1118664
+    },
+    {
+      "Path": "java/bin/vcruntime140.dll",
+      "Sha256": "ded5adaa94341e6c62aea03845762591666381dca30eb7c17261dd154121b83e",
+      "Size": 97168
+    },
+    {
+      "Path": "java/bin/vcruntime140_1.dll",
+      "Sha256": "1554b5802968fdb2705a67cbb61585e9560b9e429d043a5aa742ef3c9bbfb6bf",
+      "Size": 37240
+    },
+    {
+      "Path": "java/bin/verify.dll",
+      "Sha256": "ffdfd0f9b44ebf38e872961803a37e2c0b1c2195c3a9ab47df1798f9057fad15",
+      "Size": 54824
+    },
+    {
+      "Path": "java/bin/w2k_lsa_auth.dll",
+      "Sha256": "3ec8f30ace1097cf131baa1d6ae04adcb2c63451004170916cecd72beea0a524",
+      "Size": 31272
+    },
+    {
+      "Path": "java/bin/windowsaccessbridge-64.dll",
+      "Sha256": "b9d3c7485f69b7d40cb0fe58cda9feb7578f49e7b6824d3037bb5ad3a2bf36bb",
+      "Size": 72232
+    },
+    {
+      "Path": "java/bin/zip.dll",
+      "Sha256": "926fe737877b77440a49f11f0749bcc681d9e071c6f755b0202cee79e36d4101",
+      "Size": 89128
+    },
+    {
+      "Path": "java/conf/logging.properties",
+      "Sha256": "b62d2733ab99556b108a1951d894c5a8d76b1ac7a00c02c388f9eb9be046c56f",
+      "Size": 2732
+    },
+    {
+      "Path": "java/conf/management/jmxremote.access",
+      "Sha256": "0c25d26ee212ca1e8c33f67c3c460d43fe849c3a1d23dbe341148517602b280c",
+      "Size": 3997
+    },
+    {
+      "Path": "java/conf/management/jmxremote.password.template",
+      "Sha256": "0273b6a6b9e20e6ce54c5aee70164028e0395063b2b7d39060a40b6495543dbf",
+      "Size": 5690
+    },
+    {
+      "Path": "java/conf/management/management.properties",
+      "Sha256": "f80096ec028dcb71625c398ec16d12023cafc6a1c055aceaed07d02e8d56f637",
+      "Size": 14410
+    },
+    {
+      "Path": "java/conf/net.properties",
+      "Sha256": "5bc726671936e0af4fdf6bed67d9e3a20a92c30b0ba23673d0314baa5e3ffb08",
+      "Size": 6671
+    },
+    {
+      "Path": "java/conf/security/java.policy",
+      "Sha256": "f2a00a1dec3b7a097f0815f338a84717ba1017d5d7aae96d842d2188d67c3250",
+      "Size": 2180
+    },
+    {
+      "Path": "java/conf/security/java.security",
+      "Sha256": "d5e0bdeafcf5baaa928eac0f2c67339733ee068f97f28b259b56f5b87d9dcdf2",
+      "Size": 59339
+    },
+    {
+      "Path": "java/conf/security/policy/README.txt",
+      "Sha256": "6da0747334b0fea7592fd92614b2bbc8b126535e129b1fee483774d914e98eb5",
+      "Size": 2390
+    },
+    {
+      "Path": "java/conf/security/policy/limited/default_US_export.policy",
+      "Sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9",
+      "Size": 146
+    },
+    {
+      "Path": "java/conf/security/policy/limited/default_local.policy",
+      "Sha256": "2b2627548e61316150d47ffc3e6cad465ca05b3cccd4785eb7d21aa7baa0f441",
+      "Size": 647
+    },
+    {
+      "Path": "java/conf/security/policy/limited/exempt_local.policy",
+      "Sha256": "8c3d7648abcd95a272ce12db870082937f4d7f6878d730d83cb7fbb31eb8b2c9",
+      "Size": 566
+    },
+    {
+      "Path": "java/conf/security/policy/unlimited/default_US_export.policy",
+      "Sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9",
+      "Size": 146
+    },
+    {
+      "Path": "java/conf/security/policy/unlimited/default_local.policy",
+      "Sha256": "8d8a318e6d90dfd7e26612d2b6385aa704f686ca6134c551f8928418d92b851a",
+      "Size": 193
+    },
+    {
+      "Path": "java/conf/sound.properties",
+      "Sha256": "299c2360b6155eb28990ec49cd21753f97e43442fe8fab03e04f3e213df43a66",
+      "Size": 1210
+    },
+    {
+      "Path": "java/legal/com.azul.crs.client/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/com.azul.crs.client/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/com.azul.crs.client/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/com.azul.tooling/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/com.azul.tooling/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/com.azul.tooling/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.base/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916",
+      "Size": 2114
+    },
+    {
+      "Path": "java/legal/java.base/ASSEMBLY_EXCEPTION",
+      "Sha256": "a44eb7b5caf5534c6ef536b21edb40b4d6babf91bf97d9d45596868618b2c6fb",
+      "Size": 1522
+    },
+    {
+      "Path": "java/legal/java.base/LICENSE",
+      "Sha256": "4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726",
+      "Size": 19274
+    },
+    {
+      "Path": "java/legal/java.base/aes.md",
+      "Sha256": "45c6d4da48325edfbff3dcf71c704e504c057904435ed23c6d57046d551eb69d",
+      "Size": 1444
+    },
+    {
+      "Path": "java/legal/java.base/asm.md",
+      "Sha256": "1ff912740e84e024711def5fa482ffbb46eff64559760c467352dfa7c39a3307",
+      "Size": 1584
+    },
+    {
+      "Path": "java/legal/java.base/c-libutl.md",
+      "Sha256": "bef40679922d6fdfb7e4ddb223ad6722300f6054ba737bbf6188d60fcec517f9",
+      "Size": 1556
+    },
+    {
+      "Path": "java/legal/java.base/cldr.md",
+      "Sha256": "f2bd33ded550a05d59e8f659416ef382490504548d846e6388b1dffd273aa077",
+      "Size": 9130
+    },
+    {
+      "Path": "java/legal/java.base/icu.md",
+      "Sha256": "af0057e8553906083f69c2fb9fe9ed4ae8bc2340a0b1e376a424702f00300b29",
+      "Size": 11086
+    },
+    {
+      "Path": "java/legal/java.base/public_suffix.md",
+      "Sha256": "bc9cd63f7f84684ffd265b3b30ab337c4df39e6550256a604f6b75a51ce1a828",
+      "Size": 17785
+    },
+    {
+      "Path": "java/legal/java.base/siphash.md",
+      "Sha256": "5a792b5a74ad2a5f3d6a7ad8b7a841116e58a772c18bc6e392320a365b222c76",
+      "Size": 8256
+    },
+    {
+      "Path": "java/legal/java.base/unicode.md",
+      "Sha256": "5e4e6623a21a63f9bc16ea54af4133b8038e490c0d499a74676f9e5a61b9c5b2",
+      "Size": 2384
+    },
+    {
+      "Path": "java/legal/java.base/wepoll.md",
+      "Sha256": "3ac2992770080453b98c42afa807ba4b2c1738ef756b92a55c645f55e7df48f0",
+      "Size": 1454
+    },
+    {
+      "Path": "java/legal/java.base/zlib.md",
+      "Sha256": "809b62ba648e02302f7d9ea6b6886c10d5253ac86ad528038a50c73eada5fce2",
+      "Size": 1010
+    },
+    {
+      "Path": "java/legal/java.compiler/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.compiler/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.compiler/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.datatransfer/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.datatransfer/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.datatransfer/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.desktop/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.desktop/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.desktop/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.desktop/colorimaging.md",
+      "Sha256": "129dd272e6343cb400abbe3df310d85c79e4e753d50c53b0c1f928c047aca4b0",
+      "Size": 741
+    },
+    {
+      "Path": "java/legal/java.desktop/freetype.md",
+      "Sha256": "ea4bec570ed35eb163aff9420f7ce08f6f9378c115bdcf7865dc1cd1d4d4ea48",
+      "Size": 30422
+    },
+    {
+      "Path": "java/legal/java.desktop/giflib.md",
+      "Sha256": "c8b99f33890887d27ad56fba9edd8ebbc668cfe0689168505a95613d1d4b32f8",
+      "Size": 1288
+    },
+    {
+      "Path": "java/legal/java.desktop/harfbuzz.md",
+      "Sha256": "721d7c5a24bd0c0a59fe5ee1fde1c17541a745c038e3883d4b184a21779f4e48",
+      "Size": 3627
+    },
+    {
+      "Path": "java/legal/java.desktop/jpeg.md",
+      "Sha256": "580be596216ee11e2554b24ce944973acaede2ebf5ffba34a6bd8cc441c05043",
+      "Size": 3475
+    },
+    {
+      "Path": "java/legal/java.desktop/lcms.md",
+      "Sha256": "e9f5f374cb4116acbd82ec39b0a1f93ab1f5adfd8c208488ba8f97de65e86446",
+      "Size": 2544
+    },
+    {
+      "Path": "java/legal/java.desktop/libpng.md",
+      "Sha256": "01a09f969c420e0756680aa55beafc13d3c772b0794aec6d1348c8e035439934",
+      "Size": 6980
+    },
+    {
+      "Path": "java/legal/java.desktop/mesa3d.md",
+      "Sha256": "63f4e6f75caebbccb95d903fb43e46ac7111b3624d0a34f146b276d7d9e7b152",
+      "Size": 5732
+    },
+    {
+      "Path": "java/legal/java.instrument/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.instrument/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.instrument/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.logging/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.logging/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.logging/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.management.rmi/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.management.rmi/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.management.rmi/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.management/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.management/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.management/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.naming/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.naming/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.naming/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.net.http/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.net.http/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.net.http/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.prefs/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.prefs/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.prefs/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.rmi/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.rmi/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.rmi/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.scripting/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.scripting/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.scripting/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.se/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.se/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.se/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.security.jgss/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.security.jgss/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.security.jgss/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.security.sasl/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.security.sasl/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.security.sasl/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.smartcardio/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.smartcardio/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.smartcardio/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.sql.rowset/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.sql.rowset/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.sql.rowset/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.sql/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.sql/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.sql/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.transaction.xa/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.transaction.xa/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.transaction.xa/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.xml.crypto/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.xml.crypto/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.xml.crypto/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.xml.crypto/santuario.md",
+      "Sha256": "b7764b61731d4ee9567b090f34d02237afcfb0377e5d1136c7ad3ef345cc4937",
+      "Size": 11499
+    },
+    {
+      "Path": "java/legal/java.xml/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/java.xml/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/java.xml/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/java.xml/bcel.md",
+      "Sha256": "853a1e7ce397bb10de0e2b3bde0844bcc651f17d983decd07d2d003c0304c311",
+      "Size": 11195
+    },
+    {
+      "Path": "java/legal/java.xml/dom.md",
+      "Sha256": "6686e8877667584a3a7c07344baadca1a03e29f677162d87c3c0811e990d1148",
+      "Size": 3761
+    },
+    {
+      "Path": "java/legal/java.xml/jcup.md",
+      "Sha256": "8d5dcfdf50455a3c34c753a98f21e953248af200415a9084e3f102cb6c43b8bf",
+      "Size": 1448
+    },
+    {
+      "Path": "java/legal/java.xml/xalan.md",
+      "Sha256": "ea67226be5cfe19c7e79725c2c24a16676323264d69f9747c528de0b44541b03",
+      "Size": 13494
+    },
+    {
+      "Path": "java/legal/java.xml/xerces.md",
+      "Sha256": "472224f99de833f4f4c19f2f8a0317f22114e1c641f5d77ffa3a4280a1b80176",
+      "Size": 11852
+    },
+    {
+      "Path": "java/legal/jdk.accessibility/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.accessibility/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.accessibility/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.attach/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.attach/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.attach/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.charsets/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.charsets/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.charsets/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.compiler/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.compiler/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.compiler/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.crypto.cryptoki/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.crypto.cryptoki/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.crypto.cryptoki/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.crypto.cryptoki/pkcs11cryptotoken.md",
+      "Sha256": "262802e081760b38b3748c8b194353d340e39bc936ac22e17abbb7158d895811",
+      "Size": 3923
+    },
+    {
+      "Path": "java/legal/jdk.crypto.cryptoki/pkcs11wrapper.md",
+      "Sha256": "371974b1fca3744a3892c7ee1fcc593b8b4281fc218f4cafd2f709e9df5fd81d",
+      "Size": 2131
+    },
+    {
+      "Path": "java/legal/jdk.crypto.ec/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.crypto.ec/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.crypto.ec/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.crypto.mscapi/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.crypto.mscapi/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.crypto.mscapi/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.dynalink/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.dynalink/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.dynalink/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.dynalink/dynalink.md",
+      "Sha256": "17312591cabee3ef6c34ed8897d92e4e361ba9cea41ec00dcd61a322a8fc2cdb",
+      "Size": 1502
+    },
+    {
+      "Path": "java/legal/jdk.editpad/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.editpad/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.editpad/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.hotspot.agent/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.hotspot.agent/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.hotspot.agent/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.httpserver/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.httpserver/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.httpserver/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.incubator.foreign/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.incubator.foreign/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.incubator.foreign/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.incubator.vector/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.incubator.vector/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.incubator.vector/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.ed/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.ed/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.ed/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.jvmstat/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.jvmstat/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.jvmstat/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.le/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.le/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.le/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.le/jline.md",
+      "Sha256": "98c30e729469427bee0131c16686d5178694d10487af77ed2b92958f3156e44b",
+      "Size": 1579
+    },
+    {
+      "Path": "java/legal/jdk.internal.opt/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.opt/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.opt/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.opt/jopt-simple.md",
+      "Sha256": "99bc67f93cf57d6d20e6047731c93fbb267d70fbdd4115d119e0f85c6efe5c05",
+      "Size": 1122
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.ci/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.ci/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.ci/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler.management/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler.management/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler.management/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.internal.vm.compiler/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jartool/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jartool/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jartool/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.javadoc/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.javadoc/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.javadoc/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.javadoc/jquery.md",
+      "Sha256": "0716943682c624fd2f49b3a718a2ed4d6386e872fe741f1c759573ae24509d3e",
+      "Size": 2936
+    },
+    {
+      "Path": "java/legal/jdk.javadoc/jqueryUI.md",
+      "Sha256": "bb0a0e89ebd824df714516bf64b9101c62081e4b376f00f929a58c09555bf111",
+      "Size": 1870
+    },
+    {
+      "Path": "java/legal/jdk.jcmd/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jcmd/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jcmd/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jconsole/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jconsole/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jconsole/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jdeps/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jdeps/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jdeps/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jdi/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jdi/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jdi/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jdwp.agent/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jdwp.agent/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jdwp.agent/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jfr/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jfr/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jfr/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jlink/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jlink/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jlink/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jpackage/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jpackage/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jpackage/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jshell/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jshell/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jshell/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jsobject/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jsobject/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jsobject/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.jstatd/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.jstatd/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.jstatd/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.localedata/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.localedata/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.localedata/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.localedata/cldr.md",
+      "Sha256": "09972449731a1d1a0863af0384aeb7839f84cac74983c96856e6c305e31ed8b2",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.localedata/thaidict.md",
+      "Sha256": "c326144a2351c9608fa708b5d7d3c5a3da03e82b66479b128e9db4969539824a",
+      "Size": 1346
+    },
+    {
+      "Path": "java/legal/jdk.management.agent/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.management.agent/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.management.agent/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.management.jfr/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.management.jfr/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.management.jfr/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.management/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.management/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.management/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.naming.dns/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.naming.dns/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.naming.dns/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.naming.rmi/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.naming.rmi/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.naming.rmi/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.net/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.net/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.net/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.nio.mapmode/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.nio.mapmode/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.nio.mapmode/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.random/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.random/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.random/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.sctp/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.sctp/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.sctp/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.security.auth/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.security.auth/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.security.auth/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.security.jgss/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.security.jgss/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.security.jgss/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.unsupported.desktop/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.unsupported.desktop/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.unsupported.desktop/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.unsupported/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.unsupported/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.unsupported/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.xml.dom/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.xml.dom/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.xml.dom/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/legal/jdk.zipfs/ADDITIONAL_LICENSE_INFO",
+      "Sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9",
+      "Size": 49
+    },
+    {
+      "Path": "java/legal/jdk.zipfs/ASSEMBLY_EXCEPTION",
+      "Sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a",
+      "Size": 44
+    },
+    {
+      "Path": "java/legal/jdk.zipfs/LICENSE",
+      "Sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192",
+      "Size": 33
+    },
+    {
+      "Path": "java/lib/classlist",
+      "Sha256": "f1a82499170c99e97c771fcaa4052dcdfbfa9dab543cffa093c854b24978eb00",
+      "Size": 73341
+    },
+    {
+      "Path": "java/lib/fontconfig.bfc",
+      "Sha256": "968ac99bbaaf8a49a474c934e73ad58f88c6c7f2a363cb44771e0378444e36ba",
+      "Size": 4630
+    },
+    {
+      "Path": "java/lib/fontconfig.properties.src",
+      "Sha256": "b44540473b97364e0f7a8a0002dd21d7a0717028fa1533f139bc98f40c91c0f0",
+      "Size": 12345
+    },
+    {
+      "Path": "java/lib/jfr/default.jfc",
+      "Sha256": "5baedea1cd26832f81687ed68c7ba937c1f4d89d46aebb23cefae71e0f573933",
+      "Size": 35864
+    },
+    {
+      "Path": "java/lib/jfr/profile.jfc",
+      "Sha256": "4860c82c56c6384b44c8679e9aca61370ad39edc6824dd06540ce346fd4ec8ce",
+      "Size": 35823
+    },
+    {
+      "Path": "java/lib/jrt-fs.jar",
+      "Sha256": "ddb4a81f299ac1191529878169b41e2c23c56720f7c4a224e1af4132816a3b24",
+      "Size": 110514
+    },
+    {
+      "Path": "java/lib/jvm.cfg",
+      "Sha256": "aa9efb969444c1484e29adecab55a122458090616e766b2f1230ef05bc3867e0",
+      "Size": 29
+    },
+    {
+      "Path": "java/lib/modules",
+      "Sha256": "89814a0f669c1ab6f1f15d6b18008f4912a58edc7d140ccd826865a4a08ce2b9",
+      "Size": 129077340
+    },
+    {
+      "Path": "java/lib/psfont.properties.ja",
+      "Sha256": "5a4bd51b969bf187ff86d94f4a71fdfbfa602762975fa3c73d264b4575f7c78f",
+      "Size": 3793
+    },
+    {
+      "Path": "java/lib/psfontj2d.properties",
+      "Sha256": "780c565d5af3ee6f68b887b75c041cdf46a0592f67012f12eeb691283e92630a",
+      "Size": 11390
+    },
+    {
+      "Path": "java/lib/security/blocked.certs",
+      "Sha256": "583500b76965eb54b03493372989ab4d3426f85462d1db232c5ae6706a4d6c58",
+      "Size": 2527
+    },
+    {
+      "Path": "java/lib/security/cacerts",
+      "Sha256": "cfbd5b419ca5ce1dce618c5d174afabae883a84966cf4f7c2bd832f08b781c42",
+      "Size": 189454
+    },
+    {
+      "Path": "java/lib/security/default.policy",
+      "Sha256": "8367df1325de0f00bb9b7201c7b4b217ae01da7e03fcdcd9f8ae62869cd751fb",
+      "Size": 12493
+    },
+    {
+      "Path": "java/lib/security/public_suffix_list.dat",
+      "Sha256": "d5a0e25d7d46039beab0cdb7e6d114a94972b09a75f0e1fbd795d94ad7244a1f",
+      "Size": 230480
+    },
+    {
+      "Path": "java/lib/tzdb.dat",
+      "Sha256": "108a63fb316b1eaa8949f3ff7265c2af0402c9ff13f360578e658caaafc40faf",
+      "Size": 104163
+    },
+    {
+      "Path": "java/lib/tzmappings",
+      "Sha256": "36dc51c4bf787f640a4b45cbb84ab6954f6e595cbd3617c2f5a4e1e607b38bff",
+      "Size": 22143
+    },
+    {
+      "Path": "java/release",
+      "Sha256": "6a0d69d2ba4b2e9c5a84d085be552ead4275216512c4b9efbd72e6ee15369b16",
+      "Size": 1357
+    },
+    {
+      "Path": "libraries/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar",
+      "Sha256": "1bc71c67b54ba9c8e5030b3ddaef7dee16ae43fee6850368f76b0cffef819700",
+      "Size": 199834
+    },
+    {
+      "Path": "libraries/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar",
+      "Sha256": "3cb3d0ef3352e204cda68215fbe41afdc7f56425ef4fd8e84006964a656117d4",
+      "Size": 31816
+    },
+    {
+      "Path": "libraries/com/github/oshi/oshi-core/6.2.2/oshi-core-6.2.2.jar",
+      "Sha256": "efbca93df18f3eb16964a92d8342f0674dd5d90da575ef8e04ef2e4eabec6910",
+      "Size": 947865
+    },
+    {
+      "Path": "libraries/com/google/code/gson/gson/2.10/gson-2.10.jar",
+      "Sha256": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+      "Size": 286235
+    },
+    {
+      "Path": "libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+      "Sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+      "Size": 4617
+    },
+    {
+      "Path": "libraries/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar",
+      "Sha256": "a42edc9cab792e39fe39bb94f3fca655ed157ff87a8af78e1d6ba5b07c4a00ab",
+      "Size": 2959479
+    },
+    {
+      "Path": "libraries/com/ibm/icu/icu4j/71.1/icu4j-71.1.jar",
+      "Sha256": "91c4f8ebf0ceb489547098fe9d5c09a65eb419caea6ed714867f5280800bcf1a",
+      "Size": 13963762
+    },
+    {
+      "Path": "libraries/com/mojang/authlib/4.0.43/authlib-4.0.43.jar",
+      "Sha256": "697043d19e0b84b04f011dbec1bec3d80c04d8c468e7e4c6b221c0183bc1c0ef",
+      "Size": 121766
+    },
+    {
+      "Path": "libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+      "Sha256": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+      "Size": 964
+    },
+    {
+      "Path": "libraries/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar",
+      "Sha256": "cf65afa612fffbe4dc976115dac0312f48b9c84b3ddaf58bec8018a9454440d7",
+      "Size": 77121
+    },
+    {
+      "Path": "libraries/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar",
+      "Sha256": "6e38e9fc5404be7e45189aa14ca6058bc85df20d6760a212b6d48e666abf0fef",
+      "Size": 689960
+    },
+    {
+      "Path": "libraries/com/mojang/logging/1.1.1/logging-1.1.1.jar",
+      "Sha256": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
+      "Size": 15343
+    },
+    {
+      "Path": "libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+      "Sha256": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+      "Size": 4439
+    },
+    {
+      "Path": "libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar",
+      "Sha256": "c2a95b499e76fada7dd63e9b0ec797b678d411c2b0ee6f37f4dc674662bfb0af",
+      "Size": 12243
+    },
+    {
+      "Path": "libraries/commons-codec/commons-codec/1.15/commons-codec-1.15.jar",
+      "Sha256": "b3e9f6d63a790109bf0d056611fbed1cf69055826defeb9894a71369d246ed63",
+      "Size": 353793
+    },
+    {
+      "Path": "libraries/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+      "Sha256": "961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908",
+      "Size": 327135
+    },
+    {
+      "Path": "libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar",
+      "Sha256": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636",
+      "Size": 61829
+    },
+    {
+      "Path": "libraries/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+      "Sha256": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+      "Size": 8284
+    },
+    {
+      "Path": "libraries/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+      "Sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+      "Size": 130343
+    },
+    {
+      "Path": "libraries/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar",
+      "Sha256": "7ec9207f47bc8847a16566b9a3b4ced8d073c49592897eb30ce2aaf643fdfcab",
+      "Size": 88749
+    },
+    {
+      "Path": "libraries/io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar",
+      "Sha256": "a7ce7f6d8c1e82b044cd56765dab4338251596416de03b1f9a05d7402429c29d",
+      "Size": 304664
+    },
+    {
+      "Path": "libraries/io/netty/netty-codec/4.1.82.Final/netty-codec-4.1.82.Final.jar",
+      "Sha256": "170c0ce091c2e1cc1d952d87a6a30deb773922507bbc609b962b539f03f53407",
+      "Size": 339155
+    },
+    {
+      "Path": "libraries/io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar",
+      "Sha256": "d5923db1cc68b26baf5368f1f76ec2c6100d12db8406c6de00eb6dbc08052550",
+      "Size": 653880
+    },
+    {
+      "Path": "libraries/io/netty/netty-handler/4.1.82.Final/netty-handler-4.1.82.Final.jar",
+      "Sha256": "31015505983dc57eec491ad4873411ba51f0f3beb24d22d509336c72511019cb",
+      "Size": 538569
+    },
+    {
+      "Path": "libraries/io/netty/netty-resolver/4.1.82.Final/netty-resolver-4.1.82.Final.jar",
+      "Sha256": "4cfeba7ec535964a35722178aeecc87ec186dba0203d04389a850e8e62575383",
+      "Size": 37776
+    },
+    {
+      "Path": "libraries/io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.jar",
+      "Sha256": "73f827fca18870959b9581c6875130576e5de684cfb4e6f346f8c1c266840ba3",
+      "Size": 142066
+    },
+    {
+      "Path": "libraries/io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.jar",
+      "Sha256": "1096f16527a51dd5f44ced90636110a429cc7359a9a8a91db25000b747793429",
+      "Size": 43684
+    },
+    {
+      "Path": "libraries/io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.jar",
+      "Sha256": "c210069be4ab4120f5ac7cb5e4a126d3a007e78a64fd44c9971220e013dbaef1",
+      "Size": 485752
+    },
+    {
+      "Path": "libraries/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar",
+      "Sha256": "9578bf2a1700cf20d21746a2ee89e57ba1abbd37fa9feda68ff5e9a28473a7f9",
+      "Size": 23376043
+    },
+    {
+      "Path": "libraries/net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.jar",
+      "Sha256": "8ce969116cac95bd61b07a8d5e07174b352e63301473caac72c395e3c08488d2",
+      "Size": 1356627
+    },
+    {
+      "Path": "libraries/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar",
+      "Sha256": "91a814ac4f40d60dee91d842e1a8ad874c62197984403d0e3c30d39e55cf53b3",
+      "Size": 1866196
+    },
+    {
+      "Path": "libraries/net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+      "Sha256": "408300867804be05d1083cc0287dd3a21295a9e76090e288013ba5a4182dc96d",
+      "Size": 18281
+    },
+    {
+      "Path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar",
+      "Sha256": "f43d1ac034a8907edab190a17501fd4ca2b0af107d4231da364eeca8ab5ee317",
+      "Size": 10436626
+    },
+    {
+      "Path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar",
+      "Sha256": "e2e940fe7ca0a9fba5a5c11ad2cf3e2f7df91bbf51d12af22cdde7af18adc344",
+      "Size": 18842082
+    },
+    {
+      "Path": "libraries/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+      "Sha256": "beaa1875dd433f2dd152395c3e3c52ef2bb99f20b74860a07d70f7c4626e56d4",
+      "Size": 32195
+    },
+    {
+      "Path": "libraries/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar",
+      "Sha256": "6141c710b5b7b673bd544740a31339f0754d7a794cc46b952b7ef7897b7ce265",
+      "Size": 15895
+    },
+    {
+      "Path": "libraries/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar",
+      "Sha256": "f7acfbafc9a715ee7d7ce2d539815b3ebccebc5064e0a7252c4a6a1c71d1e740",
+      "Size": 17374
+    },
+    {
+      "Path": "libraries/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+      "Sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+      "Size": 77756
+    },
+    {
+      "Path": "libraries/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar",
+      "Sha256": "db32dc040af2eea1216a145a3f5fc6bc45d006740fe696da5a9a445006167c9f",
+      "Size": 31872
+    },
+    {
+      "Path": "libraries/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar",
+      "Sha256": "c9c9aab0979e08a0489fc497ba433276648d5192608e53535bad881dfe14d712",
+      "Size": 64014
+    },
+    {
+      "Path": "libraries/net/minecraftforge/fmlcore/1.20.1-47.4.32/fmlcore-1.20.1-47.4.32.jar",
+      "Sha256": "2f8dd732c4d9c439ac67cf431120f40ae3a8b7465b62019b8553d119c0d6288a",
+      "Size": 118908
+    },
+    {
+      "Path": "libraries/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar",
+      "Sha256": "65d63cacdd3c633d6bec3923feb74c7ca490cb74d8cc6b7ce08f785718d46481",
+      "Size": 170512
+    },
+    {
+      "Path": "libraries/net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar",
+      "Sha256": "d00644159bb52362607d6750ecdf59c776907583327cd81dc018cca9994a82e6",
+      "Size": 270956
+    },
+    {
+      "Path": "libraries/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-client.jar",
+      "Sha256": "fcf268af27185c20922944615131a60bb31d5dc4dd08db31e5c19f75d8c81c83",
+      "Size": 4848997
+    },
+    {
+      "Path": "libraries/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-universal.jar",
+      "Sha256": "f100345e19d938a435f24790b51283022199a92cee0953c35eb297fd8957a2d1",
+      "Size": 2536499
+    },
+    {
+      "Path": "libraries/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+      "Sha256": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+      "Size": 29831
+    },
+    {
+      "Path": "libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.32/javafmllanguage-1.20.1-47.4.32.jar",
+      "Sha256": "2f3f46dd869d9621f388c489c250c09ecf18202b6b837a623df66b6e714e41f9",
+      "Size": 16851
+    },
+    {
+      "Path": "libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.32/lowcodelanguage-1.20.1-47.4.32.jar",
+      "Sha256": "d95d2c98e51cae4dbdfe779d9cbae6ed53fe0164684c1de4b20b2a70a776c184",
+      "Size": 7395
+    },
+    {
+      "Path": "libraries/net/minecraftforge/mclanguage/1.20.1-47.4.32/mclanguage-1.20.1-47.4.32.jar",
+      "Sha256": "79dcf630e592bfb2c5181fc65928ff10099687e250556a366626df833380e767",
+      "Size": 4994
+    },
+    {
+      "Path": "libraries/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+      "Sha256": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a",
+      "Size": 2572
+    },
+    {
+      "Path": "libraries/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+      "Sha256": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+      "Size": 2834
+    },
+    {
+      "Path": "libraries/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar",
+      "Sha256": "912e432c9355c4b2025d788ed87fd72bb95542e2fc967ad6875fbbeb6e1c7a1c",
+      "Size": 15977
+    },
+    {
+      "Path": "libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+      "Sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+      "Size": 78146
+    },
+    {
+      "Path": "libraries/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar",
+      "Sha256": "a80502c3140ae7acfbb1f57847c8eb1c101461a969215ec38c3f1ebdff61ac29",
+      "Size": 337868
+    },
+    {
+      "Path": "libraries/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar",
+      "Sha256": "6aecfd5459728a595601cfa07258d131972ffc39b492eb48bdd596577a2f244a",
+      "Size": 1018316
+    },
+    {
+      "Path": "libraries/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+      "Sha256": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+      "Size": 587402
+    },
+    {
+      "Path": "libraries/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar",
+      "Sha256": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743",
+      "Size": 780321
+    },
+    {
+      "Path": "libraries/org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar",
+      "Sha256": "3cbaed088c499a10f96dde58f39dc0e7985171abd88138ca1655a872011bb142",
+      "Size": 328324
+    },
+    {
+      "Path": "libraries/org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar",
+      "Sha256": "5ccb24ad9f92e768d0bc456d3061a737951262df803e004d2cad096b75a88d60",
+      "Size": 317566
+    },
+    {
+      "Path": "libraries/org/apache/logging/log4j/log4j-core/2.19.0/log4j-core-2.19.0.jar",
+      "Sha256": "b4a1796fab7bfc36df015c1b4052459147997e8d215a7199d71d05f9e747e4f4",
+      "Size": 1864386
+    },
+    {
+      "Path": "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.19.0/log4j-slf4j2-impl-2.19.0.jar",
+      "Sha256": "825605eacb2d5605b105c53d4108c18125e0f82f62960d0be583278b9c524f3c",
+      "Size": 27721
+    },
+    {
+      "Path": "libraries/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+      "Sha256": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee",
+      "Size": 58077
+    },
+    {
+      "Path": "libraries/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar",
+      "Sha256": "4d1037c7110027ed64816c510fad2afa0a5aa9bbc38fb9f0e772870823fcad2a",
+      "Size": 150765
+    },
+    {
+      "Path": "libraries/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar",
+      "Sha256": "eb6115680f732562f0e8e6777f127dece81e23b25015925f3c4a2a900d48cc9e",
+      "Size": 211712
+    },
+    {
+      "Path": "libraries/org/joml/joml/1.10.5/joml-1.10.5.jar",
+      "Sha256": "cac9f22f83a7aa33eebda73c16ff5261e3cb4911b6bafcf4c79ea486099d0c9a",
+      "Size": 712082
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows.jar",
+      "Sha256": "9e744ecb84029d7acedae876e2557659184a29afee55e453f4ab2567349bf849",
+      "Size": 145512
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+      "Sha256": "08bbc34eb752f863e37f83ab1c7b0c22f7cb26d0f8fb0a4a4a8c6028ac45b385",
+      "Size": 128801
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows.jar",
+      "Sha256": "225f37df5500614675be9acb6278cb6c9c80a349264798b2cfc7ec434f1ed472",
+      "Size": 135585
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.jar",
+      "Sha256": "ee49fc0a8d9456452e54cd6f777823eda666e2c63fc14d65b2fd2cc2cfed5dbe",
+      "Size": 36601
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows.jar",
+      "Sha256": "5f7e666aa24ca8b3fb758e72c03ffb9d809b30489c6a7b47ead67c6977ff654e",
+      "Size": 576872
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.jar",
+      "Sha256": "7325ee1b91a8a10c0626c69b557a88f2df6ac1bdca0e52e2a92d324249f2cad0",
+      "Size": 88237
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows.jar",
+      "Sha256": "851b9b593cac21e3af51dd4c303e8df3fe6a344a3f81d6b9bcc186e7e540bfda",
+      "Size": 100205
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar",
+      "Sha256": "e436d2144f3a36fff772fd64233316809b795f390defd4d55660fc686e7c2834",
+      "Size": 921563
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows.jar",
+      "Sha256": "fd6ff7a26e8645af79a0d21ca73e8dc9e473f3402d1333e544a81d21ca5077e7",
+      "Size": 256301
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.jar",
+      "Sha256": "64e5ccce2fc7cbcf0c834a5be8642d9e2498ce3fe31c14ff1df741878a3f8121",
+      "Size": 112380
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows.jar",
+      "Sha256": "ecc7152109680597569d9b322045f29c1a7ddeec7182cf69189dae154138b9c8",
+      "Size": 127930
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.jar",
+      "Sha256": "488f51ed95f0fac48d1d87cb0e3bac08c012dcbf6ef3c1688685d708cdbccd56",
+      "Size": 6767
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows.jar",
+      "Sha256": "093d13d62a6434bc656bf10a3b37e2530fd9af3b0bc20f8e9545be58659d1443",
+      "Size": 159361
+    },
+    {
+      "Path": "libraries/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+      "Sha256": "cf83f90e32fb973ff5edfca4ef35f55ca51bb70a579b6a1f290744f552e8e484",
+      "Size": 724243
+    },
+    {
+      "Path": "libraries/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar",
+      "Sha256": "6f816e84dfd63a81d4eaa7829c08337bbaff3ec683ff3bf6bbd90d017a00dc6f",
+      "Size": 2167292
+    },
+    {
+      "Path": "libraries/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar",
+      "Sha256": "6260bffc8ec008dd1b713702c7994e2c94d188a3da5bef9e87278a16df6a7522",
+      "Size": 35170
+    },
+    {
+      "Path": "libraries/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar",
+      "Sha256": "c2319e014ce7199f2b7f7d56d6bb991863168c3f4b6cd6c9f542a4937ef7ef88",
+      "Size": 75010
+    },
+    {
+      "Path": "libraries/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar",
+      "Sha256": "0f3555096b720b820bbacab0b515589bee0200bee099bda14c561738ae837ba1",
+      "Size": 51963
+    },
+    {
+      "Path": "libraries/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar",
+      "Sha256": "c5ebbbeaf68126af094b42fa4800f59bc4413abd02d95b9aefad722cd257e207",
+      "Size": 94643
+    },
+    {
+      "Path": "libraries/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar",
+      "Sha256": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd",
+      "Size": 126252
+    },
+    {
+      "Path": "libraries/org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar",
+      "Sha256": "b36b99b8d99ea7857554d9b25dfdbd1fb25378c926f7b9e0249983c99335b2c4",
+      "Size": 61388
+    },
+    {
+      "Path": "libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+      "Sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+      "Size": 1089277
+    }
+  ]
+}

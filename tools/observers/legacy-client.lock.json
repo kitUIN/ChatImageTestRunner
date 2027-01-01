@@ -1,0 +1,10 @@
+{
+  "fabsystem/src/ChatImageNetwork.java": "69fce0fd9060b9a0511cc31f7a02a2053bcc5a71e83fe9aa5afc34b001135520",
+  "fabsystem/src/ChatImageWire.java": "12e46fb41c0a9376328245c3426a24d440c60cdd3e5dad203271e27b543dd0ca",
+  "fabsystem/src/Entry.java": "bdb9d52f31a598fe014f9f4d3503a47f937076fa099fcfbd0f9eabb5dff254e0",
+  "fabsystem/src/GameMixin.java": "d032a76b37fdb324e52ad27aa32a3d57776851d0ecca690980819352e666ad42",
+  "fabsystem/src/LoginMixin.java": "df0284d205edb33412d70ea12853be45c864bcb03a9e6c0b0fb0026ddc357469",
+  "forgeprobe/src/main/java/chatimage/tests/ChatImageNetwork.java": "eab3f283b739c53ed8f5ef2b923059eade3c5ca7e2dead99d0b1ed3482d4fc5f",
+  "forgeprobe/src/main/java/chatimage/tests/ChatImageTest.java": "6cecb5c8289b1ab8cb78915ff0f6b8d0e66a904afc1713359a909bf26f5172b1",
+  "forgeprobe/src/main/java/chatimage/tests/ChatImageWire.java": "48920a0ddf4bc54c3d54b616c0d2e0838e9deb782362d0bd5cdb76acb793354a"
+}

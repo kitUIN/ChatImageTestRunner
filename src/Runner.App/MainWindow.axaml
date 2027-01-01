@@ -1,0 +1,489 @@
+<win:AppWindow xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:win="using:FluentAvalonia.UI.Windowing"
+    xmlns:ui="using:FluentAvalonia.UI.Controls"
+    xmlns:app="using:Runner.App"
+    xmlns:services="using:Runner.Services"
+    x:Class="Runner.App.MainWindow" x:DataType="app:Dashboard"
+    Title="ChatImage Test Runner" Width="1060" Height="740" MinWidth="740" MinHeight="560"
+    WindowStartupLocation="CenterScreen" TransparencyLevelHint="Mica,None">
+  <Grid>
+    <Grid x:Name="Welcome">
+      <Grid.Background>
+        <LinearGradientBrush StartPoint="0%,0%" EndPoint="85%,100%">
+          <GradientStop Color="#2421BEBD" Offset="0" />
+          <GradientStop Color="#030780CA" Offset=".55" />
+          <GradientStop Color="#195A78E3" Offset="1" />
+        </LinearGradientBrush>
+      </Grid.Background>
+      <Button Classes="subtle" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="26"
+              Content="{DynamicResource UILanguage}" Click="SwitchLanguage" />
+      <ScrollViewer VerticalAlignment="Center">
+        <StackPanel Margin="36,24" MaxWidth="600" Spacing="12">
+          <Image Source="/Assets/Runner.png" Width="60" Height="60" HorizontalAlignment="Left" />
+          <TextBlock FontSize="31" FontWeight="SemiBold" Text="ChatImage Test Runner" />
+          <TextBlock Classes="detail" Margin="0,0,0,12" Text="{DynamicResource UIIntro}" />
+          <Button x:Name="ControllerRole" Classes="role" Click="ChooseController">
+            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="22">
+              <ui:SymbolIcon Symbol="Home" FontSize="28" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" />
+              <StackPanel Grid.Column="1" Spacing="4">
+                <TextBlock FontSize="18" FontWeight="SemiBold" Text="{DynamicResource UIController}" />
+                <TextBlock Classes="detail" Text="{DynamicResource UIIntroControl}" />
+              </StackPanel>
+              <ui:SymbolIcon Grid.Column="2" Symbol="ChevronRight" FontSize="16" />
+            </Grid>
+          </Button>
+          <Button x:Name="WorkerRole" Classes="role" Click="ChooseWorker">
+            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="22">
+              <ui:SymbolIcon Symbol="Remote" FontSize="28" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" />
+              <StackPanel Grid.Column="1" Spacing="4">
+                <TextBlock FontSize="18" FontWeight="SemiBold" Text="{DynamicResource UIWorker}" />
+                <TextBlock Classes="detail" Text="{DynamicResource UIIntroWorker}" />
+              </StackPanel>
+              <ui:SymbolIcon Grid.Column="2" Symbol="ChevronRight" FontSize="16" />
+            </Grid>
+          </Button>
+          <ui:InfoBar x:Name="WelcomeAlert" Severity="Error" />
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+
+    <ui:NavigationView x:Name="Navigation" IsVisible="False" PaneDisplayMode="Auto"
+                       OpenPaneLength="210" ExpandedModeThresholdWidth="940" CompactModeThresholdWidth="640"
+                       IsBackButtonVisible="False" IsSettingsVisible="False" SelectionChanged="Navigate">
+      <ui:NavigationView.MenuItems>
+        <ui:NavigationViewItem x:Name="OverviewItem" IconSource="Home" Content="{DynamicResource UIOverview}" />
+        <ui:NavigationViewItem x:Name="NodesItem" IconSource="Remote" Content="{DynamicResource UINodes}" IsVisible="{Binding Controller}" />
+        <ui:NavigationViewItem x:Name="ProjectsItem" IconSource="FolderLink" Content="{DynamicResource UIProjects}" IsVisible="{Binding Controller}"/>
+        <ui:NavigationViewItem x:Name="BuildItem" IconSource="Repair" Content="{DynamicResource UIBuilds}" IsVisible="{Binding Controller}"/>
+        <ui:NavigationViewItem x:Name="PlanItem" IconSource="Clipboard" Content="{DynamicResource UIPlan}" IsVisible="{Binding Controller}"/>
+        <ui:NavigationViewItem x:Name="QueueItem" IconSource="BulletList" Content="{DynamicResource UIJobs}" IsVisible="{Binding Controller}"/>
+        <ui:NavigationViewItem x:Name="MonitorItem" IconSource="Preview" Content="{DynamicResource UIMonitor}" />
+        <ui:NavigationViewItem x:Name="ReportsItem" IconSource="Document" Content="{DynamicResource UIReports}" IsVisible="{Binding Controller}"/>
+        <ui:NavigationViewItem x:Name="HistoryItem" IconSource="Clock" Content="{DynamicResource UIHistory}" IsVisible="{Binding Worker}"/>
+        <ui:NavigationViewItem x:Name="StorageItem" IconSource="Folder" Content="{DynamicResource UIStorage}" />
+        <ui:NavigationViewItem x:Name="LogsItem" IconSource="Code" Content="{DynamicResource UILogs}" />
+      </ui:NavigationView.MenuItems>
+      <ui:NavigationView.FooterMenuItems>
+        <ui:NavigationViewItem x:Name="SettingsItem" IconSource="Settings" Content="{DynamicResource UISettings}" />
+      </ui:NavigationView.FooterMenuItems>
+      <Grid RowDefinitions="Auto,Auto,*" Margin="30,22,30,0" MaxWidth="1070">
+        <TextBlock x:Name="Heading" FontSize="28" FontWeight="SemiBold" Margin="0,0,0,14" />
+        <ProgressBar IsVisible="{Binding Busy}" IsIndeterminate="{Binding !ReducedMotion}" Height="3" VerticalAlignment="Bottom" Margin="0,0,0,4" />
+        <ui:InfoBar Grid.Row="1" x:Name="Alert" Margin="0,0,0,12" />
+        <ScrollViewer x:Name="Scroll" Grid.Row="2">
+          <StackPanel Spacing="10" Margin="0,0,8,26">
+            <StackPanel x:Name="Overview" Spacing="10">
+              <StackPanel Spacing="10" IsVisible="{Binding Controller}">
+                <Border Classes="card">
+                  <StackPanel Spacing="12">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                      <ui:SymbolIcon Symbol="Games" FontSize="21" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" />
+                      <TextBlock FontSize="18" FontWeight="SemiBold" Text="{DynamicResource UIBoot}" />
+                    </StackPanel>
+                    <TextBlock Classes="detail" Text="Minecraft 1.20.1    /    Forge 47.4.32    /    Java 17    /    boot" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                      <TextBox x:Name="Project" Text="{Binding Project, Mode=TwoWay}" Watermark="{DynamicResource UIProject}" />
+                      <Button Grid.Column="1" Content="{DynamicResource UIBrowse}" Click="Browse" />
+                    </Grid>
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                      <Button x:Name="QueueBoot" Classes="accent action" Click="Queue" IsEnabled="{Binding !Busy}">
+                        <StackPanel Orientation="Horizontal" Spacing="9">
+                          <ui:SymbolIcon Symbol="PlayFilled" FontSize="14" />
+                          <TextBlock Text="{DynamicResource UIQueue}" />
+                        </StackPanel>
+                      </Button>
+                      <Button Content="{DynamicResource UIPlan}" Click="OpenPlan" />
+                    </StackPanel>
+                  </StackPanel>
+                </Border>
+                <Border Classes="card">
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="14">
+                    <StackPanel Spacing="4">
+                      <TextBlock Classes="label" Text="{DynamicResource UILocal}" />
+                      <TextBlock Classes="detail" Text="{DynamicResource UILocalInfo}" />
+                    </StackPanel>
+                    <ToggleSwitch x:Name="Local" Grid.Column="1" OnContent="{DynamicResource UIOn}" OffContent="{DynamicResource UIOff}" IsCheckedChanged="LocalChanged"/>
+                  </Grid>
+                </Border>
+              </StackPanel>
+
+              <StackPanel Spacing="10" IsVisible="{Binding Worker}">
+                <Border Classes="card" IsVisible="{Binding !Paired}">
+                  <StackPanel Spacing="10">
+                    <TextBlock FontSize="18" FontWeight="SemiBold" Text="{DynamicResource UIPairHeading}" />
+                    <TextBlock Classes="detail" Text="{DynamicResource UIPairInfo}" />
+                    <TextBox x:Name="RemoteAddress" Watermark="https://192.168.1.20:7443" TextChanged="ReadInvitation" />
+                    <TextBox Classes="mono" x:Name="RemoteFingerprint" Watermark="{DynamicResource UIFingerprint}" />
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                      <TextBox x:Name="DeviceName" MaxLength="64" Watermark="{DynamicResource UIName}" />
+                      <TextBox Grid.Column="1" x:Name="RemoteCode" MaxLength="20" Watermark="{DynamicResource UICode}" PasswordChar="●"/>
+                    </Grid>
+                    <StackPanel Orientation="Horizontal" Spacing="8" IsEnabled="{Binding !Busy}">
+                      <Button x:Name="PairButton" Classes="accent action" Content="{DynamicResource UIPair}" Click="Pair" />
+                      <Button x:Name="BackToWorker" Content="{DynamicResource UIOverview}" Click="KeepPairing" IsVisible="False" />
+                    </StackPanel>
+                  </StackPanel>
+                </Border>
+                <Border Classes="card" IsVisible="{Binding Paired}">
+                  <StackPanel Spacing="10">
+                    <TextBlock Classes="label" Text="{Binding Address}" />
+                    <SelectableTextBlock TextWrapping="Wrap" Text="{Binding WorkerStatus}" />
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                      <Button Content="{DynamicResource UIStop}" Click="StopWorkerJob" />
+                      <Button Content="{DynamicResource UIChangeRemote}" Click="ChangeRemote" />
+                    </StackPanel>
+                  </StackPanel>
+                </Border>
+                <Border Classes="card">
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                    <StackPanel Spacing="4">
+                      <TextBlock Classes="label" Text="{DynamicResource UIAccept}" />
+                      <TextBlock Classes="detail" Text="{DynamicResource UIPauseInfo}" />
+                    </StackPanel>
+                    <ToggleSwitch x:Name="Accept" Grid.Column="1" OnContent="{DynamicResource UIOn}" OffContent="{DynamicResource UIOff}" IsCheckedChanged="AcceptChanged" />
+                  </Grid>
+                </Border>
+              </StackPanel>
+              <Border Classes="card">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                  <StackPanel Spacing="4" VerticalAlignment="Center">
+                    <TextBlock Classes="label" Text="{DynamicResource UIMemory}" />
+                    <TextBlock Classes="detail" Text="{DynamicResource UIMemoryInfo}" />
+                    <TextBlock Classes="detail" Text="{Binding EnvironmentSummary}" />
+                  </StackPanel>
+                  <NumericUpDown Grid.Column="1" x:Name="Memory" Minimum="1024" Maximum="65536" Increment="512"
+                                 FormatString="0" Width="128" VerticalAlignment="Center" ValueChanged="MemoryChanged" />
+                </Grid>
+              </Border>
+              <Expander x:Name="Permissions" Header="{DynamicResource UIPermissions}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                <StackPanel Spacing="8">
+                  <TextBlock Classes="detail" Text="{DynamicResource UIPermissionHint}" />
+                  <WrapPanel>
+                    <CheckBox x:Name="AllowClient" Content="{DynamicResource UIClient}" IsCheckedChanged="PermissionsChanged" Margin="0,0,18,0" />
+                    <CheckBox x:Name="AllowServer" Content="{DynamicResource UIServer}" IsCheckedChanged="PermissionsChanged" Margin="0,0,18,0" />
+                    <CheckBox x:Name="AllowNetwork" Content="{DynamicResource UINetwork}" IsCheckedChanged="PermissionsChanged" />
+                  </WrapPanel>
+                  <TextBlock Classes="detail" Text="{DynamicResource UINetworkHint}" />
+                  <WrapPanel>
+                    <Button x:Name="Consent" Click="ChangeConsent" Margin="0,0,8,0" />
+                    <HyperlinkButton NavigateUri="https://www.minecraft.net/eula" Content="Minecraft EULA" />
+                  </WrapPanel>
+                </StackPanel>
+              </Expander>
+            </StackPanel>
+
+            <Border Classes="card" x:Name="ProjectBar" IsVisible="False">
+              <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                <TextBox Text="{Binding Project, Mode=TwoWay}" Watermark="{DynamicResource UIProject}" />
+                <Button Grid.Column="1" Content="{DynamicResource UIBrowse}" Click="Browse" />
+                <Button Grid.Column="2" x:Name="Remember" Content="{DynamicResource UIRemember}" Click="RememberProject" />
+              </Grid>
+            </Border>
+            <StackPanel x:Name="Projects" Spacing="10" IsVisible="False">
+              <TextBlock Classes="section" Text="{DynamicResource UIRecentProjects}" />
+              <TextBlock Classes="detail" Text="{DynamicResource UIProjectsHint}" />
+              <ItemsControl x:Name="ProjectHistory">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="x:String">
+                    <Border Classes="card" Margin="0,0,0,6">
+                      <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                        <SelectableTextBlock Text="{Binding}" TextWrapping="Wrap" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Content="{DynamicResource UIUse}" Click="UseProject" />
+                        <Button Grid.Column="2" Content="{DynamicResource UIForget}" Click="ForgetProject" />
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+            <StackPanel x:Name="Builds" Spacing="10" IsVisible="False">
+              <Border Classes="card">
+                <StackPanel Spacing="10">
+                  <TextBlock Classes="label" Text="Forge 47.4.32    /    Minecraft 1.20.1    /    Java 17" />
+                  <TextBlock Classes="detail" Text="{DynamicResource UIBuildInfo}" />
+                  <WrapPanel>
+                    <Button x:Name="VerifyArtifacts" Click="Build" Content="{DynamicResource UIVerify}" Margin="0,0,8,4" IsEnabled="{Binding !Busy}" />
+                    <Button x:Name="Compile" Classes="accent" Click="Build" Content="{DynamicResource UICompile}" Margin="0,0,8,4" IsEnabled="{Binding !Busy}" />
+                    <Button Click="InspectReleases" Content="{DynamicResource UIInspectReleases}" Margin="0,0,8,4" IsEnabled="{Binding !Busy}" />
+                    <Button x:Name="StopBuild" Click="CancelBuild" Content="{DynamicResource UIStopBuild}" IsVisible="False" />
+                  </WrapPanel>
+                </StackPanel>
+              </Border>
+              <Border Classes="card" x:Name="BuildResultPanel" IsVisible="False">
+                <SelectableTextBlock x:Name="BuildResultText" TextWrapping="Wrap" />
+              </Border>
+              <Border Classes="card">
+                <StackPanel Spacing="10">
+                  <TextBlock Classes="section" Text="{DynamicResource UICompatTitle}" />
+                  <TextBlock Classes="detail" Text="{DynamicResource UICompatHint}" />
+                  <StackPanel Spacing="8" IsEnabled="{Binding !Busy}">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                      <TextBox x:Name="CompatManifest" Watermark="ChatImage-…-builds.json" />
+                      <Button Grid.Column="1" x:Name="PickManifest" Click="PickCompatFile" Content="{DynamicResource UICompatManifest}" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                      <TextBox x:Name="CompatInventory" Watermark="inventory.json" />
+                      <Button Grid.Column="1" Click="PickCompatFile" Content="{DynamicResource UICompatInventory}" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                      <TextBox x:Name="CompatIds" Watermark="{DynamicResource UICompatIds}" />
+                      <TextBlock Grid.Column="1" Text="{DynamicResource UICompatLimit}" VerticalAlignment="Center" />
+                      <NumericUpDown Grid.Column="2" x:Name="CompatLimit" Minimum="1" Maximum="32" FormatString="0" Width="92" Value="8" />
+                    </Grid>
+                    <WrapPanel>
+                      <Button x:Name="PreviewCompat" Content="{DynamicResource UIPreview}" Click="RunCompat" Margin="0,0,8,0" />
+                      <Button x:Name="StartCompat" Classes="accent" Content="{DynamicResource UICompatRun}" Click="RunCompat" />
+                    </WrapPanel>
+                    <Expander Header="{DynamicResource UICompatResume}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                      <StackPanel Spacing="6">
+                        <TextBox x:Name="CompatBatchId" Watermark="{DynamicResource UICompatBatchId}" />
+                        <CheckBox x:Name="RetryCompat" Content="{DynamicResource UICompatRetry}" />
+                        <Button x:Name="ResumeCompat" Content="{DynamicResource UICompatResume}" Click="RunCompat" />
+                      </StackPanel>
+                    </Expander>
+                  </StackPanel>
+                  <WrapPanel>
+                    <Button x:Name="StopCompat" Click="CancelBuild" Content="{DynamicResource UICancelBatch}" IsVisible="False" Margin="0,0,8,0" />
+                    <Button x:Name="OpenCompat" Click="OpenCompatReport" Content="{DynamicResource UICompatOpen}" IsVisible="False" />
+                  </WrapPanel>
+                  <SelectableTextBlock x:Name="CompatStatus" TextWrapping="Wrap" />
+                </StackPanel>
+              </Border>
+            </StackPanel>
+            <app:PlanEditor x:Name="Plan" IsVisible="False" IsEnabled="{Binding !Busy}"/>
+            <Expander x:Name="SuitePanel" Header="{DynamicResource UISuiteTitle}" IsVisible="False"
+                      HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+              <StackPanel Spacing="10">
+                <TextBlock Classes="detail" Text="{DynamicResource UISuiteHint}" />
+                <StackPanel Spacing="8" IsEnabled="{Binding !Busy}">
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <TextBox x:Name="SuiteFile" Watermark="test-plan.json" TextChanged="SuiteFileChanged" />
+                    <Button Grid.Column="1" Content="{DynamicResource UISuiteChoose}" Click="PickSuite" />
+                  </Grid>
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <TextBox x:Name="MatrixDriversFile" Watermark="{DynamicResource UIMatrixDriverHint}" TextChanged="SuiteFileChanged" />
+                    <Button Grid.Column="1" x:Name="PickDrivers" Content="{DynamicResource UIMatrixDrivers}" Click="PickSuite" />
+                  </Grid>
+                  <WrapPanel>
+                    <Button Click="SaveSuiteTemplate" Content="{DynamicResource UISuiteTemplate}" Margin="0,0,8,4" />
+                    <Button x:Name="PreviewSuite" Click="RunSuite" Content="{DynamicResource UIPreview}" Margin="0,0,8,4" />
+                    <Button x:Name="StartSuite" Click="RunSuite" Classes="accent" Content="{DynamicResource UISuiteRun}" IsEnabled="False" />
+                  </WrapPanel>
+                </StackPanel>
+                <Button x:Name="StopSuite" Click="CancelBuild" Content="{DynamicResource UISuiteCancel}" IsVisible="False" />
+                <SelectableTextBlock x:Name="SuiteStatus" TextWrapping="Wrap" />
+                <Button x:Name="OpenSuite" Click="OpenSuiteReport" Content="{DynamicResource UICompatOpen}" IsVisible="False" />
+              </StackPanel>
+            </Expander>
+
+            <StackPanel x:Name="Monitor" Spacing="10" IsVisible="False">
+              <Border Classes="card">
+                <StackPanel Spacing="8">
+                  <TextBlock Classes="label" Text="{Binding Activity}" />
+                  <TextBlock Classes="detail" Text="{Binding EnvironmentSummary}" />
+                  <SelectableTextBlock Text="{Binding WorkerStatus}" IsVisible="{Binding Worker}" TextWrapping="Wrap" />
+                  <Button Content="{DynamicResource UIStop}" IsVisible="{Binding Worker}" Click="StopWorkerJob" />
+                  <ProgressBar IsVisible="{Binding Running}" IsIndeterminate="{Binding !ReducedMotion}" />
+                </StackPanel>
+              </Border>
+            </StackPanel>
+
+            <TextBox x:Name="JobFilter" IsVisible="False" TextChanged="FilterChanged" Watermark="{DynamicResource UISearch}" />
+            <StackPanel x:Name="Batches" IsVisible="False" Spacing="8">
+              <TextBlock Classes="section" Text="{DynamicResource UIBatches}" />
+              <ItemsControl x:Name="BatchItems">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="app:BatchRow">
+                    <Border Classes="card" Margin="0,0,0,6">
+                      <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <StackPanel Spacing="4">
+                          <TextBlock Classes="label" Text="{Binding Title}"/>
+                          <SelectableTextBlock Text="{Binding Batch.Summary}" TextWrapping="Wrap" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                          <Button IsVisible="{Binding !Batch.Finished}" Click="CancelBatch" Content="{DynamicResource UICancelBatch}" />
+                          <Button IsVisible="{Binding HasReport}" Click="OpenReport" Content="{DynamicResource UIReport}" />
+                        </StackPanel>
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+            <Border Classes="card" x:Name="ReportTools" IsVisible="False">
+              <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                <TextBlock Classes="detail" VerticalAlignment="Center" Text="{DynamicResource UIExportHint}" />
+                <Button Grid.Column="1" Click="Export" Content="{DynamicResource UIExport}" IsEnabled="{Binding !Busy}" />
+              </Grid>
+            </Border>
+            <StackPanel x:Name="Jobs" Spacing="8">
+              <TextBlock x:Name="JobTitle" Classes="section" Text="{DynamicResource UIRecent}" />
+              <Border x:Name="NoJobs" Classes="card">
+                <TextBlock Classes="detail" Text="{DynamicResource UIEmptyJobs}" />
+              </Border>
+              <ItemsControl x:Name="JobItems">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="app:JobRow">
+                    <Border Classes="card" Margin="0,0,0,6">
+                      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                        <Border Background="{Binding Color}" CornerRadius="4" Padding="8,4" VerticalAlignment="Top">
+                          <TextBlock FontWeight="SemiBold" FontSize="12" Foreground="White" Text="{Binding Job.Status}" />
+                        </Border>
+                        <StackPanel Grid.Column="1" Spacing="4">
+                          <TextBlock Classes="label" Text="{Binding Summary}" ToolTip.Tip="{Binding Job.Id}" />
+                          <SelectableTextBlock Text="{Binding Step}" TextWrapping="Wrap" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="6">
+                          <Button IsVisible="{Binding CanCancel}" Click="CancelJob" Content="{DynamicResource UICancel}" />
+                          <Button IsVisible="{Binding CanRetry}" Click="Retry" Content="{DynamicResource UIRetry}" />
+                          <Button IsVisible="{Binding HasReport}" Click="OpenReport" Content="{DynamicResource UIReport}" />
+                          <Button IsVisible="{Binding HasEvidence}" Click="OpenEvidence" Content="{DynamicResource UIEvidence}" />
+                        </StackPanel>
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+            <StackPanel x:Name="Nodes" Spacing="10" IsVisible="False">
+              <Border Classes="card">
+                <StackPanel Spacing="10">
+                  <TextBlock Classes="label" Text="{DynamicResource UIAccess}" />
+                  <StackPanel Spacing="10" IsVisible="{Binding !Listening}">
+                    <TextBlock Classes="detail" Text="{DynamicResource UIBindInfo}" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                      <AutoCompleteBox x:Name="ListenUrl" Watermark="https://127.0.0.1:7443" MinimumPrefixLength="0" FilterMode="None" />
+                      <Button Grid.Column="1" x:Name="ListenButton" Classes="accent" Click="EnableRemote" IsEnabled="{Binding !Busy}" Content="{DynamicResource UIEnable}" />
+                    </Grid>
+                  </StackPanel>
+                  <StackPanel Spacing="10" IsVisible="{Binding Listening}">
+                    <TextBlock Classes="detail" Text="{DynamicResource UIAddress}" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                      <SelectableTextBlock Text="{Binding Address}" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                      <Button Grid.Column="1" Content="{DynamicResource UICopyInvite}" Click="CopyInvitation" />
+                    </Grid>
+                    <TextBlock Classes="detail" Text="{DynamicResource UIFingerprint}" />
+                    <SelectableTextBlock TextWrapping="Wrap" Classes="mono" Text="{Binding Fingerprint}" />
+                    <StackPanel Spacing="4" x:Name="Issued" IsVisible="False">
+                      <TextBlock Classes="detail" Text="{DynamicResource UILifetime}" />
+                      <SelectableTextBlock x:Name="PairCode" Classes="mono" FontSize="26" FontWeight="SemiBold" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Spacing="8" IsEnabled="{Binding !Busy}">
+                      <Button x:Name="NewCode" Classes="accent" Click="CreateCode" Content="{DynamicResource UIAdd}" />
+                      <Button Click="DisableRemote" Content="{DynamicResource UIDisable}" />
+                    </StackPanel>
+                  </StackPanel>
+                </StackPanel>
+              </Border>
+              <TextBlock Classes="section" Text="{DynamicResource UIDevices}" />
+              <TextBlock Classes="detail" IsVisible="{Binding !HasDevices}" Text="{DynamicResource UINoDevices}" />
+              <ItemsControl ItemsSource="{Binding Devices}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="services:DeviceView">
+                    <Border Classes="card" Margin="0,0,0,6">
+                      <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                        <StackPanel Spacing="4">
+                          <TextBlock Classes="label" Text="{Binding Name}" />
+                          <TextBlock Classes="detail" Text="{Binding Status}" />
+                          <SelectableTextBlock Classes="mono" Text="{Binding Id}" TextWrapping="Wrap" />
+                        </StackPanel>
+                        <Button Grid.Column="1" Click="Revoke" Content="{DynamicResource UIRevoke}" />
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+
+            <Border Classes="card" IsVisible="False" x:Name="Storage">
+              <StackPanel Spacing="12">
+                <TextBlock Classes="label" Text="{DynamicResource UIEnvironment}" />
+                <TextBlock Classes="detail" Text="{Binding EnvironmentSummary}" />
+                <TextBlock Classes="label" Text="{DynamicResource UICache}" />
+                <TextBlock FontSize="24" Text="{Binding CacheSize}" />
+                <TextBlock x:Name="SharedRuntime" Classes="detail" TextWrapping="Wrap" Text="{DynamicResource UISharedRuntime}" />
+                <SelectableTextBlock TextWrapping="Wrap" x:Name="DataPath" />
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                  <Button Click="OpenData" Content="{DynamicResource UIOpenData}" />
+                  <Button Click="ClearCache" IsEnabled="{Binding !Busy}" Content="{DynamicResource UIClear}" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+
+            <Border Classes="card" IsVisible="False" x:Name="Logs">
+              <StackPanel Spacing="10">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                  <TextBlock Classes="detail" VerticalAlignment="Center" Text="{DynamicResource UILastLogs}" />
+                  <Button Grid.Column="1" Content="{DynamicResource UIExport}" Click="Export" IsEnabled="{Binding !Busy}" />
+                </Grid>
+                <SelectableTextBlock Classes="mono" TextWrapping="Wrap" Text="{Binding Log}" />
+              </StackPanel>
+            </Border>
+
+            <StackPanel x:Name="Settings" IsVisible="False" Spacing="10">
+              <Border Classes="card">
+                <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="12">
+                  <TextBlock Classes="label" VerticalAlignment="Center" Text="{DynamicResource UITheme}" />
+                  <ComboBox Grid.Column="1" x:Name="ThemeMode" Width="174" SelectionChanged="AppearanceChanged">
+                    <ComboBoxItem Content="{DynamicResource UISystem}" />
+                    <ComboBoxItem Content="{DynamicResource UILight}" />
+                    <ComboBoxItem Content="{DynamicResource UIDark}" />
+                  </ComboBox>
+                  <TextBlock Grid.Row="1" Classes="label" VerticalAlignment="Center" Text="{DynamicResource UIAccent}" />
+                  <ComboBox Grid.Row="1" Grid.Column="1" x:Name="AccentMode" Width="174" SelectionChanged="AppearanceChanged">
+                    <ComboBoxItem Content="{DynamicResource UISystem}" />
+                    <ComboBoxItem Content="{DynamicResource UIBlue}" />
+                    <ComboBoxItem Content="{DynamicResource UIGreen}" />
+                    <ComboBoxItem Content="{DynamicResource UIPurple}" />
+                  </ComboBox>
+                  <TextBlock Grid.Row="2" Classes="label" VerticalAlignment="Center" Text="语言 / Language" />
+                  <Button Grid.Row="2" Grid.Column="1" Width="174" HorizontalContentAlignment="Center" Click="SwitchLanguage" Content="{DynamicResource UILanguage}" />
+                  <TextBlock Grid.Row="3" Classes="label" VerticalAlignment="Center" Text="{DynamicResource UIMotion}" />
+                  <ToggleSwitch x:Name="Motion" Grid.Row="3" Grid.Column="1" OnContent="{DynamicResource UIOn}" OffContent="{DynamicResource UIOff}"
+                                IsCheckedChanged="MotionChanged" />
+                </Grid>
+              </Border>
+              <Border Classes="card">
+                <Grid ColumnDefinitions="*,Auto">
+                  <TextBlock Classes="label" VerticalAlignment="Center" x:Name="RoleLabel" />
+                  <Button Grid.Column="1" x:Name="ChangeRoleButton" Content="{DynamicResource UISwitch}" Click="ChangeRole" IsEnabled="{Binding !Busy}"/>
+                </Grid>
+              </Border>
+              <Border Classes="card" x:Name="FirewallCard">
+                <StackPanel Spacing="10" IsEnabled="{Binding !Busy}">
+                  <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                    <TextBlock Classes="label" VerticalAlignment="Center" Text="{DynamicResource UIFirewall}" />
+                    <Button Grid.Column="1" x:Name="FirewallCheck" Click="CheckFirewall" Content="{DynamicResource UIFirewallCheck}" />
+                    <Button Grid.Column="2" x:Name="FirewallButton" Classes="accent" Click="ConfigureFirewall"
+                            Content="{DynamicResource UIFirewallConfigure}" IsEnabled="False" />
+                  </Grid>
+                  <TextBlock Classes="detail" Text="{DynamicResource UIFirewallHint}" />
+                  <TextBlock x:Name="FirewallStatus" TextWrapping="Wrap" />
+                  <Expander x:Name="FirewallDetails" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                            Header="{DynamicResource UIFirewallDetails}" IsVisible="False">
+                    <SelectableTextBlock x:Name="FirewallPaths" TextWrapping="Wrap" />
+                  </Expander>
+                </StackPanel>
+              </Border>
+              <Expander x:Name="UpdateSettings" Header="{DynamicResource UIUpdate}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                <StackPanel Spacing="10" IsEnabled="{Binding !Busy}">
+                  <TextBlock Classes="detail" Text="{DynamicResource UIUpdateHint}" />
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <TextBox x:Name="UpdatePath" Watermark="Runner.App.exe" />
+                    <Button Grid.Column="1" Click="BrowseUpdate" Content="{DynamicResource UIBrowseUpdate}" />
+                  </Grid>
+                  <TextBox x:Name="UpdateDigest" Classes="mono" Watermark="SHA-256" />
+                  <WrapPanel>
+                    <Button x:Name="UpdateButton" Click="ApplyUpdate" Content="{DynamicResource UIInstall}" Margin="0,0,8,0"/>
+                    <Button x:Name="Rollback" Click="ApplyUpdate" Content="{DynamicResource UIRollback}" />
+                  </WrapPanel>
+                </StackPanel>
+              </Expander>
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </Grid>
+    </ui:NavigationView>
+  </Grid>
+</win:AppWindow>

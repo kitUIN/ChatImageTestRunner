@@ -1,0 +1,233 @@
+package chatimage.tests;
+import com.google.gson.*;
+import java.nio.file.*;
+import java.util.*;
+import java.lang.reflect.*;
+import java.security.MessageDigest;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.*;
+import net.minecraft.client.multiplayer.chat.GuiMessage;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.KeyMapping;
+import com.mojang.blaze3d.platform.*;
+import net.minecraft.world.level.*;
+import net.minecraft.world.Difficulty;
+import net.minecraft.world.level.levelgen.WorldOptions;
+import net.minecraft.network.chat.*;
+import net.minecraft.network.protocol.game.ServerboundChatPacket;
+import io.netty.channel.*;
+
+import io.github.kituin.chatimage.tool.ChatImageStyle;
+import io.github.kituin.chatimage.preview.ImagePreview;
+
+
+public final class ChatProbe {
+    static final Gson G=new GsonBuilder().disableHtmlEscaping().create();
+    static final Path out=Path.of(System.getenv("CHATIMAGE_EVIDENCE"));
+    static final String world="CI-World-"+System.getProperty("chatimage.test.run");
+    static long hit,first,last,activeAt=System.nanoTime();
+    static boolean started,entered,ended;
+    static int title,next=1,age,phase,samples;
+    static Map<String,Object> d;
+    static JsonObject cmd;
+    static Hover chat;
+    static String value(String k){return cmd.has(k)?cmd.get(k).getAsString():"";}
+    static String prefix(){return switch(value("asset")){case "chart.png"->"";case "loop.gif"->"gif-";default->"chunks-";};}
+    static boolean chart(){return value("asset").equals("chart.png");}
+    static void check(boolean x,String why){if(!x)throw new IllegalStateException(why);}
+    static void event(String k,String v){
+        try{Files.writeString(out.resolve("events.jsonl"),G.toJson(Map.of("type",k,"message",v,"time",System.nanoTime()))+System.lineSeparator(),StandardOpenOption.CREATE,StandardOpenOption.APPEND);}
+        catch(Exception e){throw new RuntimeException(e);}
+    }
+    static void wire(Minecraft mc) throws Exception {
+        Object conn=mc.getConnection().getConnection();
+        for(Field f:conn.getClass().getDeclaredFields()){
+            if(!Channel.class.isAssignableFrom(f.getType()))continue;
+            f.setAccessible(true);
+            Channel channel=(Channel)f.get(conn);
+            if(channel==null)continue;
+            channel.pipeline().addBefore("packet_handler","ci_single_probe",new ChannelOutboundHandlerAdapter(){
+                public void write(ChannelHandlerContext c,Object msg,ChannelPromise promise)throws Exception {
+                    if(msg instanceof ServerboundChatPacket){
+                        for(Field m:msg.getClass().getDeclaredFields()){
+                            if(Modifier.isStatic(m.getModifiers())||m.getType()!=String.class)continue;
+                            m.setAccessible(true);event("CHAT_SENT",String.valueOf(m.get(msg)));break;
+                        }
+                    }
+                    super.write(c,msg,promise);
+                }
+            });
+            event("JOINED","integrated");return;
+        }
+        throw new RuntimeException("No local channel");
+    }
+    @FunctionalInterface interface Writer { void accept(NativeImage img) throws Exception; }
+    static final java.util.concurrent.atomic.AtomicInteger pending=new java.util.concurrent.atomic.AtomicInteger();
+    static void request(Minecraft mc,Writer handler){
+        pending.incrementAndGet();
+        net.minecraft.client.Screenshot.takeScreenshot(mc.getMainRenderTarget(),img->{
+            try(img){handler.accept(img);}catch(Throwable e){fail(e);}finally{pending.decrementAndGet();}
+        });
+    }
+    static void snap(Minecraft mc,String name)throws Exception{
+        request(mc,img->img.writeToFile(out.resolve(name+".png").toFile()));
+    }
+    static void fail(Throwable t){
+        t.printStackTrace();ended=true;
+        try{Files.writeString(out.resolve("error.txt"),next+" "+t);}catch(Exception ignored){}
+        Minecraft.getInstance().stop();
+    }
+    static void done(Minecraft mc)throws Exception{
+        Object hud=mc.gui.getChat();
+        List<Map<String,String>> items=new ArrayList<>();
+        for(Field f:hud.getClass().getDeclaredFields()){
+            if(!List.class.isAssignableFrom(f.getType())||Modifier.isStatic(f.getModifiers()))continue;
+            f.setAccessible(true);
+            if(f.get(hud) instanceof List<?> list)for(Object obj:list){
+                if(obj instanceof GuiMessage line){
+                    Object content=line.content();
+                    if(content instanceof Component t)items.add(Map.of("text",t.getString()));
+                }
+            }
+        }
+        d.put("messages",items);d.put("wall",System.currentTimeMillis());d.put("screen",mc.screen==null?"world":mc.screen.getClass().getName());
+        Path file=out.resolve(next+".tmp");Files.writeString(file,G.toJson(d));Files.move(file,out.resolve(next+".json"));next++;
+        age=phase=0;activeAt=System.nanoTime();cmd=null;
+    }
+    static void launch(Minecraft mc){
+        var settings=new LevelSettings(world,GameType.CREATIVE,new LevelSettings.DifficultySettings(Difficulty.PEACEFUL,false,false),true,WorldDataConfiguration.DEFAULT);
+        mc.createWorldOpenFlows().createFreshLevel(world,settings,new WorldOptions(73,false,false),net.minecraft.world.level.levelgen.presets.WorldPresets::createFlatWorldDimensions,mc.screen);
+    }
+    public static void tick(){
+        if(ended)return;
+        Minecraft mc=Minecraft.getInstance();
+        try{
+            if(Files.exists(out.resolve("stop"))){ended=true;mc.stop();return;}
+            check(System.nanoTime()-activeAt<270_000_000_000L,"idle observer");
+            if(!started&&mc.screen instanceof TitleScreen&&mc.getOverlay()==null){
+                if(++title<55)return;
+                snap(mc,"title");started=true;launch(mc);return;
+            }
+            if(!started||mc.player==null||mc.level==null||mc.getOverlay()!=null||mc.player.tickCount<35)return;
+            if(!entered){
+                if(mc.screen!=null)return;
+                var server=mc.getSingleplayerServer();
+                check(mc.hasSingleplayerServer()&&server!=null&&world.equals(server.getWorldData().getLevelName())&&mc.player.isCreative(),"wrong world");
+                Files.writeString(out.resolve("world.json"),G.toJson(Map.of("world",world,"integrated",true,"creative",true,"published",server.isPublished(),"seed",server.overworld().getSeed(),"ticks",mc.player.tickCount,"wall",System.currentTimeMillis())));
+                snap(mc,"world");wire(mc);entered=true;
+            }
+            if(cmd==null){
+                Path file=out.resolve("commands/"+next+".json");if(!Files.isRegularFile(file))return;
+                cmd=new JsonParser().parse(Files.readString(file)).getAsJsonObject();
+                d=new LinkedHashMap<>();d.put("cmd",cmd);d.put("start",System.currentTimeMillis());
+            }
+            age++;
+            String op=value("op");
+            if(op.equals("stop")){done(mc);ended=true;mc.level.disconnect(Component.literal("Done"));mc.disconnect(new TitleScreen(),false);mc.stop();return;}
+            if(op.equals("send")||op.equals("type")){
+                if(phase==0){
+                    if(mc.screen!=null)mc.setScreen(null);
+                    var k=mc.options.keyChat.saveString();
+                    d.put("binding",k);KeyMapping.click(InputConstants.getKey(k));phase=1;return;
+                }
+                if(phase==1){
+                    if(!(mc.screen instanceof ChatScreen screen)){check(age<50,"binding failed");return;}
+                    d.put("chatClass",screen.getClass().getName());
+                    for(char c:value("text").toCharArray())screen.charTyped(new net.minecraft.client.input.CharacterEvent(c));
+                    String typed=((EditBox)screen.getFocused()).getValue();d.put("input",typed);
+                    check(typed.equals(value("text")),"truncated input");phase=2;age=0;return;
+                }
+                if(phase==2&&age>=4){
+                    snap(mc,next+"-input");
+                    mc.screen.keyPressed(new net.minecraft.client.input.KeyEvent(op.equals("send")?InputConstants.KEY_RETURN:InputConstants.KEY_ESCAPE,0,0));
+                    phase=3;age=0;return;
+                }
+                if(phase==3&&age>=16)done(mc);
+                return;
+            }
+            if(phase==0){chat=new Hover();mc.setScreen(chat);phase=1;age=0;return;}
+            if(phase==1&&age>=11){
+                snap(mc,next+"-before");chat.find();
+                if(!op.equals("collect")||!chat.found){done(mc);return;}
+                d.put("hitTime",System.currentTimeMillis());hit=System.nanoTime();first=last=samples=0;
+                chat.active=true;phase=2;age=0;return;
+            }
+            if(phase==2&&((chart()&&samples==1)||(samples>2&&System.nanoTime()-first>=(value("asset").equals("loop.gif")?4_800_000_000L:12_500_000_000L))||age>480)){
+                d.put("samples",samples);d.put("visible",chat.visible);chat.active=false;
+                if(samples==0){done(mc);return;}
+                phase=3;age=0;return;
+            }
+            if(phase==3&&age>=9){
+                capture(mc,prefix()+"away",false,System.nanoTime(),true);hit=System.nanoTime();chat.active=true;phase=4;age=0;return;
+            }
+            if(phase==4&&age>=10){capture(mc,prefix()+"return",false,System.nanoTime(),false);chat.active=false;phase=5;age=0;return;}
+            if(phase==5&&pending.get()==0&&age>2)done(mc);
+        }catch(Throwable t){fail(t);}
+    }
+    public static void beginFrame(){}
+    public static void frame(){
+        if(ended||cmd==null||phase!=2||!value("op").equals("collect")||chat==null||!chat.visible)return;
+        long at=System.nanoTime();if(age<4||at-last<65_000_000L||(chart()&&samples>0))return;
+        try{
+            if(samples==0)first=at;
+            capture(Minecraft.getInstance(),chart()?"chart":prefix()+String.format(Locale.ROOT,"%03d",samples),samples>0,at,false);last=at;samples++;
+        }catch(Throwable exc){fail(exc);}
+    }
+    static void capture(Minecraft mc,String name,boolean crop,long at,boolean away)throws Exception{
+        var win=mc.getWindow();int gw=win.getGuiScaledWidth(),gh=win.getGuiScaledHeight();
+        Path folder=Files.createDirectories(out.resolve(next+"-media"));
+        int x=chat.l,y=chat.t,w=chat.w,h=chat.h;
+        long measuredHit=hit;int tx=chat.x,ty=chat.y; request(mc,full->{
+            int sw=full.getWidth(),sh=full.getHeight();var file=folder.resolve(name+".png").toFile();
+            if(crop){
+                int left=Math.round((float)x*sw/gw),top=Math.round((float)y*sh/gh);
+                int cw=Math.round((float)(x+w)*sw/gw)-left,ch=Math.round((float)(y+h)*sh/gh)-top;
+                try(NativeImage small=new NativeImage(cw,ch,false)){
+                    for(int j=0;j<ch;j++)for(int i=0;i<cw;i++)small.setPixel(i,j,full.getPixel(left+i,top+j));
+                    small.writeToFile(file);
+                }
+            }else full.writeToFile(file);
+            String line=String.format(Locale.ROOT,"%s,%d,%d,%d,%d,%f,%d,%d,%d,%d,%d,%d,%d,%d%n",name,at,measuredHit,sw,sh,(double)win.getGuiScale(),x,y,w,h,gw,gh,away?0:tx,away?0:ty);
+            Files.writeString(folder.resolve("frames.csv"),line,StandardOpenOption.CREATE,StandardOpenOption.APPEND);
+        });
+    }
+    static class Hover extends ChatScreen{
+        int x,y,w,h,l,t; boolean found,active,visible;
+        Hover(){super("",false);}
+        void find() throws Exception {
+            var mc=Minecraft.getInstance();
+            var hud=mc.gui.getChat(); Map<String,Object> hits=new LinkedHashMap<>();
+            Field fld=hud.getClass().getDeclaredField("trimmedMessages"); fld.setAccessible(true);
+            int row=0;
+            for(Object obj:(List<?>)fld.get(hud)){
+                if(!(obj instanceof GuiMessage.Line line))continue;
+                final int cy=height-45-row++*9;
+                int[] dx={4};
+                line.content().accept((idx,style,cp)->{
+                    int px=dx[0];
+                    dx[0]+=mc.font.width(Component.literal(Character.toString(cp)).withStyle(style));
+                    var code=ChatImageStyle.resolveHover(style.getHoverEvent());
+                    if(code!=null){
+                        hits.putIfAbsent(code.getUrl(),List.of(px,cy));
+                        if(!found&&code.getUrl().equals(value("url"))){x=px+3;y=cy;found=true;}
+                    }
+                    return true;
+                });
+            }
+            d.put("hits",hits);d.put("hit",found);
+        }
+    }
+    public static int cursor(boolean horizontal){
+        if(chat==null||!chat.active)return 0;
+        return horizontal?chat.x:chat.y;
+    }
+    public static void drawn(ImagePreview preview){
+        if(chat==null||!chat.active||chat.visible||preview.texture==null||preview.width<=0)return;
+        int width=chat.width,height=chat.height;
+        var pt=net.minecraft.client.gui.screens.inventory.tooltip.DefaultTooltipPositioner.INSTANCE.positionTooltip(width,height,chat.x,chat.y,preview.boxWidth,preview.boxHeight);
+        chat.l=preview.imageX(preview.boxLeft(pt.x(),width,0));
+        chat.t=preview.imageY(preview.boxTop(pt.y(),height,0));
+        chat.w=preview.width;chat.h=preview.height;chat.visible=true;
+        d.put("box",List.of(chat.l,chat.t,chat.w,chat.h));
+    }
+}

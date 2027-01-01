@@ -1,0 +1,128 @@
+{
+  "V35": {
+    "build": "41.1.0",
+    "loader": "Forge",
+    "mc": "1.19",
+    "sha256": "d63fab718abbc0519002739b8f2b99488454153e43879c77d2ae2056527ba201",
+    "target": "No Chat Reports 1.2.5",
+    "addon": "952866c0da77929d92a5001aeef681b9a98f13a8c56bf2409182fbb9a1ab6c1c",
+    "file": "NoChatReports-FORGE-MC1.19-v1.2.5.jar"
+  },
+  "V37": {
+    "build": "43.5.0",
+    "loader": "Forge",
+    "mc": "1.19.2",
+    "sha256": "6a729706440a49bf8ba60b83f887aee9919902068981c0b265bbbcc7d7a965d2",
+    "target": "No Chat Reports 1.5.4",
+    "addon": "d56a70665323b4214db4409f1db92dd2d074e16ca97a3a891b83672939d771f0",
+    "file": "NoChatReports-FORGE-MC1.19.2-v1.5.4.jar"
+  },
+  "V38": {
+    "build": "44.1.0",
+    "loader": "Forge",
+    "mc": "1.19.3",
+    "sha256": "1f6cade939e8d678674e1ee8b4419dc00f948aa9a298b0d821fd7af5c555cab7",
+    "target": "No Chat Reports 2.0.3",
+    "addon": "aa7a9b453ae3d8c922913970f357cb4179ca71dbbf6183f40f37fd4c232a3a56",
+    "file": "NoChatReports-FORGE-MC1.19.3-v2.0.3.jar"
+  },
+  "V39": {
+    "build": "45.4.0",
+    "loader": "Forge",
+    "mc": "1.19.4",
+    "sha256": "0772ffbc2caef9f980e9ac545ad2df90ed5aba591cd5081074e6908f60e12dfa",
+    "target": "No Chat Reports 2.1.9",
+    "addon": "a561b9e4d122fac87b38914a457e0c0b141e3540289ec7437fa658fa94c73069",
+    "file": "NoChatReports-FORGE-MC1.19.4-v2.1.9.jar"
+  },
+  "V42": {
+    "build": "48.1.0",
+    "loader": "Forge",
+    "mc": "1.20.2",
+    "sha256": "68e7ab9b15de4b2783cf2ff830ffeaccf088e39c1440d1a8d63a3fe207386ff9",
+    "target": "No Chat Reports 2.3.1",
+    "addon": "ac6b0f8cfc07ab44a7f1e852f57eefa0ea498f535762077814b960fa30bba9bc",
+    "file": "NoChatReports-FORGE-1.20.2-v2.3.1.jar"
+  },
+  "V46": {
+    "build": "20.4.253",
+    "loader": "NeoForge",
+    "mc": "1.20.4",
+    "sha256": "c7d9669035210e00b10986f4f562bf54588dc409192f21ab7cb71d945f4419a5",
+    "target": "No Chat Reports 2.6.1",
+    "addon": "9acc0877d3e5cc74b5e2a400f6b1d754d6eaf2a3fe7a8fe9783a2c554549c189",
+    "file": "NoChatReports-NEOFORGE-1.20.4-v2.6.1.jar"
+  },
+  "V48": {
+    "build": "20.6.144",
+    "loader": "NeoForge",
+    "mc": "1.20.6",
+    "sha256": "db8f51be522864bd4141648105092ef45c7e4894f1964e0f4e1d40ded3189441",
+    "target": "No Chat Reports 2.7.4",
+    "addon": "46ce1d2a071734f59d71cf8106376191e241358f79bde4b32c3a740ad9a368e3",
+    "file": "NoChatReports-NEOFORGE-MC1.20.6-v2.7.4.jar"
+  },
+  "V49": {
+    "build": "21.0.167",
+    "loader": "NeoForge",
+    "mc": "1.21",
+    "sha256": "db8f51be522864bd4141648105092ef45c7e4894f1964e0f4e1d40ded3189441",
+    "target": "No Chat Reports 2.9.1",
+    "addon": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
+    "file": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+  },
+  "V50": {
+    "build": "21.1.269",
+    "loader": "NeoForge",
+    "mc": "1.21.1",
+    "sha256": "db8f51be522864bd4141648105092ef45c7e4894f1964e0f4e1d40ded3189441",
+    "target": "No Chat Reports 2.9.1",
+    "addon": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
+    "file": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+  },
+  "V52": {
+    "build": "21.3.100",
+    "loader": "NeoForge",
+    "mc": "1.21.3",
+    "sha256": "db8f51be522864bd4141648105092ef45c7e4894f1964e0f4e1d40ded3189441",
+    "target": "No Chat Reports 2.10.1",
+    "addon": "d7f1d51ae39696c2ec28a3b4a3e775bf16a51bf0a0add9c49617c01542708e04",
+    "file": "NoChatReports-NEOFORGE-1.21.3-v2.10.1.jar"
+  },
+  "V53": {
+    "build": "21.4.161",
+    "loader": "NeoForge",
+    "mc": "1.21.4",
+    "sha256": "db8f51be522864bd4141648105092ef45c7e4894f1964e0f4e1d40ded3189441",
+    "target": "No Chat Reports 2.11.0",
+    "addon": "dac96160ab57c12786ee5ff58d92d4822bc68964ccdaf93277ef259878c4babd",
+    "file": "NoChatReports-NEOFORGE-1.21.4-v2.11.0.jar"
+  },
+  "V56": {
+    "build": "26.1.2.130",
+    "loader": "NeoForge",
+    "mc": "26.1.2",
+    "sha256": "6d0c60f7e7350f3e6c2e6f6134c73d151c5dacd2485eeecf83253ec4a41f22a1",
+    "target": "No Chat Reports 2.19.3",
+    "addon": "e8fb3fd6e91a7e87c28fc79be294b2be81824473221a45252c03c4b44c2ca784",
+    "file": "NoChatReports-NEOFORGE-MC26.1-v2.19.3.jar"
+  },
+  "V57": {
+    "build": "26.2.0.95",
+    "loader": "NeoForge",
+    "mc": "26.2",
+    "sha256": "9b88e63dabc700b00c2b9d19f57bca31a260da5c3c6d7c5dc7359863b18d222f",
+    "target": "No Chat Reports 2.20.5",
+    "addon": "041348164b64235915805bb3484e261cf6cd38b8f7d0c5a39d28bb9b7705e8f6",
+    "file": "NoChatReports-NEOFORGE-MC26.2-v2.20.5.jar"
+  },
+  "V58": {
+    "build": "26.3.0.119",
+    "loader": "NeoForge",
+    "mc": "26.3",
+    "sha256": "8a4514b033a2dce66c5dd61618911f17140ace17fc57ba8cf56a3b464b7e2965",
+    "target": "No Chat Reports 2.21.3",
+    "addon": "60b318674551b85a328238c6b73bb1eb52b0510795cad728c785fcc8e9f6c810",
+    "file": "NoChatReports-NEOFORGE-MC26.3-v2.21.3.jar"
+  }
+}

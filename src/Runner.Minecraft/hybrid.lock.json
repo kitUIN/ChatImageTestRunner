@@ -1,0 +1,125 @@
+{
+  "V12A": {
+    "server": "Arclight",
+    "minecraft": "1.20.4",
+    "build": "Whisper/1.0.4",
+    "platform": "Fabric 0.15.11 / API 0.97.1+1.20.4",
+    "header": "This server is running Arclight version arclight-1.20.4-1.0.4-80ec5df (MC: 1.20.4)",
+    "statusName": "fabric arclight/Whisper 1.20.4",
+    "files": {
+      "server.jar": "7f717a1fe4e30ee53671540f09142808efced1ef19f5d68219afa458e048ebf5",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c",
+      "fabric-api.jar": "60cc6b6f18fa7611d6470320609a95b499a7371bb70a545f5f02aaf527bc94ec"
+    },
+    "libraries": "38685e65f36a447d64a5821705f34a312e68ee571e87bba9577123f5f1f37390",
+    "extraLibraries": {}
+  },
+  "V16A": {
+    "server": "Arclight",
+    "minecraft": "1.21.1",
+    "build": "FeudalKings/1.0.1",
+    "platform": "Fabric 0.16.14 / API 0.116.4+1.21.1",
+    "header": "This server is running Arclight version arclight-1.21.1-1.0.1-8ec9529 (MC: 1.21.1)",
+    "statusName": "fabric arclight/FeudalKings 1.21.1",
+    "files": {
+      "server.jar": "98088835a2671d476895d8cb282f328fec9f0c96d0dffd82236a181348dd3f82",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c",
+      "fabric-api.jar": "263d884fe30cd53be977b83b0968cb5dd51ec77cc4c50ef78f52fe5930ee2afc"
+    },
+    "libraries": "32495678c1bccb8e697b91cddc4a5a06959ae3d8cfde0a5100a9f7e6b120af08",
+    "extraLibraries": {}
+  },
+  "V46A": {
+    "server": "Arclight",
+    "minecraft": "1.20.4",
+    "build": "Whisper/1.0.4",
+    "platform": "NeoForge 20.4.237",
+    "header": "This server is running Arclight version arclight-1.20.4-1.0.4-80ec5df (MC: 1.20.4)",
+    "statusName": "neoforge arclight/Whisper 1.20.4",
+    "files": {
+      "server.jar": "9c39f1e713ed5bae3bbbb7d77a5c6c7b9586a7adc539ed7812e2fc890a76a137",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "de240aa3b57517bfc0956930a35f4a4d90006f0c07ee9eb8e0b6e5866d4764cd",
+    "extraLibraries": {}
+  },
+  "V50A": {
+    "server": "Arclight",
+    "minecraft": "1.21.1",
+    "build": "FeudalKings/1.0.1",
+    "platform": "NeoForge 21.1.192",
+    "header": "This server is running Arclight version arclight-1.21.1-1.0.1-8ec9529 (MC: 1.21.1)",
+    "statusName": "neoforge arclight/FeudalKings 1.21.1",
+    "files": {
+      "server.jar": "a7ac57eee67c288df3c344e4f35a66d8513d6d0e1300bb58c81667836c2aebe3",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c"
+    },
+    "libraries": "b998d317cedff87b68602909e2a9c5117588542acdce05ddc0c43c62dd448f74",
+    "extraLibraries": {}
+  },
+  "V31A": {
+    "server": "Arclight",
+    "minecraft": "1.16.5",
+    "build": "1.16/1.0.25",
+    "platform": "Forge 36.2.39",
+    "header": "This server is running Arclight version arclight-1.16.5-1.0.25-7cf92be3 (MC: 1.16.5)",
+    "statusName": "forge arclight 1.16.5",
+    "files": {
+      "server.jar": "0711487fb8d624bd89bd74e8bab271c8befb96485282de5ccc6fd85cf9a40f98",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c",
+      "minecraft_server.1.16.5.jar": "58f329c7d2696526f948470aa6fd0b45545039b64cb75015e64c12194b373da6",
+      "forge-1.16.5-36.2.39.jar": "65b8005bb286ea126edf6d97bf6bd54a5750428be7a605089265b8c6b3e766c5"
+    },
+    "libraries": "eebad9fcd8c6956d9dd5c047c8640238b7d309f553380b43c9122a09154cf20f",
+    "extraLibraries": {}
+  },
+  "V31C": {
+    "server": "CatServer",
+    "minecraft": "1.16.5",
+    "build": "23.05.26-1",
+    "platform": "Forge 36.2.39",
+    "header": "This server is running CatServer version 1.16.5-1d8d6313 (MC: 1.16.5)",
+    "statusName": "forge 1.16.5",
+    "files": {
+      "server.jar": "8edea98c597e7af44a45ef9093678c38ca3749d55a71cdff10218c1c6b946fd0",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c",
+      "minecraft_server.1.16.5.jar": "58f329c7d2696526f948470aa6fd0b45545039b64cb75015e64c12194b373da6",
+      "foxlaunch-data/minecraft_server.1.16.5.jar": "58f329c7d2696526f948470aa6fd0b45545039b64cb75015e64c12194b373da6"
+    },
+    "libraries": "2905a1f090b38c8cc1864007b22da5bbc32c22e3883be62121ab82d0dbce764c",
+    "extraLibraries": {}
+  },
+  "V34C": {
+    "server": "CatServer",
+    "minecraft": "1.18.2",
+    "build": "23.05.26",
+    "platform": "Forge 40.2.4",
+    "header": "This server is running CatServer version 1.18.2-6c3f5965 (MC: 1.18.2)",
+    "statusName": "forge 1.18.2",
+    "files": {
+      "server.jar": "b4d70e515e4b203d79f5da80e560cf62d3f7d3006be099fe0c21ce3111d96989",
+      "HyObserver.jar": "4701a3d92235f7c917e244fdd83e5c8ec9c17b2fb7b2357551d69e12359d143c",
+      "foxlaunch-data/minecraft_server.1.18.2.jar": "57be9d1e35aa91cfdfa246adb63a0ea11a946081e0464d08bc3d36651718a343",
+      "foxlaunch-data/server-1.18.2-mappings.txt": "2a674d9721824beb424337dab39a2ec3553babf0fa4c75fde66706c73c17539a"
+    },
+    "libraries": "ec5e54566ce754dece32698eff4854093a884c187a5bbd89d7d15bb13cad6a6b",
+    "extraLibraries": {
+      "libraries/com/mojang/logging/1.0.0/logging-1.0.0.jar": "b2f5d129244f7a90973623cb683becfccd0e23b2ac3adec028f259f27b0a5400",
+      "libraries/com/github/oshi/oshi-core/5.8.5/oshi-core-5.8.5.jar": "fe16bd8836eecf3d152585c2151322273b68237d13f223e662e0db959dd13680",
+      "libraries/net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar": "e335c10679f743207d822c5f7948e930319835492575a9dba6b94f8a3b96fcc8",
+      "libraries/net/java/dev/jna/jna-platform/5.10.0/jna-platform-5.10.0.jar": "1f71afd977051bf0109ef5e3767d4e2afd777be894d89788cc0f38ad68f6a16f",
+      "libraries/org/slf4j/slf4j-api/1.8.0-beta4/slf4j-api-1.8.0-beta4.jar": "602b712329c84b4a83c40464f4fdfd0fe4238c53ef397139a867064739dbf4e0",
+      "libraries/org/apache/logging/log4j/log4j-slf4j18-impl/2.17.0/log4j-slf4j18-impl-2.17.0.jar": "40bb460ce600aabf832be01141d07ed439fe288140aafae4fdc391d682e9cf43",
+      "libraries/com/mojang/javabridge/1.2.24/javabridge-1.2.24.jar": "b5f8871a1799b36e27a5f2ad8a4b47db39210031c967b794707b92e9e3f8598e",
+      "libraries/io/netty/netty-all/4.1.68.Final/netty-all-4.1.68.Final.jar": "21e9d45194ee99b1415cc85463555417e494baf87c5d285877a7584328122f02",
+      "libraries/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar": "961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908",
+      "libraries/com/mojang/brigadier/1.0.18/brigadier-1.0.18.jar": "edc4926aa4b49010f6e7ac46efd623fb38f9517344d26f6251d79a26a9738c0b",
+      "libraries/com/mojang/datafixerupper/4.1.27/datafixerupper-4.1.27.jar": "fef342ed9e0bc30de8bd900559e719eac3585ee10c2961a4ebf19fc49a83054f",
+      "libraries/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar": "d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e",
+      "libraries/com/mojang/authlib/3.3.39/authlib-3.3.39.jar": "21132e3bde5eeac556437da9580221931bb00dbf350b453f100526c9aa232fee",
+      "libraries/it/unimi/dsi/fastutil/8.5.6/fastutil-8.5.6.jar": "5021369bdc72e2ca24222d036c9b35c9733dc9c082a0891c4dba5a583663f30b",
+      "libraries/org/apache/logging/log4j/log4j-api/2.17.0/log4j-api-2.17.0.jar": "ab9cadc80e234580e3f3c8c18644314fccd4b3cd3f7085d4e934866cb561b95d",
+      "libraries/org/apache/logging/log4j/log4j-core/2.17.0/log4j-core-2.17.0.jar": "65c33dc9b24a5e5f6cacae62680641582894749c7bf16c951032ef92f3e12a60"
+    }
+  }
+}

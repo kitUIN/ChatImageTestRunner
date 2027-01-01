@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+
+# Preserve byte-for-byte inputs for recorded digests and replay.
+examples/*.json -text whitespace=cr-at-eol
+src/Runner.Minecraft/*.lock.json -text whitespace=cr-at-eol
+tests/Fixtures/** -text whitespace=cr-at-eol
+tools/k16/*.py -text whitespace=cr-at-eol,-blank-at-eof
+tools/managed/*.py -text whitespace=cr-at-eol
+tools/roster/*.py -text whitespace=cr-at-eol
+tools/observers/** -text whitespace=cr-at-eol,-blank-at-eof
+tools/observers/**/README.md text eol=lf !whitespace

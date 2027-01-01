@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Runner.Core/Runner.Core.csproj" />
+    <ProjectReference Include="../Runner.Minecraft/Runner.Minecraft.csproj" />
+    <ProjectReference Include="../Runner.Testing/Runner.Testing.csproj" />
+    <InternalsVisibleTo Include="Runner.Tests" />
+  </ItemGroup>
+</Project>

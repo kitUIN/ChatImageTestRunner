@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "isolated-paper-1.19.2",
+  "items": ["P07.K16.V37"],
+  "artifacts": {
+    "P07": "35792ba607725b082e657e1f9c9fb1b31adbfc193cb2f6003a44bd67fde90f10",
+    "V37": "becff7f605f2800079bd8e1ad8c58a8a299c28a3396d34651e6e0713721fe506"
+  }
+}

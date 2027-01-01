@@ -1,0 +1,154 @@
+{
+  "V02": {
+    "control": "94f99e3b22fb13a11b70e791ba1b0e6492f61b5bc2c0046cef07bfb83c666dde",
+    "visual": "e872dbff06302c7cb76839d87b0e42a46be4fd8c2f4b68e51d99d53e4ace1dd3",
+    "mc": "1.18.2",
+    "target": "Styled Chat 1.2.3+1.18.1",
+    "addon": "b879994672cb681cce127633be9c4cc3891ea0654fe211cdb1c828de141a0935",
+    "file": "styled-chat-1.2.3+1.18.jar"
+  },
+  "V03": {
+    "control": "c741f8141cccc1436dfcd6708696d2559b98e15039f455cb2bc95e6a1774f8f4",
+    "visual": "c3d0bff4509d9dbb638e8519b6107b2a02312336e97ffa7938a267834ca108b2",
+    "mc": "1.19",
+    "target": "Styled Chat 1.3.3+1.19",
+    "addon": "5cbc451800ca4946615dfbf7658ca999e02b758d1e6690c842185274fd194be3",
+    "file": "styled-chat-1.3.3+1.19.jar"
+  },
+  "V05": {
+    "control": "917ae356240028ab251e57437a352bd157513cd28568cc22277be0df684f4557",
+    "visual": "bf6397f1bb8df4753f3d175a85ae1f0889cdf70b9a25f7227a009db5131ea4c3",
+    "mc": "1.19.2",
+    "target": "Styled Chat 2.0.4+1.19.2",
+    "addon": "358f807bd0caf90907032f3e9bf71e65f9ec256174ff6ad93fb462aa5f2d531b",
+    "file": "styled-chat-2.0.4+1.19.2.jar"
+  },
+  "V06": {
+    "control": "6bfa087fa7deeb8f51abb9e5fe0afb9a13b2e136a3051b40ffc23e82496ccf15",
+    "visual": "c109db817e4dcee7aa8d375761dd6ec46d029d4550654c7efa90c8cfd767252a",
+    "mc": "1.19.3",
+    "target": "Styled Chat 2.1.4+1.19.3",
+    "addon": "0a331a6f977a6a87302229da09030612d4f396755ec5e63f051a3f70d54f943d",
+    "file": "styled-chat-2.1.4+1.19.3.jar"
+  },
+  "V07": {
+    "control": "038f88bdf34ee5c48e7745b228a7d7bebef643362f31ea1d3d82aa4cedbc46e7",
+    "visual": "13ea9aaabc06455d775fcc67da81095f5b3e818f58f67441dc725e0b4cd86935",
+    "mc": "1.19.4",
+    "target": "Styled Chat 2.1.7+1.19.4",
+    "addon": "d902dd95f7052a0bb35165ef2d65b48b6e54e74a2ada8566042123607144704b",
+    "file": "styled-chat-2.1.7+1.19.4.jar"
+  },
+  "V11": {
+    "control": "fde5614eab7286dc5ee96a149de92eaaf7aa1c71f5109d3c5888a1c0e23970a3",
+    "visual": "139eb8c06b140b09cb2bcef13997bfc5c8a7db59f95c472d6634015a633c90ea",
+    "mc": "1.20.3",
+    "target": "Styled Chat 2.4.2+1.20.4",
+    "addon": "a7cc8972d539f0646ee59dc535e68c3442db036a968cd9636409ac647215eb52",
+    "file": "styled-chat-2.4.2+1.20.4.jar"
+  },
+  "V12": {
+    "control": "92ed62b3b14d0f6d4d3ff38643b5f9c4c6022232ed7eb4b47b38499580ee0785",
+    "visual": "604581fba1a6e5a5f6aa15226869ad47009ab292946a28b4ea4bdaa7702efda4",
+    "mc": "1.20.4",
+    "target": "Styled Chat 2.4.2+1.20.4",
+    "addon": "a7cc8972d539f0646ee59dc535e68c3442db036a968cd9636409ac647215eb52",
+    "file": "styled-chat-2.4.2+1.20.4.jar"
+  },
+  "V13": {
+    "control": "5ae8e4ea40c405ab321d9134556dcf28a344b7682ff1cd05eb0e700f3ebb9dfa",
+    "visual": "a3b25962d561938925810bb71d7e8a89c6eb7ec504d96c24ec534289632152a4",
+    "mc": "1.20.5",
+    "target": "Styled Chat 2.5.0+1.20.5",
+    "addon": "7c259a7abce53042696a63728ffef5c55d61366c6fdf736bbe0f2e9368e6e2fb",
+    "file": "styled-chat-2.5.0+1.20.5.jar"
+  },
+  "V14": {
+    "control": "cd76d5aef1820f8ad4eae4a45eacfa461beeb0c0ae4e9e9dbcd22cd16e78c571",
+    "visual": "dfdc58fc3e9e499a990d1502c058284a052b4570bd4c951937f0b3e6e4daf89c",
+    "mc": "1.20.6",
+    "target": "Styled Chat 2.5.0+1.20.5",
+    "addon": "7c259a7abce53042696a63728ffef5c55d61366c6fdf736bbe0f2e9368e6e2fb",
+    "file": "styled-chat-2.5.0+1.20.5.jar"
+  },
+  "V15": {
+    "control": "f4258714b236e2315e26764073c5208f112bf44bbedd81159420e01df4f6989a",
+    "visual": "1d30391a56417463d6c3ce733dff796dff19fad1f7ba8142aa6887531f5a8766",
+    "mc": "1.21",
+    "target": "Styled Chat 2.6.1+1.21",
+    "addon": "3d0c31f35611d55d6b7f74932b739b406e9db1961341afc144ecfaa1cb2abcdf",
+    "file": "styled-chat-2.6.1+1.21.jar"
+  },
+  "V17": {
+    "control": "4c14494006ce502c4a127a1f5f49fa18a9fe4171a1fba6620d5d438e750a6fc5",
+    "visual": "b9985d284e86ac6265d51e1bcd777934d1fd055d884467024124597c6323b876",
+    "mc": "1.21.2",
+    "target": "Styled Chat 2.7.0+1.21.2",
+    "addon": "09f729987a1f22a91390111ddf50620c08bff1f7b50fa8662afb9abfc6b7230e",
+    "file": "styled-chat-2.7.0+1.21.2.jar"
+  },
+  "V18": {
+    "control": "787b7f08a04cb4b79c06c597561555d41652791628b7ed2824c4baaf1b291bd3",
+    "visual": "6b9050d77f5b1bd441fa643c66eb52366db7f180ddee3200d57d8c386b605ea5",
+    "mc": "1.21.3",
+    "target": "Styled Chat 2.7.2+1.21.3",
+    "addon": "c42c672ddf6591dd57fa3c674769e4c4814581079f33013c75c6ba5240730c0b",
+    "file": "styled-chat-2.7.2+1.21.3.jar"
+  },
+  "V19": {
+    "control": "20dbac5c4b7977e7ff70e5be5fa2b311c5643e63caecaa1b4ea95b442ffb3d42",
+    "visual": "bf4ec6c16c8309717c3eee48046974428aa7b114e660d75fe669f9222dcdddf1",
+    "mc": "1.21.4",
+    "target": "Styled Chat 2.7.2+1.21.3",
+    "addon": "c42c672ddf6591dd57fa3c674769e4c4814581079f33013c75c6ba5240730c0b",
+    "file": "styled-chat-2.7.2+1.21.3.jar"
+  },
+  "V20": {
+    "control": "695ca72722a71bee96288572120ed1521b15ee0e1aecd1d515b6c13e32c3263d",
+    "visual": "bbe8cb7a0550f4d1b0089c85fcf129e3dc9b41df6c1d79d6f855ef3773f2f335",
+    "mc": "1.21.5",
+    "target": "Styled Chat 2.8.0+1.21.5",
+    "addon": "f627225155963da2936de07ee3b5952519fd3fe5601a3268ccbf209bf07273de",
+    "file": "styled-chat-2.8.0+1.21.5.jar"
+  },
+  "V21": {
+    "control": "987983679dd3bf28e57b3c4d0f773b0d165a558e93a7a4bbe1b7c3d408678630",
+    "visual": "4553fa3caf3c1e7a26413bc6c0c743de165146330085ca900fd388607219ae8d",
+    "mc": "1.21.6",
+    "target": "Styled Chat 2.9.0+1.21.6",
+    "addon": "5644f5b67a0230cd601aebb25543d9f937686b07c3ac1717d1fe6c72540e72e6",
+    "file": "styled-chat-2.9.0+1.21.6.jar"
+  },
+  "V22": {
+    "control": "8e9c7d68ec5832839c6a986d25d1e0cb26cc1667a2c87efc15d0af63d8bf32ec",
+    "visual": "9d522a4d41300eb052c343502e6bf580c2abff36e8fe80dcc4565b47675d4c06",
+    "mc": "1.21.7",
+    "target": "Styled Chat 2.9.0+1.21.6",
+    "addon": "5644f5b67a0230cd601aebb25543d9f937686b07c3ac1717d1fe6c72540e72e6",
+    "file": "styled-chat-2.9.0+1.21.6.jar"
+  },
+  "V23": {
+    "control": "9a15fee5a3ac0b688cc82a42fbe72ccb40e41846d9faee288e6a23f2d5d3e20a",
+    "visual": "21c26677a36e7eefe260836c62c0a0012581fe06ea2a2bc2cab4091e37b7ba76",
+    "mc": "1.21.8",
+    "target": "Styled Chat 2.9.0+1.21.6",
+    "addon": "5644f5b67a0230cd601aebb25543d9f937686b07c3ac1717d1fe6c72540e72e6",
+    "file": "styled-chat-2.9.0+1.21.6.jar"
+  },
+  "V24": {
+    "control": "e4bdbe3188ce1fdeae4ebb75a902dc97d88aa65cdca0063c9f2aefe6fda14ff3",
+    "visual": "c3105bfd2c29ec84425e36f6a40ba64f680c6025a2cbd9ee253a4ccd7dce3a06",
+    "mc": "1.21.9",
+    "target": "Styled Chat 2.10.0+1.21.9",
+    "addon": "d631bde81d176740980883855d4bb42b53a74881f6988e1279da3a4b2b4a1077",
+    "file": "styled-chat-2.10.0+1.21.9.jar"
+  },
+  "V25": {
+    "control": "19bc31538f0b2f2b17be532531cc51a60cae0e3cea49f2458d79408cd5c672a3",
+    "visual": "a6881844b6032b7678d43a2b0ac05a1d7635915c80336bae44237e6fdd8e860a",
+    "mc": "1.21.10",
+    "target": "Styled Chat 2.10.0+1.21.9",
+    "addon": "d631bde81d176740980883855d4bb42b53a74881f6988e1279da3a4b2b4a1077",
+    "file": "styled-chat-2.10.0+1.21.9.jar"
+  }
+}

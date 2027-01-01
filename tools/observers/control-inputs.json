@@ -1,0 +1,283 @@
+{
+  "V02": {
+    "partners": {
+      "chatpatches-182.0.2.jar": "17945e4b149c8ec5a1dd8d128c107fe2b61a25b8af90e4ea3fc351f01682e49c"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "ChatProbe.java": "4b415867f51c3f0fe0112a9ed63dc7fe9de4c7ee17020a6f33496520aebd121a"
+    }
+  },
+  "V03": {
+    "partners": {
+      "1.19-1.5.1.jar": "e2a5804fd06763295003469ca4d9f3a96b10855344c2c4781884c3215004c656"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "5a16dfcf4503ca578b21f1a51c5a238a67a787b4d6f9e30744a30795e8788ab5"
+    }
+  },
+  "V04": {
+    "partners": {
+      "chatpatches-192.2.1.jar": "19b5a118d2d3d5198a5cebc6aa6d6def2769acebf2bdba3653a69ac6f4597f10"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "ChatProbe.java": "f41dfac8c752fcd5ca1bcdb07eb3b490153ffedd195c176999f78bf93bf3d4c3"
+    }
+  },
+  "V05": {
+    "partners": {
+      "chatpatches-192.2.1.jar": "19b5a118d2d3d5198a5cebc6aa6d6def2769acebf2bdba3653a69ac6f4597f10"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "ChatProbe.java": "f41dfac8c752fcd5ca1bcdb07eb3b490153ffedd195c176999f78bf93bf3d4c3"
+    }
+  },
+  "V06": {
+    "partners": {
+      "chatpatches-194.4.6.jar": "f3be969b60354de0b3946b70204f56506f1b377586c1c2e93bca9dabfaed0538"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "ChatProbe.java": "84db8c03735d44d61b46caf216afea1cba21098e38c0e2cddcd33a5068e419b8"
+    }
+  },
+  "V07": {
+    "partners": {
+      "modmenu-6.3.1.jar": "ba1b660d6d388489e0879eb0caad32a923066cd086571a816cb7cf9d1731fab1",
+      "yet-another-config-lib-fabric-3.1.1+1.19.4.jar": "2ac31c5ba384268cee8211e3590930effe91d5c8700adc4bab52def3cfa42688",
+      "chatpatches-194.5.1.jar": "99bf49dd62981a03e8b9c622cb59099388b655e5c25c3fc9ecae3a960bcc82c7"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "11283840072c897ad4dbe7ac276ba4f8233c9a7a9a1542d4acaae6d5d5ce7a43",
+      "ChatProbe.java": "84db8c03735d44d61b46caf216afea1cba21098e38c0e2cddcd33a5068e419b8"
+    }
+  },
+  "V11": {
+    "partners": {
+      "chatpatches-204.6.2.jar": "ab9fda0641b1953d232fd063cfef5734542d5cb980af22595a93f0b29a817c7a",
+      "yet-another-config-lib-fabric-3.3.2+1.20.4.jar": "7a3640edb7066ab76229fead96bbb124f8aa1cb367fe23bc90d762ee55e33697"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6"
+    }
+  },
+  "V12": {
+    "partners": {
+      "yet_another_config_lib_v3-3.6.6+1.20.4-fabric.jar": "309ea6bbf5be1dff11ba0d04201677381c336c07cceb1170630013e067320b82",
+      "chatpatches-204.6.10-secure.jar": "21b39f80b7561992c795ad2a5e351be82765405ac162712e15c6b8e4252f4f39"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6"
+    }
+  },
+  "V13": {
+    "partners": {
+      "chatpatches-206.6.7-secure.jar": "45dd75ce5662f4ec4bb55ff1829775cb9d594da8999f53ee30d40e8b665607b7",
+      "yet_another_config_lib_v3-3.6.6+1.20.6-fabric.jar": "b9f38bd6e4b0d1dba94e02708d3d1e031b63fb1484b332b7ad69944bfaa66509"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6"
+    }
+  },
+  "V14": {
+    "partners": {
+      "chatpatches-206.6.7-secure.jar": "45dd75ce5662f4ec4bb55ff1829775cb9d594da8999f53ee30d40e8b665607b7",
+      "yet_another_config_lib_v3-3.6.6+1.20.6-fabric.jar": "b9f38bd6e4b0d1dba94e02708d3d1e031b63fb1484b332b7ad69944bfaa66509"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "94f477f5451b907685cce721da69b1f980c888cf772aa0ea6c2f692402c62779"
+    }
+  },
+  "V15": {
+    "partners": {
+      "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "chatpatches-8.0.1+1.21.1-fabric.jar": "7a1a2ffa106db4b69836c7a53e10e182c04b495c6b23df6f7f5549f4861fbeb1"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6"
+    }
+  },
+  "V16": {
+    "partners": {
+      "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "chatpatches-8.0.1+1.21.1-fabric.jar": "7a1a2ffa106db4b69836c7a53e10e182c04b495c6b23df6f7f5549f4861fbeb1"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "00377741bf47fa8a2d7f27d32992a41b7c9aabd4a53dcf98b86ed965aee3fce6"
+    }
+  },
+  "V17": {
+    "partners": {
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23",
+      "yet_another_config_lib_v3-3.8.2+1.21.3-fabric.jar": "7e30f44cb63e261c9a149846e7e36f35b0ff2859c7b18d5131aa37ede89ce7f6"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8"
+    }
+  },
+  "V18": {
+    "partners": {
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23",
+      "yet_another_config_lib_v3-3.8.2+1.21.3-fabric.jar": "7e30f44cb63e261c9a149846e7e36f35b0ff2859c7b18d5131aa37ede89ce7f6"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8"
+    }
+  },
+  "V19": {
+    "partners": {
+      "chatpatches-214.6.14-secure.jar": "3dc6581e0484d0e2b7a24f59352a1f569c5ddcefb2ecbddecd01175f3489eb23",
+      "yet_another_config_lib_v3-3.8.2+1.21.4-fabric.jar": "c292cfe2d90121a54e4473d89af52786dd916d0617e966e3fc76329991711a75"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "4ffacdfae5ecefd7f4d151cc53e1f8ba5fb2b9faa6d266c4c45562df604d68b8"
+    }
+  },
+  "V20": {
+    "partners": {
+      "yet_another_config_lib_v3-3.8.2+1.21.5-fabric.jar": "498b8f4896d558f3a402cc99318728c05217f2afa154b51dfe92fa967ecf032b",
+      "chatpatches-215.6.16.jar": "4b368cbaea99d13fcdee1963126d45e0b8d6a02f841a13d13fa36db80d326daf"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "723ca0e85defc87baac6040ea7f80624c4eb9faced13707c81c9d469ecf9ff9e",
+      "ChatProbe.java": "b7549318e4bfb30405260b53d1eac6e66b8c965de4b0df7e1339927e0f5bb649"
+    }
+  },
+  "V21": {
+    "partners": {
+      "yet_another_config_lib_v3-3.8.2+1.21.6-fabric.jar": "7f82e63edffdbbdf13a386c72cbf5cc91afe55fb1897278275f31fec1b8f9d39",
+      "chatpatches-216.6.16.jar": "c5118818b864c1987c7ee455411542affe3ead584d5e4d9a76d83484bb7e260b"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d"
+    }
+  },
+  "V22": {
+    "partners": {
+      "yet_another_config_lib_v3-3.8.2+1.21.6-fabric.jar": "7f82e63edffdbbdf13a386c72cbf5cc91afe55fb1897278275f31fec1b8f9d39",
+      "chatpatches-217.6.16.jar": "e9de9d77f0b51b3eb24c77a5d683fc76ec07bf943414ef47ddc44aaba36951c1"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d"
+    }
+  },
+  "V23": {
+    "sources": {
+      "ChatProbe.java": "47e7149a827e26cc19eae02cf169bdc8804981e87874dbb5fde3140339945f4d",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db"
+    },
+    "partners": {
+      "modmenu-15.0.2.jar": "87a802ef196cae3bf94a6dd611e5b3cb7c94930fdaf27e9399e11931093ac7cd",
+      "placeholder-api-2.7.2+1.21.8.jar": "abc5676e95c2432662b858bd92def936c8dd41bca692864b39f32cc0013d63ac"
+    }
+  },
+  "V24": {
+    "partners": {
+      "sodium-fabric-0.7.3+mc1.21.10.jar": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "b9252bd7180397f6e19be930dabae924e6f12aa7b8dcba71e8d5069bb71b3b89"
+    }
+  },
+  "V25": {
+    "partners": {
+      "sodium-fabric-0.7.3+mc1.21.10.jar": "b0bcfa324fa6acf8934b7bd5ad1946e5a003aab86f877d2a64af220fe284b683",
+      "iris-fabric-1.9.7+mc1.21.10.jar": "2b207f51cd91f2b4928597e80f90346dec4821772d8df008d0a6b42971add7ea"
+    },
+    "sources": {
+      "GameMixin.java": "00d73c0c84a70cefefa7d48b20aabf28f44a3fe5d7e1ded1ae87818c5cb960db",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "b9252bd7180397f6e19be930dabae924e6f12aa7b8dcba71e8d5069bb71b3b89"
+    }
+  },
+  "V26": {
+    "partners": {
+      "yet_another_config_lib_v3-3.9.12+26.1-fabric.jar": "795b63c5c144dd61bcb1d531cf0a246e4eaed4c58fc8043769b522124a0eb39a",
+      "chatpatches-8.0.1+26.1.2-fabric.jar": "913ae8e7b65fc6e9a429eecff882a8e41c2dafdaceb7577c4fd2ae22da760f88"
+    },
+    "sources": {
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "2f37910a91b3b9279f20a63ec12ac0b6f7f5dde2f027fa17d8302bc3fb107ab8"
+    }
+  },
+  "V27": {
+    "partners": {
+      "chatpatches-8.0.1+26.2-fabric.jar": "7480cdf9692b2b1cb2194ec1ee6316a75ec6b34bd8f6726452d62df745815a49",
+      "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar": "21c0bafcc789a38b3c6d6243e9b01287170888ec0d4598c2b67b245e1a67416a"
+    },
+    "sources": {
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "7f2e20863c0e09dcd60d7f5fae81a5faf9d32b2236701f7fdb924270c898ec36"
+    }
+  },
+  "V28": {
+    "partners": {
+      "chatpatches-8.0.1+26.3-fabric.jar": "77bdf92230e72e5964f549ecf68ef7b22f7f408f51850559f8a9fda7171e6e6c",
+      "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar": "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454"
+    },
+    "sources": {
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "7f2e20863c0e09dcd60d7f5fae81a5faf9d32b2236701f7fdb924270c898ec36"
+    }
+  },
+  "V29": {
+    "partners": {
+      "yet_another_config_lib_v3-3.9.12+26.4-fabric.jar": "d7e29f1f9608f2d2a3c40e95e98e921d12d03959c77850f78da8f4255506b461",
+      "chatpatches-8.0.1+26.4.1-fabric.jar": "0384896e366faaa964081a71e28cb535d48e7fd0719c662dad094cba9efd5b68"
+    },
+    "sources": {
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "3c75dc014e9cebaed9bc95fb486453dda409b69563d920ad27c11046b6ead002"
+    }
+  },
+  "V30": {
+    "partners": {
+      "yet_another_config_lib_v3-3.9.12+26.4-fabric.jar": "d7e29f1f9608f2d2a3c40e95e98e921d12d03959c77850f78da8f4255506b461",
+      "chatpatches-8.0.1+26.4.1-fabric.jar": "0384896e366faaa964081a71e28cb535d48e7fd0719c662dad094cba9efd5b68"
+    },
+    "sources": {
+      "GameMixin.java": "c6d2c96ee014208583b9034156b16189fff99aacadbb65a5e912b09963dabced",
+      "Entry.java": "70194976d4dbb53a538f541bb91c0c99fce110a885c872b4defc9249cb5b9b58",
+      "ChatProbe.java": "3c75dc014e9cebaed9bc95fb486453dda409b69563d920ad27c11046b6ead002"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+package chatimage.tests;
+import java.nio.file.*;
+import java.util.HexFormat;
+import java.security.MessageDigest;
+import net.neoforged.fml.ModList;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.loading.FMLLoader;
+import net.neoforged.neoforge.common.NeoForge;
+@Mod("ci_neo_test")
+public final class Entry {
+    public Entry() {
+        try {
+            String run = System.getProperty("chatimage.test.run");
+            Path out = Path.of(System.getenv("CHATIMAGE_EVIDENCE"));
+            if (!out.getFileName().toString().equals(run) || !run.matches("[0-9]{8}-[0-9]{6}-[0-9a-f]{8}")) throw new IllegalStateException("Unexpected run id");
+            var source = ModList.get().getModFileById("chatimage").getFile().getFilePath().toRealPath();
+            var expected = Path.of("mods").toRealPath();
+            if (!source.getParent().equals(expected)) throw new IllegalStateException("Unexpected mod origin");
+            var hash = HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(Files.readAllBytes(source)));
+            if (!hash.equals(System.getenv("CHATIMAGE_EXPECTED_SHA256"))) throw new IllegalStateException("Product digest drift");
+            var version = FMLLoader.versionInfo();
+            System.out.printf("CHATIMAGE_RELEASE %s %s %s %s %d%n", run, hash, version.mcVersion(), version.neoForgeVersion(), Runtime.version().feature());
+
+            NeoForge.EVENT_BUS.addListener(NativeSolo::tick);
+            NeoForge.EVENT_BUS.addListener(NativeSolo::render);
+        } catch (Exception e) {throw new RuntimeException(e);}
+    }
+}

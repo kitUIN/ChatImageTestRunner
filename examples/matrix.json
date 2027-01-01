@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "ChatImage 全量兼容检查",
+  "tasks": [
+    { "id": "release", "kind": "inspect" },
+    { "id": "compatibility", "kind": "matrix" }
+  ]
+}

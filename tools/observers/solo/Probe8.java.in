@@ -1,0 +1,118 @@
+private enum Phase { IDLE, HOVER, AWAY, RETURN, COMPLETE }
+
+    // Resolve the actual rendered chat line and hover the matched URL.
+    private static final class Probe extends ChatScreen {
+        private Phase phase = Phase.IDLE;
+        private String ref, label, prefix;
+        private int x, y, left, top, w, h, count, samples, ticks;
+        private boolean visible;
+        private long hit, first, next;
+        private Path frames;
+
+        Probe() { super(""); }
+
+        void start(String key, int n) throws IOException {
+            ref = key;
+            label = n == 7 ? "Chart" : n == 10 ? "Loop" : "Chunks";
+            count = n == 7 ? 1 : n == 10 ? 4 : 16;
+            prefix = count == 1 ? "" : count == 4 ? "gif-" : "chunks-";
+            frames = Files.createDirectories(OUT.resolve(n + "-media"));
+            phase = Phase.HOVER;
+            ticks = 0;
+        }
+
+        @Override
+        public void tick() {
+            super.tick();
+            ticks++;
+        }
+
+        private ChatImageCode at(int col, int row) {
+            net.minecraft.util.text.Style style = minecraft.gui.getChat().getClickedComponentStyleAt(col, row);
+            if (style == null) return null;
+            ChatImageCode code = ChatImageStyle.resolveHover(style.getHoverEvent());
+            return code != null && ref.equals(code.getUrl()) && label.equals(code.getName()) ? code : null;
+        }
+
+        private boolean locate() {
+            for (int row = height - 30; row > Math.max(0, height - 120); row -= 2) {
+                for (int col = 3; col < Math.min(width, 320); col += 3) {
+                    if (at(col, row) == null) continue;
+                    x = col;
+                    y = row;
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        @Override
+        public void render(MatrixStack gui, int mouseX, int mouseY, float partial) {
+            boolean hover = phase == Phase.HOVER || phase == Phase.RETURN;
+            if (hover && hit == 0 && ticks >= 5 && (x == 0 ? locate() : at(x, y) != null)) {
+                hit = System.nanoTime();
+                eventAt(hit, "HOVER", "ref", ref);
+            }
+            hover &= hit != 0;
+            super.render(gui, hover ? x : 0, hover ? y : 0, partial);
+            if (!hover || visible) return;
+            ChatImageCode code = at(x, y);
+            if (code == null) return;
+            io.github.kituin.ChatImageCode.ChatImageFrame<?> frame = code.getFrame();
+            if (frame.getId() == null || frame.getWidth() <= 0 || frame.getHeight() <= 0) return;
+            w = frame.getWidth();
+            h = frame.getHeight();
+            io.github.kituin.ChatImageCode.ChatImageConfig cfg = ChatImage.CONFIG;
+            left = Math.max(6, Math.min(x + 12, width - w - cfg.paddingLeft - cfg.paddingRight - 6)) + cfg.paddingLeft;
+            top = Math.max(6, Math.min(y - 12, height - h - cfg.paddingTop - cfg.paddingBottom - 6)) + cfg.paddingTop;
+            visible = true;
+        }
+
+        void sample(Minecraft mc) throws IOException {
+            long now = System.nanoTime();
+            if (phase == Phase.AWAY && ticks >= 5) {
+                capture(mc, prefix + "away", now, false);
+                phase = Phase.RETURN;
+                visible = false;
+                hit = 0;
+            } else if (phase == Phase.RETURN && visible) {
+                capture(mc, prefix + "return", now, false);
+                phase = Phase.COMPLETE;
+            } else if (phase == Phase.HOVER && visible && now >= next) {
+                if (samples == 0) first = now;
+                String name = count == 1 ? "chart" : prefix + String.format(Locale.ROOT, "%03d", samples);
+                capture(mc, name, now, samples++ > 0);
+                next = now + 75_000_000L;
+                if (count == 1 || now - first >= (2L * count * 300 + 1800) * 1_000_000) {
+                    ticks = 0;
+                    phase = Phase.AWAY;
+                }
+            }
+        }
+
+        private void capture(Minecraft mc, String name, long now, boolean crop) throws IOException {
+            net.minecraft.client.MainWindow window = mc.getWindow();
+            int gw = window.getGuiScaledWidth(), gh = window.getGuiScaledHeight();
+            try (NativeImage screen = ScreenShotHelper.takeScreenshot(mc.getWindow().getWidth(),mc.getWindow().getHeight(),mc.getMainRenderTarget())) {
+                int sw = screen.getWidth(), sh = screen.getHeight();
+                Path output = frames.resolve(name + ".png");
+                if (crop) {
+                    int col = Math.round((float) left * sw / gw);
+                    int row = Math.round((float) top * sh / gh);
+                    int cw = Math.round((float) (left + w) * sw / gw) - col;
+                    int ch = Math.round((float) (top + h) * sh / gh) - row;
+                    try (NativeImage part = new NativeImage(cw, ch, false)) {
+                        for(int j=0;j<ch;j++)for(int i=0;i<cw;i++)part.setPixelRGBA(i,j,screen.getPixelRGBA(col+i,row+j));
+                        part.writeToFile(output);
+                    }
+                } else {
+                    screen.writeToFile(output);
+                }
+                String line = String.format(Locale.ROOT, "%s,%d,%d,%d,%d,%f,%d,%d,%d,%d,%d,%d,%d,%d%n",
+                        name, now, hit, sw, sh, window.getGuiScale(), left, top, w, h, gw, gh,
+                        phase == Phase.AWAY ? 0 : x, phase == Phase.AWAY ? 0 : y);
+                J8.write(frames.resolve("frames.csv"), line, StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+            }
+        }
+    }
+}

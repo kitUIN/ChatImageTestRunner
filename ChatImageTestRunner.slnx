@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Runner.App/Runner.App.csproj" />
+    <Project Path="src/Runner.Build/Runner.Build.csproj" />
+    <Project Path="src/Runner.Cli/Runner.Cli.csproj" />
+    <Project Path="src/Runner.Controller/Runner.Controller.csproj" />
+    <Project Path="src/Runner.Core/Runner.Core.csproj" />
+    <Project Path="src/Runner.Minecraft/Runner.Minecraft.csproj" />
+    <Project Path="src/Runner.Multiplayer/Runner.Multiplayer.csproj" />
+    <Project Path="src/Runner.Network/Runner.Network.csproj" />
+    <Project Path="src/Runner.Reporting/Runner.Reporting.csproj" />
+    <Project Path="src/Runner.Services/Runner.Services.csproj" />
+    <Project Path="src/Runner.Storage/Runner.Storage.csproj" />
+    <Project Path="src/Runner.Testing/Runner.Testing.csproj" />
+    <Project Path="src/Runner.Worker/Runner.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Runner.App.Tests/Runner.App.Tests.csproj" />
+    <Project Path="tests/Runner.Tests/Runner.Tests.csproj" />
+  </Folder>
+</Solution>
